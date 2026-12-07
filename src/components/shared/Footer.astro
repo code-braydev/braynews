@@ -1,4 +1,6 @@
 ---
+import { CATEGORIES, CATEGORY_KEYS } from "../../config/newsConfig";
+
 const year = new Date().getFullYear();
 ---
 
@@ -10,86 +12,47 @@ const year = new Date().getFullYear();
       class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 mb-8 md:mb-10 text-center md:text-left"
     >
       <div class="space-y-3 flex flex-col items-center md:items-start">
-        <div class="flex items-center gap-2 group">
-          <div
-            class="shrink-0 w-7 h-7 md:w-8 md:h-8 flex items-center justify-center overflow-hidden rounded-md"
-          >
-            <img
-              src="/logo.svg"
-              alt="Logo de BrayDev"
-              class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-110"
-            />
-          </div>
-
-          <span
-            class="text-base md:text-lg font-black text-slate-900 dark:text-white tracking-tighter truncate uppercase"
-          >
-            BRAY<span class="text-blue-600">NEWS</span>
+        <div class="flex items-center gap-2">
+          <img src="/logo.svg" alt="" width="28" height="28" class="h-7 w-7" />
+          <span class="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
+            Inde<span class="text-blue-600 dark:text-blue-400">X</span>ario
           </span>
         </div>
         <p
           class="text-sm text-slate-500 dark:text-slate-400 max-w-xs leading-relaxed"
         >
-          Tu portal de noticias de confianza. Actualidad local de Montería,
-          tecnología y el mundo en un solo lugar.
+          Las noticias de Montería, Colombia y el mundo, en un solo índice.
         </p>
       </div>
 
       <div>
         <h4
-          class="font-bold text-slate-900 dark:text-white mb-4 uppercase text-xs tracking-[0.2em]"
+          class="font-semibold text-slate-900 dark:text-white mb-4 text-sm"
         >
           Secciones
         </h4>
-        <ul
-          class="text-sm space-y-2.5 text-slate-500 dark:text-slate-400 font-medium"
-        >
-          <li>
-            <a
-              href="/categoria/tecnologia"
-              class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >Tecnología</a
-            >
-          </li>
-          <li>
-            <a
-              href="/categoria/deportes"
-              class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >Deportes</a
-            >
-          </li>
-          <li>
-            <a
-              href="/categoria/politica"
-              class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >Política</a
-            >
-          </li>
-          <li>
-            <a
-              href="/categoria/finanzas"
-              class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >Finanzas</a
-            >
-          </li>
-          <li>
-            <a
-              href="/categoria/local"
-              class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >Montería y Córdoba</a
-            >
-          </li>
+        <ul class="text-sm space-y-2.5 text-slate-500 dark:text-slate-400">
+          {CATEGORY_KEYS.map((key) => (
+            <li>
+              <a
+                href={`/categoria/${key}`}
+                class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+              >
+                {CATEGORIES[key].label}
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
 
       <div>
         <h4
-          class="font-bold text-slate-900 dark:text-white mb-4 uppercase text-xs tracking-[0.2em]"
+          class="font-semibold text-slate-900 dark:text-white mb-4 text-sm"
         >
           Legal
         </h4>
         <ul
-          class="text-sm space-y-2.5 text-slate-500 dark:text-slate-400 font-medium"
+          class="text-sm space-y-2.5 text-slate-500 dark:text-slate-400"
         >
           <li>
             <a
@@ -127,9 +90,9 @@ const year = new Date().getFullYear();
       class="pt-6 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center"
     >
       <p
-        class="text-[10px] md:text-xs text-slate-600 dark:text-slate-400 font-medium uppercase tracking-widest text-center md:text-left"
+        class="text-[10px] md:text-xs text-slate-600 dark:text-slate-400 text-center md:text-left"
       >
-        &copy; {year} BrayNews — Hecho con ❤️ desde Montería, Colombia.
+        &copy; {year} IndeXario — Un proyecto de BrayDev desde Montería, Colombia.
       </p>
     </div>
   </div>

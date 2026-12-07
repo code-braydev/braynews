@@ -8,7 +8,7 @@ export default defineConfig({
   adapter: vercel({
     webAnalytics: { enabled: true },
   }),
-  site: 'https://braydev.xyz',
+  site: 'https://news.braydev.xyz',
   integrations: [sitemap()],
   build: {
     inlineStylesheets: 'always'

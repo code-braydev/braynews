@@ -1,50 +1,39 @@
 ---
+export const prerender = true;
 import Layout from "../layouts/Layout.astro";
-import Button from "../components/ui/Button.astro";
-import Badge from "../components/ui/Badge.astro";
 
-const title = "Privacidad y Transparencia | BrayNews";
+const title = "Privacidad y Transparencia | IndeXario";
 ---
 
 <Layout
   title={title}
-  description="Conoce cómo protegemos tu información y mejoramos tu experiencia en BrayNews."
+  description="Conoce cómo protegemos tu información y mejoramos tu experiencia en IndeXario."
 >
-  <main class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-    <article class="animate-fade-in">
+  <main class="max-w-3xl mx-auto px-6 py-10 md:py-14">
+    <article >
       <header
         class="border-b border-slate-200 dark:border-slate-800/80 pb-10 mb-12"
       >
-        <div class="mb-4">
-          <Badge variant="tecnologia">Seguridad</Badge>
-        </div>
         <h1
-          class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white uppercase tracking-tighter leading-none"
+          class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"
         >
-          Privacidad y <span class="text-blue-600">Transparencia</span>
+          Privacidad y Transparencia
         </h1>
         <p
           class="text-lg text-slate-500 dark:text-slate-400 mt-4 font-medium leading-relaxed"
         >
-          En BrayNews, tu tranquilidad es tan importante como la información que
+          En IndeXario, tu tranquilidad es tan importante como la información que
           compartimos.
         </p>
       </header>
 
       <div
-        class="space-y-6 text-slate-600 dark:text-slate-400 leading-relaxed text-base md:text-lg"
+        class="space-y-10 text-slate-600 dark:text-slate-400 leading-relaxed text-base md:text-lg"
       >
-        <section
-          class="bg-white dark:bg-[#131B2E]/60 p-6 md:p-8 rounded-3xl border border-slate-200 dark:border-slate-800/80"
-        >
+        <section>
           <div class="flex items-center gap-3 mb-3">
-            <div
-              class="w-8 h-8 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-blue-600"
-            >
-              <span class="text-sm">🛡️</span>
-            </div>
             <h2
-              class="text-xl md:text-2xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
+              class="text-xl font-bold text-slate-900 dark:text-white"
             >
               Navegación Anónima
             </h2>
@@ -57,80 +46,100 @@ const title = "Privacidad y Transparencia | BrayNews";
           </p>
         </section>
 
-        <section
-          class="bg-white dark:bg-[#131B2E]/60 p-6 md:p-8 rounded-3xl border border-slate-200 dark:border-slate-800/80"
-        >
+        <section>
           <div class="flex items-center gap-3 mb-3">
-            <div
-              class="w-8 h-8 rounded-lg bg-amber-50 dark:bg-amber-900/20 flex items-center justify-center text-amber-600"
-            >
-              <span class="text-sm">🤝</span>
-            </div>
             <h2
-              class="text-xl md:text-2xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
+              class="text-xl font-bold text-slate-900 dark:text-white"
             >
               Publicidad y Cookies de Terceros
             </h2>
           </div>
           <p>
-            Para mantener BrayNews gratuito, utilizamos proveedores externos
+            Para mantener IndeXario gratuito, utilizamos proveedores externos
             como <strong>Google AdSense</strong>. Estos proveedores utilizan
             cookies para mostrar anuncios basados en las visitas anteriores del
             usuario a este sitio web o a otros sitios de Internet.
           </p>
           <p class="mt-4">
-            Los usuarios pueden inhabilitar la publicidad personalizada
-            dirigiéndose a <a
+            Google, como proveedor externo, usa cookies (incluida la cookie de
+            DoubleClick) para publicar anuncios en este sitio. Puedes
+            inhabilitar la publicidad personalizada en <a
               href="https://www.google.com/settings/ads"
               class="text-blue-600 underline">Configuración de anuncios</a
+            >, o la de otros proveedores en <a
+              href="https://www.aboutads.info/choices/"
+              class="text-blue-600 underline">aboutads.info</a
+            >. Más información sobre <a
+              href="https://policies.google.com/technologies/partner-sites"
+              class="text-blue-600 underline"
+              >cómo usa Google los datos de los sitios asociados</a
             >.
+          </p>
+          <p class="mt-4">
+            Si visitas el sitio desde el Espacio Económico Europeo, Reino Unido o
+            Suiza, se te pedirá consentimiento antes de usar cookies
+            publicitarias.
+            <button
+              id="manage-consent"
+              type="button"
+              class="hidden text-blue-600 underline cursor-pointer"
+              >Gestionar mis preferencias de cookies</button
+            >
           </p>
         </section>
 
-        <section
-          class="bg-white dark:bg-[#131B2E]/60 p-6 md:p-8 rounded-3xl border border-slate-200 dark:border-slate-800/80"
-        >
+        <section>
           <div class="flex items-center gap-3 mb-3">
-            <div
-              class="w-8 h-8 rounded-lg bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center text-emerald-600"
-            >
-              <span class="text-sm">✨</span>
-            </div>
             <h2
-              class="text-xl md:text-2xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
+              class="text-xl font-bold text-slate-900 dark:text-white"
             >
               Preferencias Locales
             </h2>
           </div>
           <p>
-            Usamos tecnologías mínimas de almacenamiento local (localStorage)
-            para recordar tus preferencias de interfaz, como el <strong
+            Usamos almacenamiento local (localStorage) para recordar el <strong
               >Modo Oscuro</strong
-            >. Estos datos no salen de tu navegador ni se asocian con tu
-            identidad personal.
+            > y las categorías que más lees, con el fin de ordenar tu portada.
+            También guardamos la cookie propia <code>pref_category</code>, que
+            dura 30 días. No las asociamos con tu identidad y puedes borrarlas
+            desde tu navegador.
           </p>
         </section>
 
-        <section
-          class="bg-white dark:bg-[#131B2E]/60 p-6 md:p-8 rounded-3xl border border-slate-200 dark:border-slate-800/80"
-        >
+        <section>
           <div class="flex items-center gap-3 mb-3">
-            <div
-              class="w-8 h-8 rounded-lg bg-slate-50 dark:bg-slate-800 flex items-center justify-center text-slate-600"
-            >
-              <span class="text-sm">🔗</span>
-            </div>
             <h2
-              class="text-xl md:text-2xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
+              class="text-xl font-bold text-slate-900 dark:text-white"
             >
               Enlaces Externos
             </h2>
           </div>
           <p>
-            Como agregador, conectamos con medios oficiales. Al hacer clic en
-            una noticia, serás redirigido al sitio de origen. Te recomendamos
-            revisar sus propias políticas de privacidad, ya que BrayNews no
-            tiene control sobre el contenido de terceros.
+            Cada noticia enlaza al medio de origen. Al seguir el enlace sales de
+            IndeXario: te recomendamos revisar las políticas de privacidad de ese
+            sitio, ya que no tenemos control sobre contenido de terceros. Las
+            imágenes de las noticias pueden cargarse desde los servidores de esos
+            medios.
+          </p>
+        </section>
+
+        <section>
+          <h2
+            class="text-xl font-bold text-slate-900 dark:text-white mb-3"
+          >
+            Medición, Alojamiento e IA
+          </h2>
+          <p>
+            El sitio se aloja en Vercel y usa Vercel Web Analytics para medir
+            visitas de forma agregada. Para redactar los resúmenes enviamos el
+            texto de las noticias, nunca datos de nuestros lectores, a proveedores
+            de inteligencia artificial como OpenRouter, Google Gemini o Groq.
+          </p>
+          <p class="mt-4">
+            Para consultas sobre tus datos, escríbenos desde la página de <a
+              href="/contacto"
+              class="text-blue-600 underline">contacto</a
+            >.
           </p>
         </section>
       </div>
@@ -140,15 +149,30 @@ const title = "Privacidad y Transparencia | BrayNews";
       >
         <div class="text-center">
           <p
-            class="text-[10px] text-slate-600 dark:text-slate-400 uppercase tracking-[0.2em] font-black"
+            class="text-xs text-slate-600 dark:text-slate-400 font-bold"
           >
             Montería, Córdoba - Colombia
           </p>
           <p class="text-xs text-slate-500 mt-1">
-            Última actualización: Abril 2026
+            Última actualización: Diciembre 2026
           </p>
         </div>
       </footer>
     </article>
   </main>
 </Layout>
+
+<script is:inline>
+  // El botón solo aparece cuando el CMP de Google está activo para este visitante.
+  window.googlefc = window.googlefc || {};
+  window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  window.googlefc.callbackQueue.push({
+    CONSENT_API_READY: () => {
+      const button = document.getElementById("manage-consent");
+      button?.classList.remove("hidden");
+      button?.addEventListener("click", () =>
+        window.googlefc.showRevocationMessage(),
+      );
+    },
+  });
+</script>

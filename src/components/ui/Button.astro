@@ -9,21 +9,21 @@ interface Props {
 const { href, id, class: className, variant = "primary" } = Astro.props;
 
 const baseStyles =
-  "inline-flex items-center justify-center transition-all duration-300 active:scale-95 select-none touch-manipulation";
+  "inline-flex items-center justify-center transition-all duration-300 select-none touch-manipulation";
 
 const variantStyles = {
   primary: {
-    base: "px-6 py-3 min-h-[44px] text-sm md:text-base font-bold rounded-xl shadow-sm",
+    base: "px-6 py-3 min-h-[44px] text-sm font-medium rounded-lg",
     colors:
-      "bg-slate-900 text-white hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-500 border border-transparent dark:border-blue-400/20 shadow-blue-900/10",
+      "bg-slate-900 text-white hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-500 border border-transparent dark:border-blue-400/20",
   },
   outline: {
-    base: "px-6 py-3 min-h-[44px] text-sm md:text-base font-bold rounded-xl",
+    base: "px-6 py-3 min-h-[44px] text-sm font-medium rounded-lg",
     colors:
-      "bg-transparent border-2 border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800",
+      "bg-transparent border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800",
   },
   ghost: {
-    base: "px-6 py-3 min-h-[44px] text-sm md:text-base font-bold rounded-xl",
+    base: "px-6 py-3 min-h-[44px] text-sm font-medium rounded-lg",
     colors:
       "bg-transparent text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 shadow-none",
   },

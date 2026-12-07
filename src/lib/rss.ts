@@ -3,6 +3,7 @@ import { SOURCES, type NewsItem, type Category } from "../config/newsConfig";
 import { slugForItem } from "./slug";
 
 const MAX_CONCURRENT_FETCHES = 5;
+const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 
 const fetchWithConcurrencyLimit = async <T, R>(
   items: T[],
@@ -26,11 +27,19 @@ const fetchWithConcurrencyLimit = async <T, R>(
   return results;
 };
 
+// fullText es el texto que trae el feed; sirve para resumir y no se guarda.
+export type FetchedItem = NewsItem & { fullText: string };
+
 const transformItem = (
   item: VenusRssItem,
   sourceName: string,
   category: Category,
-): NewsItem => {
+): FetchedItem | null => {
+  // Sin fecha válida no se puede saber si la noticia es actual.
+  const published = new Date(item.pubDate ?? "").getTime();
+  if (!item.link || Number.isNaN(published)) return null;
+  if (Date.now() - published > MAX_AGE_MS) return null;
+
   const htmlContent = item.content || item.description || "";
 
   const rawSnippet = htmlContent
@@ -38,12 +47,13 @@ const transformItem = (
     .replace(/\s+/g, " ")
     .trim();
 
-  const link = item.link || "#";
+  const link = item.link;
 
   return {
+    fullText: rawSnippet,
     title: (item.title || "Sin título").trim(),
     link,
-    pubDate: item.pubDate || new Date().toISOString(),
+    pubDate: item.pubDate!,
     contentSnippet:
       rawSnippet.slice(0, 160) + (rawSnippet.length >= 160 ? "..." : ""),
     category,
@@ -53,7 +63,7 @@ const transformItem = (
   };
 };
 
-const fetchNewsForSources = async (): Promise<NewsItem[]> => {
+const fetchNewsForSources = async (): Promise<FetchedItem[]> => {
   const selectedSources = Object.entries(SOURCES).flatMap(([cat, srcs]) =>
     srcs.map((s) => ({ ...s, category: cat as Category })),
   );
@@ -78,8 +88,8 @@ const fetchNewsForSources = async (): Promise<NewsItem[]> => {
         return [];
       }
 
-      return data.items.map((item) =>
-        transformItem(item, source.name, source.category),
+      return data.items.flatMap(
+        (item) => transformItem(item, source.name, source.category) ?? [],
       );
     },
   );
@@ -87,5 +97,5 @@ const fetchNewsForSources = async (): Promise<NewsItem[]> => {
   return newsGroups.flat();
 };
 
-export const fetchAllNews = async (): Promise<NewsItem[]> =>
+export const fetchAllNews = async (): Promise<FetchedItem[]> =>
   fetchNewsForSources();

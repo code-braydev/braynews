@@ -4,6 +4,11 @@ export const prerender = true;
 import Layout from "../layouts/Layout.astro";
 import NewsCard from "../components/new/NewCard.astro";
 import { getAllNews } from "../lib/newsService";
+import { CATEGORIES, CATEGORY_KEYS } from "../config/newsConfig";
+
+const categoryLabels = Object.fromEntries(
+  CATEGORY_KEYS.map((key) => [key, CATEGORIES[key].label]),
+);
 
 const todasLasNoticias = getAllNews();
 
@@ -11,26 +16,26 @@ const [noticiaPrincipal, ...otrasNoticias] = todasLasNoticias;
 ---
 
 <Layout
-  title="BrayNews - Noticias de Montería, Córdoba y el Mundo | Actualidad de BrayDev"
-  description="BrayNews: Tu portal de noticias inteligente. Lee lo último sobre tecnología, deportes, política, finanzas y noticias locales de Montería y Córdoba."
-  keywords="BrayNews, noticias Montería, noticias Córdoba, noticias Colombia, portal de noticias, actualidad en tiempo real, noticias de BrayDev, tecnología, deportes, política, finanzas"
+  title="IndeXario | Noticias de Montería, Córdoba y el mundo"
+  description="IndeXario: las noticias en un solo índice. Lee lo último sobre tecnología, deportes, política, finanzas y noticias locales de Montería y Córdoba."
+  keywords="IndeXario, noticias Montería, noticias Córdoba, noticias Colombia, portal de noticias, actualidad en tiempo real, tecnología, deportes, política, finanzas"
 >
   <main class="max-w-7xl mx-auto px-4 py-8">
-    <header class="mb-12">
+    <header class="mb-8">
       <h1
         id="home-heading"
-        class="text-4xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
+        class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 dark:text-white"
       >
-        Últimas Noticias
+        Últimas noticias
       </h1>
-      <p id="home-sub" class="text-slate-600 dark:text-slate-400 font-medium">
-        La actualidad de Montería y el mundo en un solo lugar.
+      <p id="home-sub" class="mt-1 text-slate-600 dark:text-slate-400">
+        Las noticias de Montería, Colombia y el mundo, en un solo índice.
       </p>
     </header>
 
     {
       noticiaPrincipal && (
-        <section class="mb-16">
+        <section class="mb-12">
           <NewsCard noticia={noticiaPrincipal} variant="featured" headingLevel="h2" />
         </section>
       )
@@ -38,7 +43,7 @@ const [noticiaPrincipal, ...otrasNoticias] = todasLasNoticias;
     <section>
       <div class="flex items-center gap-4 mb-8">
         <h2
-          class="text-2xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
+          class="text-xl font-bold text-slate-900 dark:text-white"
         >
           Más para leer
         </h2>
@@ -52,15 +57,7 @@ const [noticiaPrincipal, ...otrasNoticias] = todasLasNoticias;
   </main>
 </Layout>
 
-<script is:inline>
-  const CAT_LABELS = {
-    tecnologia: "Tecnología",
-    deportes: "Deportes",
-    politica: "Política",
-    finanzas: "Finanzas",
-    local: "Montería y Córdoba",
-    general: "General",
-  };
+<script is:inline define:vars={{ categoryLabels }}>
 
   const grid = document.getElementById("news-grid");
 
@@ -97,7 +94,7 @@ const [noticiaPrincipal, ...otrasNoticias] = todasLasNoticias;
       cards.forEach((card) => grid.appendChild(card));
 
       const top = ranked[0];
-      const label = CAT_LABELS[top] || top;
+      const label = categoryLabels[top] || top;
       const heading = document.getElementById("home-heading");
       const sub = document.getElementById("home-sub");
 
