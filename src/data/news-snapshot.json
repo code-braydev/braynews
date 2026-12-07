@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:23:41.690Z",
+  "generatedAt": "2026-12-07T09:29:55.426Z",
   "items": [
     {
       "title": "Miedo e incertidumbre por la retirada de los ‘cascos azules’ del sur de Líbano: “Abrirá la puerta al caos”",
@@ -29,7 +29,6 @@
       "sourceName": "Genbeta",
       "thumbnail": "https://i.blogs.es/5326cf/trabajador/1024_2000.jpeg",
       "slug": "un-trabajador-con-34-anos-de-antiguedad-pierde-50-531-25-euros-de-indemnizacion--8ad939",
-      "resumenVersion": 2,
       "resumen": "Un auxiliar de recepción de Carrefour, con 34 años de antigüedad, fue declarado incapacitado permanente total por la Seguridad Social tras un accidente que le dejó problemas de movilidad en el brazo izquierdo. A pesar de su deseo de seguir trabajando, la empresa evaluó la posibilidad de un puesto compatible y, al no encontrar uno adecuado, decidió extinguir su contrato. El juzgado de Jaén inicialmente reconoció el derecho del trabajador a una indemnización, pero el Tribunal Superior de Justicia de Andalucía revocó la resolución que otorgaba a Carrefour la opción de reincorporarlo o pagarle 50.531,25 €. El trabajador recibió un burofax el 19 de mayo de 2025 indicando que el despido entraría en vigor el 27 de marzo, fecha anterior a la reforma del Estatuto de los Trabajadores. La corte exigió que Carrefour demostrara haber intentado adaptar o reubicar al trabajador; tras analizar la viabilidad de un puesto de auxiliar administrativo, se concluyó que el trabajador no tenía la formación necesaria y que la plantilla ya estaba sobredimensionada. Por ello, se declaró procedente la extinción y se revocó la resolución de primera instancia, dejando al trabajador sin indemnización.",
       "tags": [
         "carrefour",
@@ -37,7 +36,8 @@
         "indemnizacion",
         "despido",
         "trabajador"
-      ]
+      ],
+      "resumenVersion": 2
     },
     {
       "title": "La carrera secreta de la NSA para frenar a la IA: \"No hay forma de mantener un monopolio sobre las matemáticas\"",
@@ -47,7 +47,16 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/7f76f9/lupa-iluminando-un-candado-digital/1024_2000.jpeg",
-      "slug": "la-carrera-secreta-de-la-nsa-para-frenar-a-la-ia-no-hay-forma-de-mantener-un-mon-49c15a"
+      "slug": "la-carrera-secreta-de-la-nsa-para-frenar-a-la-ia-no-hay-forma-de-mantener-un-mon-49c15a",
+      "resumenVersion": 2,
+      "resumen": "La Agencia de Seguridad Nacional de Estados Unidos ha intervenido para frenar las investigaciones con inteligencia artificial enfocadas en la criptografía actual. Firmas como Google, OpenAI y Anthropic frenaron sus desarrollos tras peticiones del organismo de inteligencia, después de descubrir que avanzaban más rápido de lo previsto en el hallazgo de vulnerabilidades en el cifrado de datos. Para evitar riesgos de seguridad nacional, la agencia contempla implementar permisos de seguridad obligatorios para los investigadores, fijar restricciones sobre los descubrimientos comerciales y revisar previamente cualquier avance relevante. Las medidas buscan acelerar el paso hacia estándares de criptografía poscuántica para evitar la interceptación de información por parte de competidores extranjeros como China. Esta intervención gubernamental marca el mayor intento de regulación sobre la tecnología criptográfica registrado desde la década de 1990, generando inquietud en la industria por la pérdida de competitividad global y las restricciones sobre los científicos internacionales.",
+      "tags": [
+        "nsa",
+        "inteligencia artificial",
+        "criptografia",
+        "seguridad nacional",
+        "openai"
+      ]
     },
     {
       "title": "Accidente de tránsito en la vía Bogotá-Tunja: choque de varios vehículos provocó congestión antes del Puente de Boyacá",
@@ -578,7 +587,7 @@
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/Magola-Diciembre-7-atentando.png?quality=60&#038;w=1024",
       "slug": "atentado-o-polvora-de-navidad-686b3e",
       "resumenVersion": 2,
-      "intentos": 1
+      "intentos": 2
     },
     {
       "title": "El salario mínimo: entre la demagogia y la economía",
@@ -610,7 +619,7 @@
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/GoVa-Pajaro-bomba.png?quality=60&#038;w=1024",
       "slug": "pajaro-bomba-509482",
       "resumenVersion": 2,
-      "intentos": 1
+      "intentos": 2
     },
     {
       "title": "¿Qué dice el tigre De la Espriella? Opacidad informativa",
@@ -622,7 +631,7 @@
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/Mheo-Que-dice-el-tigre.png?quality=60&#038;w=1024",
       "slug": "que-dice-el-tigre-de-la-espriella-opacidad-informativa-09d5c8",
       "resumenVersion": 2,
-      "intentos": 1
+      "intentos": 2
     },
     {
       "title": "Los destinos más económicos para viajar con presupuestos desde US$25 diarios",
@@ -1225,7 +1234,16 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "moody-s-ratings-no-ve-espacio-para-subir-la-calificacion-soberana-de-colombia-5de588"
+      "slug": "moody-s-ratings-no-ve-espacio-para-subir-la-calificacion-soberana-de-colombia-5de588",
+      "resumenVersion": 2,
+      "resumen": "Representantes de la agencia calificadora Moody’s Ratings descartaron una mejora en la nota soberana de Colombia, que actualmente se ubica en el grado de inversión Baa3 con perspectiva estable. Según los analistas, ni siquiera la aprobación de la versión más ambiciosa de la Ley de Rescate propuesta por el Ministerio de Hacienda aportaría la estabilidad requerida para reducir el endeudamiento público. Las finanzas de la nación enfrentan un margen de maniobra sumamente ajustado debido a la inflexibilidad del gasto estatal, donde el 85 % de los recursos está asignado a compromisos obligatorios como subsidios, salud o pensiones. Para estabilizar el volumen de la deuda, el país necesita concretar un ajuste fiscal cercano al 2,5 % del producto interno bruto. Los expertos destacaron que el principal motor del crecimiento de las obligaciones es el costo de los intereses acumulados, lo cual condiciona la resiliencia del Estado frente a eventuales perturbaciones económicas.",
+      "tags": [
+        "moody's",
+        "colombia",
+        "calificacion soberana",
+        "ley de rescate",
+        "deuda publica"
+      ]
     },
     {
       "title": "“Esperamos terminar la evaluación y que El Dorado Max se adjudique el próximo año”",
@@ -1235,7 +1253,16 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "esperamos-terminar-la-evaluacion-y-que-el-dorado-max-se-adjudique-el-proximo-ano-249894"
+      "slug": "esperamos-terminar-la-evaluacion-y-que-el-dorado-max-se-adjudique-el-proximo-ano-249894",
+      "resumenVersion": 2,
+      "resumen": "El presidente de la empresa Odinsa, Jean Pierre Serani, detalló las proyecciones para el proyecto de ampliación El Dorado Max, una iniciativa privada desarrollada junto a su socio Macquarie. Se prevé que la evaluación con la Agencia Nacional de Infraestructura (ANI) y la Aerocivil concluya a inicios de 2027, con la meta de lograr su adjudicación antes de finalizar ese año. La obra requerirá una inversión aproximada de 13 billones de pesos y busca incrementar la capacidad del terminal aéreo a 73 millones de pasajeros y 1,3 millones de toneladas de carga anuales. Serani explicó que las obras se realizarán por etapas sin interrumpir la operación del aeropuerto, que proyecta cerrar 2026 cerca de su límite operativo. Adicionalmente, el ejecutivo mencionó otros proyectos significativos, como Conexión Centro para conectar el Eje Cafetero con el Valle del Cauca, y la adquisición total de la empresa Ticsa en México por cerca de 90 millones de dólares para incursionar en el sector de agua.",
+      "tags": [
+        "odinsa",
+        "el dorado max",
+        "aeropuerto",
+        "infraestructura",
+        "colombia"
+      ]
     },
     {
       "title": "De magos y de brujos (IV)",
@@ -1397,7 +1424,157 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/DSCFFPXOVNBKLHOH7RFMXX5VJY.jpg?auth=67696fe4f7b41ddb0a2c6e71144747d34eb75188c1899142018edb55a9269aee",
-      "slug": "el-calvario-de-una-ludopata-brasilena-con-deudas-para-20-anos-soy-una-muerta-en--92c004"
+      "slug": "el-calvario-de-una-ludopata-brasilena-con-deudas-para-20-anos-soy-una-muerta-en--92c004",
+      "resumenVersion": 2,
+      "resumen": "Alcione dos Santos Soares, de 49 años, relata su calvario como ludópata en Brasil: acumula deudas superiores a 300.000 reales (53.000 dólares) con cuatro prestamistas informales que cobran intereses del 20 %, y estima necesitar unos 20 años para saldarlas. Tras perder su bar, trabaja limpiando habitaciones por 1.800 reales mensuales, ingreso que destina íntegramente a los pagos, dependiendo de su marido para gastos básicos. El presidente Lula prohibió casinos virtuales y apuestas digitales ante una epidemia que, según el Banco Central, absorbía el 20 % de la masa salarial; cinco millones de brasileños quedaron impedidos de apostar (exclusión voluntaria, bloqueo por ayudas sociales o renegociación de deudas). Sin embargo, el mercado ilegal persiste en celulares, alimentado por publicidad en TikTok y YouTube, lo que provocó una recaída de Soares. La alfabetización financiera avanza más lento que la bancarización, y muchos no distinguen crédito de apuesta. Brasil prohibió casinos en los años cuarenta, pero tolera el jogo do bicho, una lotería popular.",
+      "tags": [
+        "ludopatía",
+        "brasil",
+        "deudas",
+        "apuestas",
+        "lula",
+        "usureros"
+      ]
+    },
+    {
+      "title": "Cosas que les llegan a los cubanos del cielo y del mar",
+      "link": "https://elpais.com/opinion/2026-12-07/cosas-que-les-llegan-a-los-cubanos-del-cielo-y-del-mar.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "Del mar: paquetes de galletas María, botes de espuma de afeitar, champú, perfume, golosinas, ventiladores, frigoríficos. Del aire: octavillas que reclaman democ...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/377WRNHXSBNMNOGTQ2VUWLOCVY.jpg?auth=5737478a53c983294999d4d99136c8049986b96f004f686e31952b5a8cbbf708",
+      "slug": "cosas-que-les-llegan-a-los-cubanos-del-cielo-y-del-mar-0b18af",
+      "resumenVersion": 2,
+      "resumen": "En diez días, Cuba vivió dos episodios extraordinarios que saturaron las redes: el naufragio del carguero panameño Halima frente a Artemisa el 26 de noviembre —con un fallecido, un desaparecido y 13 rescatados— y el sobrevuelo de una avioneta canadiense que lanzó octavillas prodemocracia sobre La Habana. Del mar llegaron galletas, champú, perfumes, ventiladores y neveras; del aire, papeles que exigían libertades de expresión, religión, prensa, reunión y pensamiento, además de elecciones libres, junto a carne seca y medicinas. Cientos de personas recorrieron kilómetros de costa para recoger la carga arrastrada por la corriente, mientras las autoridades cerraron el acceso y decomisaron lo hallado. La avioneta, piloteada por un canadiense con su perro, generó la ilusión momentánea de que caían billetes. Estos hallazgos reflejan la escasez extrema en la isla, sumida en su peor crisis en décadas por sanciones y colapso energético: productos básicos inalcanzables y derechos políticos vedados en un sistema de partido único. La tragedia, la necesidad y el humor se entrelazan en los testimonios ciudadanos.",
+      "tags": [
+        "cuba",
+        "naufragio",
+        "avioneta",
+        "octavillas",
+        "crisis humanitaria",
+        "escasez"
+      ]
+    },
+    {
+      "title": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "La derechización no empezó el 29-N. Alcanzó ese día su récord, sí, pero había empezado antes. Y no solo en elecciones previas. También en las mentes de la gente...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/UTX2Z7QJ65A5JOIE7FGPBDTTGA.jpg?auth=84a80d8226333e84e50e73635c54cd486dabf15a5ba4551f6b355505488a72f2",
+      "slug": "la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-0969bc",
+      "resumenVersion": 2,
+      "resumen": "Un análisis de encuestas revela un desplazamiento ideológico sostenido hacia la derecha en España, que culminó el 29 de noviembre con la primera mayoría absoluta del voto a partidos derechistas estatales en elecciones generales, superando el 50 % frente al 36 % de la izquierda, una diferencia de más de cuatro millones de votos. El fenómeno no es coyuntural: desde 2024 la suma de PP y Vox supera holgadamente el 50 % en comicios autonómicos. Los expertos atribuyen el giro a factores como la inflación, el desgaste del gobierno, casos de corrupción y crisis migratorias, pero subrayan una transformación cultural profunda en actitudes hacia inmigración, igualdad, derechos LGTBIQ+, modelo territorial, impuestos y gasto público. Las encuestas de 40dB, Ipsos y CIS coinciden en que la derecha ha ganado terreno en la disputa ideológica, aunque persisten bolsas de centroizquierda en temas como el Estado del bienestar.",
+      "tags": [
+        "derechización",
+        "españa",
+        "pp",
+        "vox",
+        "elecciones",
+        "ideología"
+      ]
+    },
+    {
+      "title": "“Ya soy canario aunque llegara en cayuco”",
+      "link": "https://elpais.com/espana/2026-12-07/ya-soy-canario-aunque-llegara-en-cayuco.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "Abdou almuerza en la barra, enfrascado en su teléfono móvil viendo una película con subtítulos en español. Parece que los cascos le aíslan del bullicio del bar,...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d",
+      "slug": "ya-soy-canario-aunque-llegara-en-cayuco-3dd799",
+      "resumenVersion": 2,
+      "resumen": "Tres jóvenes llegados a El Hierro en cayuco como menores no acompañados —Abdou y Cheikh, de Senegal, y Drissa, de Malí— relatan su integración en la isla. Tras pasar por un centro de menores, el dueño del Restaurante El Encuentro, Tito, gestionó sus permisos de trabajo y los contrató como camareros mientras cursan estudios de electricidad en Valverde. Los tres, ahora con acento canario, comparten turno y bromas con la clientela habitual, que los considera «canarios». En el bar se comentan las noticias sobre nuevas llegadas de cayucos y la política nacional; los jóvenes expresan su rechazo a Vox y su preocupación por el PP, mientras un cliente emigrante venezolano defiende su derecho a quedarse. La escena ilustra la convivencia cotidiana y la construcción de identidad de estos migrantes, que combinan trabajo, formación y participación en la vida social de la isla.",
+      "tags": [
+        "inmigración",
+        "menores no acompañados",
+        "integración",
+        "Canarias",
+        "trabajo",
+        "identidad"
+      ]
+    },
+    {
+      "title": "Alcasec, el hacker que inspira a los menores ciberdelincuentes",
+      "link": "https://elpais.com/espana/catalunya/2026-12-07/alcasec-el-hacker-que-inspira-a-los-menores-ciberdelincuentes.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "Cuando entraron a detenerle, el joven hacker trató de dificultar las cosas a la policía. “Intentó apagar el teléfono con una mano”, ilustra el jefe del Área Cen...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": null,
+      "slug": "alcasec-el-hacker-que-inspira-a-los-menores-ciberdelincuentes-e719e2",
+      "resumenVersion": 2,
+      "resumen": "La policía catalana ha detectado un aumento de menores implicados en ciberdelincuencia, representando el 40 % de las detenciones en los últimos dos años. El caso paradigmático es el de José Luis Huertas, alias Alcasec, quien a los 16 años dirigía la infraestructura tecnológica del grupo criminal Killsec, responsable de 200 ataques y un millar de víctimas globales, incluida la empresa pública Infraestructures.cat. Alcasec, detenido nuevamente en prisión por narcotráfico y el hackeo al puerto de Barcelona, exhibió sus ganancias ilícitas, atrayendo a jóvenes de entornos ordinarios que ven en la venta de datos y accesos una vía rápida de enriquecimiento. Los Mossos han arrestado a adolescentes autodidactas, como un estudiante de 17 años que sustrajo datos de 565 agentes y filtró información de figuras públicas argentinas, otro que vulneró la app de movilidad Smou para obtener viajes gratis y un tercero que accedió a la base de datos de ERC con fines de lucro. Los investigadores destacan el cambio de motivación ideológica a puramente económica, con compradores que usan la información para estafas.",
+      "tags": [
+        "ciberdelincuencia",
+        "menores",
+        "mossos",
+        "alcasec",
+        "killsec",
+        "datos"
+      ]
+    },
+    {
+      "title": "Un liderazgo representativo",
+      "link": "https://elpais.com/opinion/2026-12-07/un-liderazgo-representativo.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "La ONU atraviesa una profunda crisis en medio del creciente desorden internacional y justo cuando debe afrontar un cambio de liderazgo. Los problemas financiero...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/73ZYVOHWERDIFEV4Z7S5JIIDSU.jpg?auth=c0f101e245e570cdc065fee2372d616f75e84b1ff0f423be70a78dafb562b4dc",
+      "slug": "un-liderazgo-representativo-39c1a0",
+      "resumenVersion": 2,
+      "resumen": "La ONU enfrenta una crisis de liderazgo al no lograr consenso para suceder a António Guterres como secretario general a partir de enero. Las tensiones entre potencias (EE. UU., China, Rusia, Francia, Reino Unido) y problemas financieros han paralizado el proceso. En diez consultas informales del Consejo de Seguridad, la costarricense Rebeca Grynspan superó los nueve votos necesarios, convirtiéndose en la única candidata con amplio apoyo y potencial primera mujer en el cargo. Sin embargo, EE. UU. y Rusia la vetan. Washington promueve a Lana Nusseibeh (Emiratos Árabes), lo que rompería la rotación regional (turno de América Latina) y plantea dudas por la implicación emiratí en la guerra de Sudán. La fragmentación geopolítica, ejemplificada por la aparente sintonía Trump-Putin-Xi, debilita el multilateralismo. El artículo advierte que ignorar el consenso alrededor de Grynspan sería una mala señal para la credibilidad de la organización.",
+      "tags": [
+        "onu",
+        "secretario general",
+        "rebeca grynspan",
+        "consejo de seguridad",
+        "veto",
+        "multilateralismo"
+      ]
+    },
+    {
+      "title": "Caín",
+      "link": "https://elpais.com/opinion/2026-12-07/cain.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "Los episodios bíblicos han dado para mucho. Ni si quiera es sencilla la declaración “yo soy el que soy” con la que Dios respondió a Moisés delante de una zarza ...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/JZ32LMMEAFDM3BMEQ7BXEGEPDA.jpg?auth=013307e32288ea52aea30e6ff96b5e8f523fb5182a4df19d276c51f04dee6ded",
+      "slug": "cain-08f826",
+      "resumenVersion": 2,
+      "resumen": "En una columna de opinión, el autor reflexiona sobre la novela «Caín» de José Saramago, que reinterpretación el relato bíblico responsabilizando a Dios de la muerte de Abel y criticando su conducta en episodios como el sacrificio de Isaac o la destrucción de Sodoma y Gomorra. El texto destaca la lección que extrae del personaje divino que, tras castigar a Caín, evita la venganza fácil y advierte a los seguidores de Abel que no respondan a la maldad con violencia, protegiendo al fratricida con la amenaza de castigar siete veces a quien lo mate. El articulista confiesa que esa actitud le enseñó una lección vital sobre la no violencia y la misericordia, contrastando con la imagen de un dios exigente y destructivo que presenta Saramago.",
+      "tags": [
+        "saramago",
+        "caín",
+        "biblia",
+        "literatura",
+        "opinión",
+        "no violencia"
+      ]
+    },
+    {
+      "title": "La música canaria conquista las listas de España: “Vivimos una primavera cultural” en las islas",
+      "link": "https://elpais.com/cultura/2026-12-07/la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural-en-las-islas.html",
+      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
+      "contentSnippet": "Liverpool o Detroit en los 60, Jamaica en los 70, Chicago en los 80, Seattle en los 90, Puerto Rico en los 2000… ¿Canarias en los 20? La comparación es más que ...",
+      "category": "general",
+      "sourceName": "El País (América)",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/XKY2QPFVWBIWPMS6J4HIF5RKGI.jpg?auth=c2db39bc9f122369cd3160f071066763b79a65516616f1027a8414ddebdaeac1",
+      "slug": "la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural--ad4bb3",
+      "resumenVersion": 2,
+      "resumen": "La escena musical de Canarias está viviendo una «primavera cultural» que la ha catapultado a las listas de éxitos de España y Latinoamérica, impulsada principalmente por la música urbana —hip hop, reguetón, trap y R&B—. El fenómeno se compara con movimientos históricos de ciudades como Liverpool, Detroit o Seattle, y trasciende lo sonoro: también destacan escritoras como Andrea Abreu y Lana Corujo, cuya obra ha ganado repercusión nacional. Este auge rompe décadas de complejos insulares y sitúa al archipiélago como nuevo foco creativo, con una generación de artistas que mezcla raíces locales y tendencias globales para conquistar audiencias masivas.",
+      "tags": [
+        "canarias",
+        "musica urbana",
+        "cultura",
+        "listas de exito",
+        "escritoras",
+        "primavera cultural"
+      ]
     },
     {
       "title": "El legado de Michael Gardner: “En el alpinismo no se trata de tener éxito, sino de regresar a casa”",
@@ -1410,16 +1587,6 @@
       "slug": "el-legado-de-michael-gardner-en-el-alpinismo-no-se-trata-de-tener-exito-sino-de--393b41"
     },
     {
-      "title": "Cosas que les llegan a los cubanos del cielo y del mar",
-      "link": "https://elpais.com/opinion/2026-12-07/cosas-que-les-llegan-a-los-cubanos-del-cielo-y-del-mar.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "Del mar: paquetes de galletas María, botes de espuma de afeitar, champú, perfume, golosinas, ventiladores, frigoríficos. Del aire: octavillas que reclaman democ...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/377WRNHXSBNMNOGTQ2VUWLOCVY.jpg?auth=5737478a53c983294999d4d99136c8049986b96f004f686e31952b5a8cbbf708",
-      "slug": "cosas-que-les-llegan-a-los-cubanos-del-cielo-y-del-mar-0b18af"
-    },
-    {
       "title": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
       "link": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
       "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
@@ -1430,46 +1597,6 @@
       "slug": "feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cart-9b59d4"
     },
     {
-      "title": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "La derechización no empezó el 29-N. Alcanzó ese día su récord, sí, pero había empezado antes. Y no solo en elecciones previas. También en las mentes de la gente...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/UTX2Z7QJ65A5JOIE7FGPBDTTGA.jpg?auth=84a80d8226333e84e50e73635c54cd486dabf15a5ba4551f6b355505488a72f2",
-      "slug": "la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-0969bc"
-    },
-    {
-      "title": "“Ya soy canario aunque llegara en cayuco”",
-      "link": "https://elpais.com/espana/2026-12-07/ya-soy-canario-aunque-llegara-en-cayuco.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "Abdou almuerza en la barra, enfrascado en su teléfono móvil viendo una película con subtítulos en español. Parece que los cascos le aíslan del bullicio del bar,...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d",
-      "slug": "ya-soy-canario-aunque-llegara-en-cayuco-3dd799"
-    },
-    {
-      "title": "Alcasec, el hacker que inspira a los menores ciberdelincuentes",
-      "link": "https://elpais.com/espana/catalunya/2026-12-07/alcasec-el-hacker-que-inspira-a-los-menores-ciberdelincuentes.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "Cuando entraron a detenerle, el joven hacker trató de dificultar las cosas a la policía. “Intentó apagar el teléfono con una mano”, ilustra el jefe del Área Cen...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": null,
-      "slug": "alcasec-el-hacker-que-inspira-a-los-menores-ciberdelincuentes-e719e2"
-    },
-    {
-      "title": "Un liderazgo representativo",
-      "link": "https://elpais.com/opinion/2026-12-07/un-liderazgo-representativo.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "La ONU atraviesa una profunda crisis en medio del creciente desorden internacional y justo cuando debe afrontar un cambio de liderazgo. Los problemas financiero...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/73ZYVOHWERDIFEV4Z7S5JIIDSU.jpg?auth=c0f101e245e570cdc065fee2372d616f75e84b1ff0f423be70a78dafb562b4dc",
-      "slug": "un-liderazgo-representativo-39c1a0"
-    },
-    {
       "title": "El criptodrama y “los descubrimientos”",
       "link": "https://elpais.com/opinion/2026-12-07/el-criptodrama-y-los-descubrimientos.html",
       "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
@@ -1477,7 +1604,9 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/45VAJKV6FBAMTLO7NNKOIAXDSU.jpg?auth=9fb0f5eec0102448d60ba824579f097d17deea55177d01d1eb70edd9db5f74f2",
-      "slug": "el-criptodrama-y-los-descubrimientos-3fc1ff"
+      "slug": "el-criptodrama-y-los-descubrimientos-3fc1ff",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Los derechos humanos como antídoto frente a la polarización",
@@ -1487,7 +1616,9 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/UNRH4SB4BVHRHGKBS3Z7TY4WIQ.jpg?auth=73e76c3043b68240cf8b043b136d20438be9d11e6e2399d064819d305c9ea288",
-      "slug": "los-derechos-humanos-como-antidoto-frente-a-la-polarizacion-11f1b9"
+      "slug": "los-derechos-humanos-como-antidoto-frente-a-la-polarizacion-11f1b9",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "El Roto: dudas",
@@ -1497,27 +1628,9 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/EUWGF4WJBRHYXF6UCFZHUI4KFA.jpg?auth=27895cdc6499a749663937a108df4222f641e5b37778b5eaef97379f3c2c774d",
-      "slug": "el-roto-dudas-42107e"
-    },
-    {
-      "title": "Caín",
-      "link": "https://elpais.com/opinion/2026-12-07/cain.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "Los episodios bíblicos han dado para mucho. Ni si quiera es sencilla la declaración “yo soy el que soy” con la que Dios respondió a Moisés delante de una zarza ...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/JZ32LMMEAFDM3BMEQ7BXEGEPDA.jpg?auth=013307e32288ea52aea30e6ff96b5e8f523fb5182a4df19d276c51f04dee6ded",
-      "slug": "cain-08f826"
-    },
-    {
-      "title": "La música canaria conquista las listas de España: “Vivimos una primavera cultural” en las islas",
-      "link": "https://elpais.com/cultura/2026-12-07/la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural-en-las-islas.html",
-      "pubDate": "Mon, 07 Dec 2026 04:30:01 GMT",
-      "contentSnippet": "Liverpool o Detroit en los 60, Jamaica en los 70, Chicago en los 80, Seattle en los 90, Puerto Rico en los 2000… ¿Canarias en los 20? La comparación es más que ...",
-      "category": "general",
-      "sourceName": "El País (América)",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/XKY2QPFVWBIWPMS6J4HIF5RKGI.jpg?auth=c2db39bc9f122369cd3160f071066763b79a65516616f1027a8414ddebdaeac1",
-      "slug": "la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural--ad4bb3"
+      "slug": "el-roto-dudas-42107e",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Estilo de vida, estilo de muerte",
@@ -1527,7 +1640,9 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/I2EBZVIAKVAGPB76BVA4J3W5JA.jpg?auth=be4713a789c260b22c78e314604e4d9c20a7a06b7cdc229c17edcaf335fa70d0",
-      "slug": "estilo-de-vida-estilo-de-muerte-2680af"
+      "slug": "estilo-de-vida-estilo-de-muerte-2680af",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Nuevas trapisondas para la pantalla",
@@ -1537,7 +1652,9 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/DDDIDSW44BNJFGLCDJ32TOYETI.jpg?auth=7b19e7a337c0035133d6f2030342548ac19fc17c10d593b18d8207280b144770",
-      "slug": "nuevas-trapisondas-para-la-pantalla-9e6f8b"
+      "slug": "nuevas-trapisondas-para-la-pantalla-9e6f8b",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "El privilegio blanco: ¿las canas visibles solo aceptables entre las más poderosas?",
@@ -1547,7 +1664,9 @@
       "category": "general",
       "sourceName": "El País (América)",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/UW7DVZNW4JHB7LNIDSZO6UEFNA.jpg?auth=37d54533a13dcdbe2bef6f27afdb2e94f2974d4101e6b911f265c496fa4e1f2d",
-      "slug": "el-privilegio-blanco-las-canas-visibles-solo-aceptables-entre-las-mas-poderosas-290dfe"
+      "slug": "el-privilegio-blanco-las-canas-visibles-solo-aceptables-entre-las-mas-poderosas-290dfe",
+      "resumenVersion": 2,
+      "intentos": 1
     },
     {
       "title": "El pisotón que flipas de Tchouameni",
@@ -1708,7 +1827,7 @@
       "sourceName": "ESPN",
       "thumbnail": null,
       "slug": "jashari-salvo-a-milan-con-un-golazo-y-lo-mete-de-lleno-en-la-pelea-por-la-serie--e87687",
-      "intentos": 1,
+      "intentos": 2,
       "resumenVersion": 2
     },
     {
@@ -1719,7 +1838,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "kudus-marco-un-golazo-y-adelanto-a-tottenham-vs-arsenal-2cc4f7"
+      "slug": "kudus-marco-un-golazo-y-adelanto-a-tottenham-vs-arsenal-2cc4f7",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Premier League revela el veredicto completo contra Manchester City",
@@ -1729,7 +1850,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "premier-league-revela-el-veredicto-completo-contra-manchester-city-a3eddb"
+      "slug": "premier-league-revela-el-veredicto-completo-contra-manchester-city-a3eddb",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Max Verstappen logró una victoria memorable en el GP de Abu Dhabi",
@@ -1739,7 +1862,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "max-verstappen-logro-una-victoria-memorable-en-el-gp-de-abu-dhabi-f5e80f"
+      "slug": "max-verstappen-logro-una-victoria-memorable-en-el-gp-de-abu-dhabi-f5e80f",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Max Verstappen, tras su éxito en Abu Dhabi: \"Fue una semana muy emotiva\"",
@@ -1749,7 +1874,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "max-verstappen-tras-su-exito-en-abu-dhabi-fue-una-semana-muy-emotiva-c69484"
+      "slug": "max-verstappen-tras-su-exito-en-abu-dhabi-fue-una-semana-muy-emotiva-c69484",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Red Bull se quedó con el tercer lugar de Constructores y se lleva un cheque más jugoso",
@@ -1759,7 +1886,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "red-bull-se-quedo-con-el-tercer-lugar-de-constructores-y-se-lleva-un-cheque-mas--e76f18"
+      "slug": "red-bull-se-quedo-con-el-tercer-lugar-de-constructores-y-se-lleva-un-cheque-mas--e76f18",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "La alerta cuántica lleva a la industria de la ciberseguridad a máximos históricos ante un nuevo ciclo inversor",
@@ -1789,7 +1918,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/08/6ac86634b436d.r_d.645-258-0.jpeg",
-      "slug": "creerse-el-personaje-petalos-y-espinas-opinion-486b53"
+      "slug": "creerse-el-personaje-petalos-y-espinas-opinion-486b53",
+      "resumenVersion": 2,
+      "resumen": "La columnista Jenny Gámez reflexiona sobre el rol de los entrenadores en el fútbol moderno, citando a figuras como Pep Guardiola, Carlo Ancelotti, Jürgen Klopp y José Mourinho. Según el texto, los directores técnicos actúan más como administradores de recursos humanos que como estrategas de campo, y su éxito depende de la paciencia y de que los jugadores asimilen sus ideas. Gámez critica a quienes creen poder controlar el talento desde fuera, imponiendo esquemas rígidos que sofocan la creatividad de los futbolistas. Menciona a los técnicos Lucas González y David González, sugiriendo que deben abandonar su 'personaje' mediático, observar más la cancha y menos la tableta, y entender que su reconocimiento surge del trabajo colectivo. La pieza concluye que los entrenadores no deben buscar protagonismo en la foto, sino hacer que la foto ocurra. También se alude a la eliminación de Atlético Nacional de la final.",
+      "tags": [
+        "opinión",
+        "fútbol",
+        "entrenadores",
+        "talento",
+        "paciencia",
+        "atlético nacional"
+      ]
     },
     {
       "title": "Ximena Zuluaga, la actriz colombiana que llegó a EE. UU. con 300 dólares y cumplió su sueño",
@@ -1809,7 +1948,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b15db8fade6f.r_d.672-1033-0.jpeg",
-      "slug": "sebastian-montoya-a-pasar-pagina-en-el-2027-tras-una-temporada-gris-en-la-formul-cb5be8"
+      "slug": "sebastian-montoya-a-pasar-pagina-en-el-2027-tras-una-temporada-gris-en-la-formul-cb5be8",
+      "resumenVersion": 2,
+      "resumen": "Sebastián Montoya cerró una decepcionante temporada 2026 en la Fórmula 2 finalizando decimoséptimo en el campeonato con 34 puntos, muy por debajo de los 91 del año anterior. El piloto colombiano, de 21 años, sufrió la falta de competitividad del monoplaza de Prema Racing, equipo que abandonó antes de las dos últimas citas tras tensiones internas y críticas públicas de su padre, Juan Pablo Montoya. A pesar de los problemas, Montoya mostró destellos de velocidad con remontadas destacadas en Canadá, Mónaco y Austria, donde rozó la victoria en la carrera sprint. La campaña se saldó sin podios y con una racha de cinco Grandes Premios sin sumar. De cara a 2027, el piloto firmó con DAMS Lucas Oil, equipo con el que debutó en Catar y Abu Dabi logrando un noveno y un octavo puesto respectivamente. La próxima temporada se perfila como decisiva para consolidarse en la antesala de la Fórmula 1.",
+      "tags": [
+        "fórmula 2",
+        "sebastián montoya",
+        "dams lucas oil",
+        "prema racing",
+        "temporada 2026",
+        "automovilismo"
+      ]
     },
     {
       "title": "MLBPA comenzará a pagar estipendios durante cierre patronal",
@@ -1819,7 +1968,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "mlbpa-comenzara-a-pagar-estipendios-durante-cierre-patronal-7ab63d"
+      "slug": "mlbpa-comenzara-a-pagar-estipendios-durante-cierre-patronal-7ab63d",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Rosario Central le ganó un partido caliente a Boca y jugará la final del Clausura",
@@ -1829,7 +1980,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "rosario-central-le-gano-un-partido-caliente-a-boca-y-jugara-la-final-del-clausur-8f77c3"
+      "slug": "rosario-central-le-gano-un-partido-caliente-a-boca-y-jugara-la-final-del-clausur-8f77c3",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Pablo Repetto, orgulloso con su Santa Fe, sueña con la final y la estrella: &#039;Estamos ilusionados&#039;",
@@ -1839,17 +1992,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b160bb673947.r_d.459-362-1.jpeg",
-      "slug": "pablo-repetto-orgulloso-con-su-santa-fe-suena-con-la-final-y-la-estrella-039-est-fce7ba"
-    },
-    {
-      "title": "Así quedó el nuevo Metropolitano de Barranquilla: esta es la radiografía de la transformación que convirtió al estadio en el más grande de Colombia",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/asi-quedo-el-nuevo-metropolitano-de-barranquilla-esta-es-la-radiografia-de-la-transformacion-que-convirtio-al-estadio-en-el-mas-grande-de-colombia-3607505",
-      "pubDate": "2026-12-06T22:39:15-05:00",
-      "contentSnippet": "Motivados por dejar bien parada a la ciudad cuando albergara la Sudamericana 2026, &#039;Curramba&#039; hizo una obra que le dejó herencia más allá de la copa.",
-      "category": "general",
-      "sourceName": "El Tiempo",
-      "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b0256a563f98.r_d.1500-843-0.jpeg",
-      "slug": "asi-quedo-el-nuevo-metropolitano-de-barranquilla-esta-es-la-radiografia-de-la-tr-bbbfec"
+      "slug": "pablo-repetto-orgulloso-con-su-santa-fe-suena-con-la-final-y-la-estrella-039-est-fce7ba",
+      "resumenVersion": 2,
+      "resumen": "El entrenador de Santa Fe, Pablo Repetto, celebró la victoria 0-1 ante Once Caldas en Manizales con gol de Ómar Frasica, resultado que mantiene al equipo con opciones de alcanzar la final de la Liga. En rueda de prensa, Repetto destacó el buen momento del plantel, la paridad del cuadrangular y el respeto hacia el próximo rival, Medellín, al que enfrentarán en El Campín. El técnico manifestó su ilusión por llegar a la final y su intención de continuar al frente del club, resaltando la identidad de lucha y fe del equipo. Por su parte, Frasica expresó su satisfacción por volver a marcar tras superar lesiones y subrayó que el objetivo colectivo es conseguir otro título, aunque advirtió que deben mantener la humildad y jugar el próximo partido como una final. La racha positiva en Manizales, donde antes habían quedado eliminados, sirve de aprendizaje para el desenlace del torneo.",
+      "tags": [
+        "pablo repetto",
+        "santa fe",
+        "liga colombiana",
+        "omar frasica",
+        "final",
+        "fútbol"
+      ]
     },
     {
       "title": "Lucas González hizo autocrítica tras la eliminación y habló de lo que debe cambiar Nacional para volver a pelear por títulos",
@@ -1859,7 +2012,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/22/6b03a36555469.jpeg",
-      "slug": "lucas-gonzalez-hizo-autocritica-tras-la-eliminacion-y-hablo-de-lo-que-debe-cambi-b25fd7"
+      "slug": "lucas-gonzalez-hizo-autocritica-tras-la-eliminacion-y-hablo-de-lo-que-debe-cambi-b25fd7",
+      "resumenVersion": 2,
+      "resumen": "El técnico de Atlético Nacional, Lucas González, asumió la responsabilidad tras la eliminación del equipo en los cuadrangulares de la Liga BetPlay 2026-II, luego de perder 2-0 ante Independiente Medellín. González reconoció que el resultado es doloroso por la historia del club y la expectativa de la afición, y admitió que el objetivo de ser campeones no se cumplió. El entrenador señaló que la falta de gol fue uno de los factores determinantes en el mal rendimiento y anunció que se realizará una revisión profunda de lo ocurrido antes de planificar la temporada 2027. Aunque resta un partido para cerrar el calendario, González insistió en que las conclusiones deben tomarse con tranquilidad, pero con la conciencia de que la exigencia en Nacional es alta y se deben corregir los errores para volver a pelear por títulos.",
+      "tags": [
+        "futbol",
+        "atletico nacional",
+        "lucas gonzalez",
+        "liga betplay",
+        "eliminacion",
+        "autocrítica"
+      ]
     },
     {
       "title": "Así va la reclasificación: Medellín, Bucaramanga y Once Caldas ya aseguraron cupo a torneo internacional",
@@ -1869,7 +2032,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b162505f32cc.jpeg",
-      "slug": "asi-va-la-reclasificacion-medellin-bucaramanga-y-once-caldas-ya-aseguraron-cupo--a9f8e2"
+      "slug": "asi-va-la-reclasificacion-medellin-bucaramanga-y-once-caldas-ya-aseguraron-cupo--a9f8e2",
+      "resumenVersion": 2,
+      "resumen": "La reclasificación del fútbol colombiano definió ya varios cupos para torneos internacionales de 2027. Junior aseguró el puesto Colombia 1 en la fase de grupos de la Copa Libertadores como campeón del primer semestre; el otro cupo de grupos irá para el ganador del segundo torneo. Atlético Nacional, eliminado de la final, jugará la fase previa de Libertadores. Santa Fe ocupa la otra plaza de previa con 77 puntos, aunque América (76) aún puede arrebatársela si ninguno campeona. En la Copa Sudamericana, el campeón de la Copa BetPlay (América vs Once Caldas) tiene un cupo, y tres más salen de la tabla anual. Independiente Medellín (67 pts) y Atlético Bucaramanga (66) ya tienen asegurada, al menos, la Sudamericana, pero podrían ir a Libertadores si ganan la liga. La última plaza la disputan Deportivo Cali (65) y Millonarios (64) en un duelo directo el martes. Deportes Tolima (64, peor diferencia de gol) quedó fuera de competencias Conmebol por primera vez desde 2018.",
+      "tags": [
+        "futbol colombiano",
+        "copa libertadores",
+        "copa sudamericana",
+        "reclasificacion",
+        "atletico nacional",
+        "junior"
+      ]
     },
     {
       "title": "Video | Las polémicas de Wílmar Roldán desatan críticas, en el caótico clásico de la eliminación de Atlético Nacional",
@@ -1879,17 +2052,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b161eb729b2a.jpeg",
-      "slug": "video-las-polemicas-de-wilmar-roldan-desatan-criticas-en-el-caotico-clasico-de-l-26b11f"
-    },
-    {
-      "title": "Las canciones que no dejan de sonar en diciembre en el Caribe: estas son las historias que esconden sus letras",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/las-canciones-que-no-dejan-de-sonar-en-diciembre-en-el-caribe-estas-son-las-historias-que-esconden-sus-letras-3606869",
-      "pubDate": "2026-12-06T22:01:00-05:00",
-      "contentSnippet": "Amores perdidos, ausencias familiares y tradiciones de barrio dieron origen a las canciones que despiertan la nostalgia de la región.",
-      "category": "general",
-      "sourceName": "El Tiempo",
-      "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/04/6b1297872adaa.png",
-      "slug": "las-canciones-que-no-dejan-de-sonar-en-diciembre-en-el-caribe-estas-son-las-hist-536743"
+      "slug": "video-las-polemicas-de-wilmar-roldan-desatan-criticas-en-el-caotico-clasico-de-l-26b11f",
+      "resumenVersion": 2,
+      "resumen": "El clásico paisa del 6 de diciembre de 2026, válido por los cuadrangulares de la Liga BetPlay 2026-II, quedó marcado por las decisiones arbitrales de Wilmar Roldán. La primera polémica surgió por un posible penalti sobre Alfredo Morelos tras contacto con Alfonso Simarra; Roldán no sancionó y el VAR ratificó. Minutos después, con el DIM ganando 1-0 por gol de Juan Fernando Quintero, Andrés Reyes chocó accidentalmente con el árbitro, lo que derivó en un contragolpe detenido con falta de Jorman Campuzano sobre Juan José Córdoba; Roldán expulsó directamente al volante verdolaga y el VAR confirmó la roja. En el segundo tiempo, una disputa entre Néider Parra y Córdoba terminó con amarilla para este por simulación, aunque análisis posteriores indicaron que la infracción fue de Parra. Las actuaciones generaron protestas en ambos banquillos y encendieron el debate sobre el arbitraje en el fútbol colombiano.",
+      "tags": [
+        "fútbol",
+        "arbitraje",
+        "wilmar roldán",
+        "liga betplay",
+        "clásico paisa",
+        "var"
+      ]
     },
     {
       "title": "Tabla de posiciones de la Liga BetPlay: Medellín y Santa Fe se jugarán el paso a la final; Nacional, eliminado | Cuentas para la última fecha",
@@ -1899,27 +2072,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b161f218cf34.jpeg",
-      "slug": "tabla-de-posiciones-de-la-liga-betplay-medellin-y-santa-fe-se-jugaran-el-paso-a--e2ae8f"
-    },
-    {
-      "title": "Manifestantes opositores exigen a Sheinbaum una renovación del INE para las elecciones de 2027",
-      "link": "https://www.france24.com/es/video/20261207-manifestantes-opositores-exigen-a-sheinbaum-una-renovaci%C3%B3n-del-ine-para-las-elecciones-de-2027",
-      "pubDate": "Mon, 07 Dec 2026 02:49:44 GMT",
-      "contentSnippet": "Miles de manifestantes opositores al Gobierno de Claudia Sheinbaum salieron a las calles de Ciudad de México y otras ciudades del país, para exigir un organismo...",
-      "category": "general",
-      "sourceName": "France 24",
-      "thumbnail": "https://s.france24.com/media/display/a3486672-f1e7-11f1-8b94-7347ce762d59/w:1024/p:16x9/ES-20261206-191208-191407-CS.jpg",
-      "slug": "manifestantes-opositores-exigen-a-sheinbaum-una-renovacion-del-ine-para-las-elec-99618c"
-    },
-    {
-      "title": "Rozo Producciones presenta Las Mil y Una Noches en el Teatro Cassia",
-      "link": "https://www.elespectador.com/servicios/rozo-producciones-presenta-las-mil-y-una-noches-en-el-teatro-cassia/",
-      "pubDate": "Mon, 07 Dec 2026 02:43:19 +0000",
-      "contentSnippet": "Descubra de qué se trata esta puesta en escena y cómo disfrutarla con un beneficio exclusivo para suscriptores de El Espectador. Este sábado 12 de diciembre, el...",
-      "category": "general",
-      "sourceName": "El Espectador",
-      "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/DSC03262.jpg?quality=60&#038;w=1024",
-      "slug": "rozo-producciones-presenta-las-mil-y-una-noches-en-el-teatro-cassia-ce94f5"
+      "slug": "tabla-de-posiciones-de-la-liga-betplay-medellin-y-santa-fe-se-jugaran-el-paso-a--e2ae8f",
+      "resumenVersion": 2,
+      "resumen": "En la sexta jornada de los cuadrangulares semifinales de la Liga BetPlay, Independiente Medellín eliminó a Atlético Nacional al vencerlo 2-0 con goles de Juan Fernando Quintero y Alfonso Simarra. El Poderoso depende de sí mismo: si gana o empata contra Santa Fe en El Campín el miércoles avanzará a la final. Santa Fe, que llegó vivo tras derrotar a Once Caldas en Manizales con tanto de Ómar Fernández, debe ganar para clasificar. En el Grupo B, Millonarios lidera con +3 de diferencia de gol pese a perder ante Bucaramanga; necesita vencer a Cali y que los santandereanos no ganen o lo hagan por escaso margen. Bucaramanga (+1) está obligado a golear a América y esperar tropiezo azul. América, empatado en puntos, debe ganar a Bucaramanga y esperar derrota de Millonarios. La última fecha definirá a los dos finalistas del torneo.",
+      "tags": [
+        "liga betplay",
+        "cuadrangulares",
+        "medellín",
+        "santa fe",
+        "nacional",
+        "millonarios"
+      ]
     },
     {
       "title": "Santa Fe, con su fuego interior, venció al Once Caldas en Manizales y se ilusiona con la final: triunfazo del león",
@@ -1929,7 +2092,17 @@
       "category": "deportes",
       "sourceName": "El Tiempo Deportes",
       "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1606e8c56c2.r_d.440-363-0.jpeg",
-      "slug": "santa-fe-con-su-fuego-interior-vencio-al-once-caldas-en-manizales-y-se-ilusiona--1b381c"
+      "slug": "santa-fe-con-su-fuego-interior-vencio-al-once-caldas-en-manizales-y-se-ilusiona--1b381c",
+      "resumenVersion": 2,
+      "resumen": "Santa Fe logró una victoria 1-0 sobre Once Caldas en el estadio Palogrande de Manizales, en la quinta fecha del grupo A de los cuadrangulares semifinales. El partido se demoró media hora por una fuerte lluvia que dejó la cancha muy mojada. El único gol llegó al minuto 15 del primer tiempo: Nahuel Bustos remató en barrida, el arquero Joan Parra dio rebote y Ómar Frasica, suplente de Zapata, definió con potencia. Once Caldas tuvo opciones claras, como un cabezazo de Castaño tras error del portero Asprilla y un remate de Barrios antes del descanso, pero careció de puntería. Santa Fe también generó peligro con tiros de Rivaldo, Jhojan Torres y Olivera, y resistió los embates locales gracias a las atajadas de Asprilla. Con este triunfo, el equipo cardenal suma puntos clave y el miércoles definirá su pase a la final frente a Independiente Medellín en el Atanasio Girardot.",
+      "tags": [
+        "futbol",
+        "santa fe",
+        "once caldas",
+        "cuadrangulares",
+        "manizales",
+        "liga colombiana"
+      ]
     },
     {
       "title": "JuanFer amargó a su amigo Armani en la eliminación de Medellín a Nacional",
@@ -1939,7 +2112,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "juanfer-amargo-a-su-amigo-armani-en-la-eliminacion-de-medellin-a-nacional-657665"
+      "slug": "juanfer-amargo-a-su-amigo-armani-en-la-eliminacion-de-medellin-a-nacional-657665",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Medellín derrotó a Atlético Nacional en el clásico y es líder en el Grupo A de los cuadrangulares",
@@ -1949,7 +2124,9 @@
       "category": "deportes",
       "sourceName": "ESPN",
       "thumbnail": null,
-      "slug": "medellin-derroto-a-atletico-nacional-en-el-clasico-y-es-lider-en-el-grupo-a-de-l-c0387b"
+      "slug": "medellin-derroto-a-atletico-nacional-en-el-clasico-y-es-lider-en-el-grupo-a-de-l-c0387b",
+      "intentos": 1,
+      "resumenVersion": 2
     },
     {
       "title": "Medellín ganó el clásico que tenía que ganar, llega como líder a la última fecha del grupo A y eliminó a Atlético Nacional",
@@ -2059,7 +2236,16 @@
       "category": "tecnologia",
       "sourceName": "The Verge",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "slug": "trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-projects-86c097"
+      "slug": "trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-projects-86c097",
+      "resumenVersion": 2,
+      "resumen": "Según reportó The New York Times, la administración del expresidente estadounidense Donald Trump utilizó 300 millones de dólares provenientes de un acuerdo legal con TikTok para financiar proyectos de infraestructura en Washington D.C. Dichos fondos se destinaron a remodelaciones urbanas y arquitectónicas, incluyendo la construcción de un salón de eventos en la Casa Blanca y un proyecto paralizado de un arco. La suma original acordada en 2024 ascendió a 400 millones de dólares por violaciones a la Ley de Protección de la Privacidad Infantil en Línea. Aunque los documentos oficiales estipulaban inicialmente que el dinero debía entregarse al Tesoro de Estados Unidos, un vocero del Departamento de Justicia reveló que los recursos fueron depositados en una cuenta bancaria del Servicio de Parques Nacionales. Dicha cuenta estaba destinada a recolectar donaciones anónimas para las obras impulsadas por el mandatario. La confirmación oficial ocurrió luego de que el periódico detectara la misteriosa transferencia y rastreara su procedencia, mientras que TikTok declinó realizar declaraciones al respecto.",
+      "tags": [
+        "donald trump",
+        "tiktok",
+        "estados unidos",
+        "casa blanca",
+        "justicia"
+      ]
     },
     {
       "title": "Barcelona venció con claridad a Atlético Madrid y prolonga su ventaja como líder de LaLiga",
@@ -2119,7 +2305,16 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/869664346_1103887785756587_316367897247022017_n.jpg",
-      "slug": "lina-licona-brillo-en-las-pistas-internacionales-y-fue-elegida-deportista-del-an-dac266"
+      "slug": "lina-licona-brillo-en-las-pistas-internacionales-y-fue-elegida-deportista-del-an-dac266",
+      "resumenVersion": 2,
+      "resumen": "La atleta colombiana Lina Licona Torres, originaria de Boca de la Ceiba en la margen izquierda del río Sinú, fue nombrada Deportista del Año Montería 2026 tras una destacada actuación en pruebas de atletismo locales e internacionales. Representando a Colombia y a la Liga de Atletismo de Bogotá, la deportista acumuló múltiples reconocimientos a lo largo de la temporada. Entre sus logros internacionales resaltan una medalla de oro y dos de plata en los Juegos Suramericanos de Santa Fe, Argentina, así como un metal dorado, uno de plata y uno de bronce en el Campeonato Panamericano de Atletismo celebrado en Medellín. Asimismo, sumó tres preseas de plata en el Campeonato Iberoamericano de Lima y otra más en los Juegos Centroamericanos y del Caribe. En la esfera nacional, Licona se consagró como campeona de los 400 metros planos y registró su mejor marca personal en esta disciplina con un tiempo de 50,75 segundos.",
+      "tags": [
+        "lina licona",
+        "atletismo",
+        "deportista del año",
+        "montería",
+        "colombia"
+      ]
     },
     {
       "title": "Centro Democrático habla de “bodegas” en medio de choques con el abelardismo por tributaria",
@@ -2129,7 +2324,16 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/elespectador/AQPPPUKJCNAQ3FOS26CUGRJCAI.jpg?quality=60&#038;w=900",
-      "slug": "centro-democratico-habla-de-bodegas-en-medio-de-choques-con-el-abelardismo-por-t-efa595"
+      "slug": "centro-democratico-habla-de-bodegas-en-medio-de-choques-con-el-abelardismo-por-t-efa595",
+      "resumenVersion": 2,
+      "resumen": "La discusión de la reforma tributaria generó nuevos choques políticos entre la bancada del Centro Democrático y el gobierno del presidente electo Abelardo de la Espriella. La tensión incrementó tras las declaraciones de la ministra de Transporte, Elsa Noguera, quien afirmó que el aumento del precio del diésel no provino del Ejecutivo, señalando al Congreso de eliminar la exclusión tributaria al ACPM. En respuesta, congresistas uribistas como Andrés Forero y Juan Caicedo desmintieron a la funcionaria, sosteniendo que las propuestas fueron pactadas con las carteras de Hacienda y la Dian. Ante este escenario, el expresidente Álvaro Uribe Vélez denunció la existencia de campañas de desprestigio promovidas por redes o bodegas que culpaban a su colectivo del desmonte del subsidio, por lo cual ordenó a su bancada votar en contra del incremento. Por su parte, el director del partido, Gabriel Vallejo, defendió la gestión colectiva como contención para evitar la aplicación de IVA a insumos agrícolas, café y medicina prepagada.",
+      "tags": [
+        "centro democrático",
+        "reforma tributaria",
+        "colombia",
+        "álvaro uribe",
+        "abelardo de la espriella"
+      ]
     },
     {
       "title": "Joven de Lorica falleció luego de permanecer varios días en UCI tras un accidente de moto",
@@ -2139,7 +2343,16 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": null,
-      "slug": "joven-de-lorica-fallecio-luego-de-permanecer-varios-dias-en-uci-tras-un-accident-8e4e12"
+      "slug": "joven-de-lorica-fallecio-luego-de-permanecer-varios-dias-en-uci-tras-un-accident-8e4e12",
+      "resumenVersion": 2,
+      "resumen": "Un joven identificado como William Andrés Ballesteros Gómez, oriundo del corregimiento Los Monos en la zona rural del municipio de Lorica, falleció el domingo 6 de diciembre como consecuencia de las severas lesiones padecidas durante un siniestro vial en motocicleta. Tras el accidente, la víctima fue llevada a un centro médico de la ciudad de Montería, donde permaneció recluido en la Unidad de Cuidados Intensivos debido a la gravedad de su condición de salud. A pesar de los esfuerzos del personal médico por salvarle la vida y de las esperanzas de sus allegados durante su estancia hospitalaria, el joven no logró recuperarse de los traumatismos producidos. El desenlace fatal ha causado un profundo dolor y luto entre sus familiares, amigos y la comunidad en general del corregimiento Los Monos, quienes aguardaban la pronta recuperación del afectado y su posterior regreso al hogar.",
+      "tags": [
+        "lorica",
+        "accidente",
+        "montería",
+        "fallecimiento",
+        "uci"
+      ]
     },
     {
       "title": "¡Histórico! Betis venció 6-5 a Atlético con un gol agónico de Abde en la última jugada",
@@ -2159,7 +2372,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-18.09.15.jpeg",
-      "slug": "arauca-grito-campeon-emocionante-final-del-torneo-de-softbol-en-sahagun-8d928b"
+      "slug": "arauca-grito-campeon-emocionante-final-del-torneo-de-softbol-en-sahagun-8d928b",
+      "resumenVersion": 2,
+      "resumen": "El equipo de Arauca se coronó campeón del Torneo de Sóftbol celebrado en el Estadio Municipal de Sahagún al vencer en la final a Rosa Vieja, que obtuvo el subcampeonato. El certamen, respaldado por la administración municipal encabezada por el alcalde Jairo Balmaceda, reunió a deportistas y aficionados en una jornada de sana competencia e integración. Durante la premiación se reconocieron los desempeños individuales: Jairo Márquez como mejor bateador; Julián Doria líder en hits y carreras impulsadas; Javier Barboza en dobles; Ismael López en triples y jonrones; Franklin Sotomayor como mejor lanzador. En la faceta defensiva fueron exaltados Luis Rojas, Gustavo Mendoza, Pablo Beltrán, Marco Hernández, Johan Gómez, Luis Blanquicet, Javier Barboza y Jamir Zambrano. El torneo cerró con la celebración de Arauca y el reconocimiento al talento local, reforzando la pasión de los sahagunenses por el sóftbol y la importancia de promover espacios deportivos de integración.",
+      "tags": [
+        "sóftbol",
+        "arauca",
+        "sahagún",
+        "torneo deportivo",
+        "premiación",
+        "integración"
+      ]
     },
     {
       "title": "Sí se juega: Once Caldas vs. Santa Fe se retrasa media hora por lluvias que afectaron el césped del estadio Palogrande",
@@ -2212,16 +2435,6 @@
       "slug": "medellin-vs-nacional-minuto-a-minuto-los-dos-equipos-buscan-llegar-a-la-ultima-f-76e442"
     },
     {
-      "title": "Nelson Deossa y &#039;Cucho&#039; Hernández brillaron con golazos en la espectacular victoria de Betis 6-5 frente a Atlético de Madrid",
-      "link": "https://www.eltiempo.com/deportes/futbol-internacional/nelson-deossa-y-cucho-hernandez-brillaron-con-golazos-en-la-espectacular-victoria-de-betis-6-5-frente-a-atletico-de-madrid-3607463",
-      "pubDate": "2026-12-06T18:12:58-05:00",
-      "contentSnippet": "El mediocampista marcó desde fuera del área y participó en otra anotación, mientras el delantero también se hizo presente en el marcador.",
-      "category": "deportes",
-      "sourceName": "El Tiempo Deportes",
-      "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/14/6a7fc4514e2dd.r_d.1138-358-0.jpeg",
-      "slug": "nelson-deossa-y-039-cucho-039-hernandez-brillaron-con-golazos-en-la-espectacular-2ac45d"
-    },
-    {
       "title": "Capturan a alias ‘Jhon Efer’, tercer cabecilla de la estructura Andrés Patiño",
       "link": "https://www.chicanoticias.com/2026/12/06/alias-jhon-efer/",
       "pubDate": "Sun, 06 Dec 2026 23:01:36 +0000",
@@ -2232,16 +2445,6 @@
       "slug": "capturan-a-alias-jhon-efer-tercer-cabecilla-de-la-estructura-andres-patino-51f3cd"
     },
     {
-      "title": "Video | Jhon Arias sigue con motores encendidos: gol y otro título con Palmeras, al ganar la Copa Brasil",
-      "link": "https://www.eltiempo.com/deportes/futbol-internacional/video-jhon-arias-sigue-con-motores-encendidos-vea-su-golazo-con-palmeiras-en-la-final-de-la-copa-de-brasil-contra-gremio-3607446",
-      "pubDate": "2026-12-06T17:55:36-05:00",
-      "contentSnippet": "El volante colombiano se hizo presente con otra anotación, ratificando su gran momento.",
-      "category": "deportes",
-      "sourceName": "El Tiempo Deportes",
-      "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b15c7ab47513.r_d.1701-825-0.jpeg",
-      "slug": "video-jhon-arias-sigue-con-motores-encendidos-gol-y-otro-titulo-con-palmeras-al--2cbd4f"
-    },
-    {
       "title": "Joven recién graduado de bachiller perdió la vida en una quebrada de Puerto Libertador",
       "link": "https://www.chicanoticias.com/2026/12/06/puerto-libertador-13/",
       "pubDate": "Sun, 06 Dec 2026 22:35:17 +0000",
@@ -2249,7 +2452,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": null,
-      "slug": "joven-recien-graduado-de-bachiller-perdio-la-vida-en-una-quebrada-de-puerto-libe-82f091"
+      "slug": "joven-recien-graduado-de-bachiller-perdio-la-vida-en-una-quebrada-de-puerto-libe-82f091",
+      "resumenVersion": 2,
+      "resumen": "El joven Andrés Santiago Gómez Durango, quien acababa de graduarse de bachiller el viernes 4 de diciembre, falleció tras sufrir un incidente por inmersión en la quebrada Guadalajara, en Puerto Libertador, Córdoba. Fue auxiliado y trasladado al Hospital Local Divino Niño, donde se confirmó su deceso. La noticia generó gran conmoción en la comunidad, que pasaba de celebrar su logro académico a lamentar una pérdida inesperada. Familiares, amigos y conocidos expresaron mensajes de dolor y solidaridad, recordando los sueños e ilusiones del recién graduado. El municipio se encuentra de luto por la trágica desaparición del estudiante.",
+      "tags": [
+        "puerto libertador",
+        "córdoba",
+        "ahogamiento",
+        "graduación",
+        "joven",
+        "fallecimiento"
+      ]
     },
     {
       "title": "Cámara de Comercio capacitará gratuitamente a empresarios en seguridad",
@@ -2259,17 +2472,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/Prevencion-del-delito-empresarial-en-Cordoba-capacitacion-gratuita-y-virtual-&#x1f510;Una-llamada-que-2-scaled.jpg",
-      "slug": "camara-de-comercio-capacitara-gratuitamente-a-empresarios-en-seguridad-ee67c0"
-    },
-    {
-      "title": "Lando Norris recibió una sanción que le costó carísima a McLaren en el campeonato de constructores de Fórmula 1: video",
-      "link": "https://www.eltiempo.com/deportes/automovilismo/lando-norris-recibio-una-sancion-que-le-costo-carisima-a-mclaren-en-el-campeonato-de-constructores-de-formula-1-video-3607462",
-      "pubDate": "2026-12-06T17:24:22-05:00",
-      "contentSnippet": "El piloto británico había terminado en la cuarta casilla en el GP de Abu Dabi, que ganó brillantemente Max Verstappen.",
-      "category": "deportes",
-      "sourceName": "El Tiempo Deportes",
-      "thumbnail": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b15e0251adac.r_d.1140-1569-0.jpeg",
-      "slug": "lando-norris-recibio-una-sancion-que-le-costo-carisima-a-mclaren-en-el-campeonat-4d7640"
+      "slug": "camara-de-comercio-capacitara-gratuitamente-a-empresarios-en-seguridad-ee67c0",
+      "resumenVersion": 2,
+      "resumen": "La Cámara de Comercio de Montería ofrecerá una capacitación gratuita y virtual los días 15, 16 y 17 de diciembre, de 2:00 p. m. a 5:00 p. m., dirigida a comerciantes y empresarios del departamento. El programa, denominado Programa Institucional de Prevención del Delito Empresarial, abordará temas como extorsión, suplantación digital, phishing, fraudes comerciales en línea, abuso de confianza y protección del patrimonio empresarial. Los participantes recibirán herramientas para identificar amenazas, actuar oportunamente ante situaciones delictivas, conocer rutas jurídicas, mecanismos de denuncia y construir protocolos de seguridad. La inscripción y el acceso a las sesiones se realizan a través de enlaces proporcionados en la nota, utilizando la plataforma Zoom. La iniciativa busca fortalecer la prevención de delitos que ponen en riesgo el patrimonio de los negocios.",
+      "tags": [
+        "cámara de comercio",
+        "capacitación gratuita",
+        "seguridad empresarial",
+        "prevención del delito",
+        "montería",
+        "virtual"
+      ]
     },
     {
       "title": "Merecía vivir su vejez en paz, pero la violencia le arrebató la vida en Norte de Santander",
@@ -2279,7 +2492,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": null,
-      "slug": "merecia-vivir-su-vejez-en-paz-pero-la-violencia-le-arrebato-la-vida-en-norte-de--91764c"
+      "slug": "merecia-vivir-su-vejez-en-paz-pero-la-violencia-le-arrebato-la-vida-en-norte-de--91764c",
+      "resumenVersion": 2,
+      "resumen": "La violencia en el campo colombiano cobró una nueva víctima inocente. Crisanta Albarracín Ruiz, de 76 años, falleció el 6 de diciembre tras resultar gravemente herida por una explosión lanzada desde un dron en la zona rural de Sardinata, Norte de Santander. El ataque ocurrió en su propio hogar, rompiendo la tranquilidad de su vejez. La administración municipal confirmó el deceso y expresó condolencias a la familia, mientras las autoridades adelantan investigaciones para identificar a los responsables. Este hecho vuelve a poner en evidencia el impacto devastador del conflicto armado sobre la población civil, especialmente en comunidades rurales donde la intimidación y la muerte son constantes. La muerte de doña Crisanta subraya la urgencia de garantizar la protección de los más vulnerables frente a acciones indiscriminadas que siembran terror y dolor en los territorios más apartados.",
+      "tags": [
+        "norte de santander",
+        "ataque con dron",
+        "víctima civil",
+        "conflicto armado",
+        "sardinata",
+        "adulto mayor"
+      ]
     },
     {
       "title": "El Bitcoin se estabiliza tras garantías recibidas sobre las amenazas al cifrado de IA",
@@ -2289,17 +2512,17 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "el-bitcoin-se-estabiliza-tras-garantias-recibidas-sobre-las-amenazas-al-cifrado--0f8c93"
-    },
-    {
-      "title": "Liga BetPlay: Las cuentas de Millonarios, América y Bucaramanga para ir a la final",
-      "link": "https://www.espn.com.co/futbol/colombia/nota/_/id/17607986/cuadrangulares-liga-betplay-grupo-b-cuentas-america-millonarios-bucaramanga",
-      "pubDate": "Sun, 6 Dec 2026 17:01:05 EST",
-      "contentSnippet": "La definición del Grupo B está ardiendo en el final.",
-      "category": "deportes",
-      "sourceName": "ESPN",
-      "thumbnail": null,
-      "slug": "liga-betplay-las-cuentas-de-millonarios-america-y-bucaramanga-para-ir-a-la-final-2bfae8"
+      "slug": "el-bitcoin-se-estabiliza-tras-garantias-recibidas-sobre-las-amenazas-al-cifrado--0f8c93",
+      "resumenVersion": 2,
+      "resumen": "Bitcoin recuperó parte de sus pérdidas tras cuatro días de caídas que lo llevaron a su nivel más bajo en casi tres años, cotizando alrededor de US$47.247 el domingo, un 8,3% más que el viernes. La criptomoneda sigue un 60% por debajo de su máximo histórico de US$126.000 alcanzado en octubre de 2025. El repunte coincidió con el anuncio de Anthropic y OpenAI de acelerar la migración a criptografía poscuántica para mediados de 2027, tras descubrir debilidades en los estándares actuales que no suponen riesgo inmediato. La venta masiva previa se desencadenó por una advertencia de la Agencia de Seguridad Nacional de EE. UU. sobre la necesidad de códigos más robustos frente a la IA avanzada. En una hora se liquidaron más de US$2.000 millones en posiciones apalancadas, mayormente alcistas, mientras el domingo predominaron liquidaciones de cortos (US$420 millones). Analistas citan desapalancamiento, desafíos regulatorios, ciberataques como el de Binance (US$6.300 millones) y salidas récord de ETFs como factores del declive, que lleva a Bitcoin a caer 48% en el año.",
+      "tags": [
+        "bitcoin",
+        "criptomoneda",
+        "inteligencia artificial",
+        "criptografía poscuántica",
+        "mercado bajista",
+        "liquidaciones"
+      ]
     },
     {
       "title": "“Los resultados se evidenciarán desde 2027”: gobernador de Arauca sobre De la Espriella",
@@ -2309,7 +2532,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/elespectador/JTNDVP3BPFFULKOJ2ETXZ57MDA.JPG?quality=60&#038;w=1024",
-      "slug": "los-resultados-se-evidenciaran-desde-2027-gobernador-de-arauca-sobre-de-la-espri-248033"
+      "slug": "los-resultados-se-evidenciaran-desde-2027-gobernador-de-arauca-sobre-de-la-espri-248033",
+      "resumenVersion": 2,
+      "resumen": "El gobernador de Arauca evalúa positivamente la visita del presidente Abelardo de la Espriella, quien reconoció el potencial del departamento y los avances en seguridad. Sin embargo, advierte que los resultados concretos de las inversiones nacionales no se evidenciarán hasta 2027, una vez se apruebe el plan de desarrollo, el presupuesto y la reforma tributaria. El mandatario regional destaca que su administración ha reducido la dependencia de recursos centrales, financiando proyectos con ingresos propios, regalías y gestión. Respecto a la Agencia Nacional de Tierras, dirigida por la araucana Lina Garrido, señala que la titulación de predios baldíos sigue siendo muy limitada y representa un reto clave para el desarrollo campesino y económico de la región.",
+      "tags": [
+        "arauca",
+        "gobernador",
+        "abelardo de la espriella",
+        "presupuesto",
+        "titulación tierras",
+        "ant"
+      ]
     },
     {
       "title": "Un aumento del salario mínimo del 10% exigiría a las empresas subir precios un 7,1% para mantener su rentabilidad",
@@ -2319,7 +2552,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/12/30/69544c656044d.jpeg",
-      "slug": "un-aumento-del-salario-minimo-del-10-exigiria-a-las-empresas-subir-precios-un-7--667168"
+      "slug": "un-aumento-del-salario-minimo-del-10-exigiria-a-las-empresas-subir-precios-un-7--667168",
+      "resumenVersion": 2,
+      "resumen": "Un informe de Goan Group Advisory advierte que un alza del 10 % en el salario mínimo colombiano para 2027 obligaría a una empresa tipo de servicios a subir precios un 7,1 % para mantener su margen EBITDA del 10 %, superando la inflación esperada del 6,5 %. El modelo parte de una compañía con 564 empleados, ventas de 100.000 millones de pesos, nómina al 30 % de ingresos y 40 % de trabajadores en salario mínimo. Con el incremento, los costos laborales crecerían 7,8 % (de 30.000 a 32.343 millones). Si solo se repercute la inflación, el margen real caería 4,9 %. Cada punto adicional de subida salarial exige cerca de 0,14 puntos más en precios. Si el reajuste es escalonado (40 % en enero, 60 % en julio), el alza requerida por renovación sube al 10,1 %; con caída de volumen del 2 % o 5 %, los precios deberían aumentar 12 % o 15 %. También presionan costos de vigilancia, aseo, cafetería y aprendices del SENA. El estudio recomienda presupuestar incrementos del 8-10 % y hacer pruebas de estrés al 15 %.",
+      "tags": [
+        "salario mínimo",
+        "colombia",
+        "inflación",
+        "precios",
+        "empresas",
+        "goan group"
+      ]
     },
     {
       "title": "Contraloría alerta por $520.000 millones en riesgo en obras de los Puntos de Abastecimiento Solidario",
@@ -2339,7 +2582,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/20260629_Reunion_Ministros-Joel_Gonzalez_6-1024x683.jpg",
-      "slug": "exministra-yannai-kadamani-niega-vinculos-de-su-madre-con-los-sexocontratos-y-an-7e4ec5"
+      "slug": "exministra-yannai-kadamani-niega-vinculos-de-su-madre-con-los-sexocontratos-y-an-7e4ec5",
+      "resumenVersion": 2,
+      "resumen": "La exministra de Cultura Yannai Kadamani ha rechazado públicamente las acusaciones que vinculan a su madre, Alexandra Fonrodona Montoya, con el escándalo de los denominados ‘sexocontratos’ durante la administración de Gustavo Petro. Mediante un comunicado difundido el 6 de diciembre, Kadamani negó que su madre mantuviera cualquier tipo de relación con el expresidente, limitándose a coincidencias en actos políticos abiertos, y aseguró que nunca gestionó contactos ni servicios en nombre del exmandatario. La exfuncionaria anunció que emprenderá acciones judiciales contra Carlos Ríos, director del Dapre, por haber señalado a su madre como una de las nueve presuntas intermediarias. Además, criticó que desde el Gobierno se difundan imputaciones que dañan la reputación de las personas aludidas. Kadamani solicitó a la Fiscalía que investigue con independencia para esclarecer los hechos y determinar eventuales responsabilidades, y confirmó que su madre comparecerá ante las autoridades cuando sea requerida.",
+      "tags": [
+        "yannai kadamani",
+        "sexocontratos",
+        "alexandra fonrodona",
+        "carlos ríos",
+        "acciones legales",
+        "gobierno petro"
+      ]
     },
     {
       "title": "Erasmo Zuleta propone ampliar el Pacto del Golfo de Morrosquillo con nuevos proyectos",
@@ -2349,7 +2602,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-10.26.55-AM-1-1024x683.jpeg",
-      "slug": "erasmo-zuleta-propone-ampliar-el-pacto-del-golfo-de-morrosquillo-con-nuevos-proy-d6af8e"
+      "slug": "erasmo-zuleta-propone-ampliar-el-pacto-del-golfo-de-morrosquillo-con-nuevos-proy-d6af8e",
+      "resumenVersion": 2,
+      "resumen": "El gobernador de Córdoba, Erasmo Zuleta, propuso ampliar el Pacto del Golfo de Morrosquillo incorporando nuevos proyectos de agua potable, saneamiento, educación y protección costera. Durante una sesión del Consejo Directivo en San Antero el 5 de diciembre, con participación del director del DNP, la gobernadora de Sucre y alcaldes, Zuleta anunció una mesa de trabajo con los mandatarios de Tuchín, Lorica, San Bernardo del Viento, Moñitos y San Antero para definir las iniciativas. Entre ellas destacan el acueducto en Moñitos, el fortalecimiento de la planta de captación en Lorica, una sede multicampus en ese municipio, la ampliación del alcantarillado en San Antero y obras contra la erosión marina. El balance muestra 80 proyectos priorizados con 1,5 billones de pesos: 52 finalizados, 23 en ejecución y 5 por iniciar. Además, la Gobernación de Córdoba asumirá la presidencia del Consejo. Previamente, las autoridades recorrieron el malecón y el mirador turístico de San Antero, obras ejecutadas bajo el Pacto para impulsar el turismo y la economía local.",
+      "tags": [
+        "pacto golfo morrosquillo",
+        "córdoba",
+        "erasmo zuleta",
+        "infraestructura",
+        "turismo",
+        "inversión pública"
+      ]
     },
     {
       "title": "Lea estas columnas de opinión del 6 de diciembre",
@@ -2359,7 +2622,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2025/03/La-Silla-En-Vivo.jpg?fit=1024%2C768&amp;quality=80&amp;strip=all&amp;ssl=1",
-      "slug": "lea-estas-columnas-de-opinion-del-6-de-diciembre-8313b3"
+      "slug": "lea-estas-columnas-de-opinion-del-6-de-diciembre-8313b3",
+      "resumenVersion": 2,
+      "resumen": "La selección de columnas de opinión del 6 de diciembre reúne cuatro análisis sobre la coyuntura colombiana. María Alejandra Victorino en La Silla Vacía, bajo el título “460 Kilos de democracia”, advierte que la seguridad no se resuelve con narrativas ni es asunto exclusivo de la derecha, y cuestiona la sensación de tener un héroe que pierde la batalla. Jorge Espinosa en Cambio pregunta por la auditoría forense prometida en Ecopetrol y los hallazgos de corrupción que, según empleados, serían rastreables con voluntad administrativa. Juan Manuel Sánchez en La Silla Vacía critica al embajador Gaona por desacreditar un pacto constitucional que obliga a cumplir de buena fe hasta 2030, contradiciendo su prestigio como constitucionalista. Rodrigo Uprimmy en El Espectador denuncia la erosión democrática y el silencio de empresarios, gremios y medios frente a acciones antidemocráticas de ADLE, advirtiendo que las democracias mueren si las fuerzas democráticas no se oponen a los populismos autoritarios.",
+      "tags": [
+        "opinión",
+        "colombia",
+        "seguridad",
+        "ecopetrol",
+        "constitución",
+        "democracia"
+      ]
     },
     {
       "title": "¡Vaqueros en lo más alto! El equipo monteriano lidera la Liga Profesional de Béisbol",
@@ -2369,7 +2642,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-1.02.15-PM-819x1024.jpeg",
-      "slug": "vaqueros-en-lo-mas-alto-el-equipo-monteriano-lidera-la-liga-profesional-de-beisb-bf7e6c"
+      "slug": "vaqueros-en-lo-mas-alto-el-equipo-monteriano-lidera-la-liga-profesional-de-beisb-bf7e6c",
+      "resumenVersion": 2,
+      "resumen": "Vaqueros de Montería se consolidó en la cima de la Liga Profesional de Béisbol Colombiano tras acumular seis triunfos y solo dos reveses, lo que se traduce en un porcentaje de .750. La novena cordobesa intentará mantener el liderato este domingo 6 de diciembre cuando reciba a Tigres de Cartagena en el estadio 18 de Junio, a las 4:00 de la tarde. El conjunto monteriano llega con buen ritmo competitivo, sustentado en una producción ofensiva destacada y en la solidez mostrada en sus últimos compromisos. La dirigencia y los jugadores confían en conseguir la séptima victoria de la temporada apoyados en la condición de local y en el respaldo de la afición, que suele llenar las gradas. El duelo se perfila como el plato fuerte de la jornada beisbolera en la región, con la expectativa de un encuentro disputado y emotivo.",
+      "tags": [
+        "vaqueros de montería",
+        "béisbol",
+        "liga profesional",
+        "tigres de cartagena",
+        "montería",
+        "deportes"
+      ]
     },
     {
       "title": "Colombia da un paso hacia la exportación de carne bovina a Estados Unidos tras 14 años de espera",
@@ -2379,7 +2662,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/06/6b15c32e174ac.jpeg",
-      "slug": "colombia-da-un-paso-hacia-la-exportacion-de-carne-bovina-a-estados-unidos-tras-1-54ecf3"
+      "slug": "colombia-da-un-paso-hacia-la-exportacion-de-carne-bovina-a-estados-unidos-tras-1-54ecf3",
+      "resumenVersion": 2,
+      "resumen": "Colombia avanzó en el proceso para exportar carne bovina a Estados Unidos tras 14 años de gestiones. Una delegación del servicio sanitario estadounidense (APHIS) inspeccionó la planta de Minerva Foods en Ciénaga de Oro, Córdoba, acompañada por el Ministerio de Agricultura, el ICA, el Invima, Vecol y representantes del sector ganadero. Los funcionarios evaluaron la trazabilidad, los protocolos de inocuidad y la articulación entre entidades. El ministro Indalecio Dangond calificó la visita como un paso decisivo, aunque el gerente del ICA, Carlos Eduardo Campo, advirtió que aún faltan mesas técnicas y análisis de riesgo para obtener la admisibilidad sanitaria. El representante de APHIS, Bryce Blackman, destacó los avances del país. La eventual apertura del mercado estadounidense ampliaría los destinos de la industria cárnica colombiana.",
+      "tags": [
+        "colombia",
+        "exportación",
+        "carne bovina",
+        "estados unidos",
+        "inspección sanitaria",
+        "apphis"
+      ]
     },
     {
       "title": "¡QUE SIGA LA RUMBA! Monteria extiende el horario de bares y discotecas hasta las 5 de la madrugada",
@@ -2389,7 +2682,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/thMetapubInt_600X600_4095.jpg",
-      "slug": "que-siga-la-rumba-monteria-extiende-el-horario-de-bares-y-discotecas-hasta-las-5-ea1dc0"
+      "slug": "que-siga-la-rumba-monteria-extiende-el-horario-de-bares-y-discotecas-hasta-las-5-ea1dc0",
+      "resumenVersion": 2,
+      "resumen": "La Alcaldía de Montería expidió el Decreto 0543 que amplía el horario de funcionamiento de bares, discotecas, gastrobares y demás establecimientos que expenden licor hasta las 5:00 de la madrugada en fechas específicas de diciembre de 2026 y enero de 2027. La medida abarca periodos como el puente de la Inmaculada, las fiestas navideñas, el fin de año y el puente de Reyes, con el fin de dinamizar la economía local durante las celebraciones. No obstante, la extensión no es automática: los propietarios deben presentar una solicitud escrita ante la Secretaría de Gobierno y cumplir con la documentación requerida. Las autoridades, junto con la Policía Metropolitana, realizarán inspecciones para verificar el cumplimiento, y los infractores podrían perder la autorización o enfrentar sanciones. Fuera de esas fechas regirá el horario ordinario, salvo para los locales afiliados a Asobares en las Zonas de Operación Nocturna.",
+      "tags": [
+        "monteria",
+        "decreto",
+        "horario extendido",
+        "bares",
+        "discotecas",
+        "fin de año"
+      ]
     },
     {
       "title": "“El que más preso debería estar es él”: Petro arremete contra De la Espriella por caso de Juliana Guerrero",
@@ -2399,7 +2702,16 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/6UG4HOPXJBCQDCJ5SNCMV3CYWA-1024x782.avif",
-      "slug": "el-que-mas-preso-deberia-estar-es-el-petro-arremete-contra-de-la-espriella-por-c-141375"
+      "slug": "el-que-mas-preso-deberia-estar-es-el-petro-arremete-contra-de-la-espriella-por-c-141375",
+      "resumenVersion": 2,
+      "resumen": "El expresidente Gustavo Petro criticó duramente al presidente Abelardo de la Espriella tras la solicitud de este de encarcelar a Juliana Guerrero. A través de su cuenta de X, Petro calificó a De la Espriella de “cobarde misógino que odia a las mujeres” y aseguró que busca ver a muchas mujeres en la cárcel. Además, señaló que “el que más preso debería estar es Abelardo mismo por sus vínculos probados con la mafia”, aunque no presentó pruebas en su mensaje. El intercambio representa un nuevo capítulo en las confrontaciones públicas entre ambos dirigentes, centradas ahora en la situación judicial de Guerrero.",
+      "tags": [
+        "petro",
+        "de la espriella",
+        "juliana guerrero",
+        "confrontación política",
+        "acusaciones"
+      ]
     },
     {
       "title": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
@@ -2409,7 +2721,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/cb9477/agibot/1024_2000.jpeg",
-      "slug": "imaginabamos-a-los-robots-humanoides-trabajando-en-fabricas-su-mercado-esta-crec-e5a6db"
+      "slug": "imaginabamos-a-los-robots-humanoides-trabajando-en-fabricas-su-mercado-esta-crec-e5a6db",
+      "resumenVersion": 2,
+      "resumen": "El mercado de robots humanoides está desplazándose de las fábricas hacia sectores de servicios y entretenimiento. Según Counterpoint Research (datos al 3 de diciembre de 2026), los envíos globales superaron 16.000 unidades en el tercer trimestre, acumulando 38.000 en el año, con el mayor crecimiento en aplicaciones comerciales, parques temáticos y atención al público. En China, AGIBOT desplegó más de 300 robots en el parque Chimelong Spaceship Park, con planes de alcanzar el millar. Galbot opera más de 120 tiendas automatizadas 'Galaxy Space Capsule' y colabora con Meituan en farmacias. Los diseños varían según el entorno: ruedas para comercio, apariencia atractiva para parques, mientras la adopción industrial enfrenta aún barreras tecnológicas y económicas.",
+      "tags": [
+        "robots humanoides",
+        "mercado",
+        "servicios",
+        "parques temáticos",
+        "china",
+        "automatización"
+      ]
     },
     {
       "title": "Últimos días en Ikea (rebajada a 19,99 euros) la solución 2 en 1 con la que ganas espacio en la mesa de trabajo a la par que elevas la pantalla del PC",
@@ -2419,7 +2741,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/628c5c/mesa-monitor-ikea/1024_2000.jpeg",
-      "slug": "ultimos-dias-en-ikea-rebajada-a-19-99-euros-la-solucion-2-en-1-con-la-que-ganas--77d9e8"
+      "slug": "ultimos-dias-en-ikea-rebajada-a-19-99-euros-la-solucion-2-en-1-con-la-que-ganas--77d9e8",
+      "resumenVersion": 2,
+      "resumen": "Ikea mantiene rebajado a 19,99 euros el soporte para monitor ELLOVEN, cuyo precio original era 29,99 euros, dentro de una campaña que se extenderá hasta finales de 2026. Este accesorio 2 en 1 eleva la pantalla 10 centímetros —hasta 20 kilos de peso— para mejorar la ergonomía en puestos donde el monitor no permite ajuste vertical, y añade almacenamiento mediante un cajón superior y un hueco inferior ideal para guardar teclado y ratón. Está disponible en tres acabados: antracita, blanco y naranja, todos con el cajón en tono madera. La oferta destaca por liberar espacio en la mesa y corregir la postura, aunque no sustituye a monitores con regulación de altura propia. El artículo incluye una guía rápida de compra: recomendado para quienes tienen el monitor demasiado bajo y desaconsejado si el equipo ya permite ajustar su altura. Los enlaces son afiliados y la disponibilidad puede variar.",
+      "tags": [
+        "ikea",
+        "monitor",
+        "soporte",
+        "oferta",
+        "ergonomía",
+        "almacenamiento"
+      ]
     },
     {
       "title": "Directivos del Manchester City acusados de inducir a error en investigación de sus finanzas",
@@ -2439,7 +2771,17 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "luz-stella-murgas-destaco-la-participacion-de-la-andi-en-la-xiii-cumbre-empresar-2b7c4e"
+      "slug": "luz-stella-murgas-destaco-la-participacion-de-la-andi-en-la-xiii-cumbre-empresar-2b7c4e",
+      "resumenVersion": 2,
+      "resumen": "Luz Stella Murgas, presidenta de la ANDI, resaltó la relevancia de la colaboración público-privada durante la XIII Cumbre Empresarial de la Alianza del Pacífico en Ciudad de México. Desde el Consejo Empresarial de la Alianza (Ceap), el gremio colombiano propuso dos prioridades para el próximo año: fortalecer encadenamientos productivos regionales e impulsar la empleabilidad y movilidad del talento joven. El programa de prácticas estudiantiles del Ceap ha beneficiado a 1.180 estudiantes desde 2017. En la cita participaron el canciller Omar Bula Escobar y viceministras colombianas, y México entregó a Perú la presidencia pro tempore de la Alianza y del Ceap. La ANDI instó a avanzar en proyectos conjuntos, seguridad jurídica, armonización normativa y promoción coordinada de la inversión para profundizar la integración regional.",
+      "tags": [
+        "andi",
+        "alianza del pacífico",
+        "cumbre empresarial",
+        "luz stella murgas",
+        "colombia",
+        "inversión"
+      ]
     },
     {
       "title": "Rescatar las finanzas públicas: Una discusión que Colombia no puede aplazar",
@@ -2449,7 +2791,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": null,
-      "slug": "rescatar-las-finanzas-publicas-una-discusion-que-colombia-no-puede-aplazar-4e62fc"
+      "slug": "rescatar-las-finanzas-publicas-una-discusion-que-colombia-no-puede-aplazar-4e62fc",
+      "resumenVersion": 2,
+      "resumen": "Colombia enfrenta un déficit fiscal del 4,7 % del PIB a agosto de 2026 y destina cerca del 28 % del recaudo tributario al pago de intereses de la deuda, según el Comité Autónomo de la Regla Fiscal. Ante este panorama, el proyecto de Ley de Rescate Económico o reforma tributaria busca recuperar el equilibrio financiero sin frenar el crecimiento ni la protección social. La iniciativa propone racionalizar el gasto público reduciendo costos de funcionamiento, revisando transferencias y evaluando la eficiencia de los programas. En materia tributaria, contempla cambios en renta, IVA y otros tributos, con mecanismos de compensación para hogares de menores ingresos, aunque el autor expresa reservas sobre la devolución del IVA por su complejidad administrativa. También sugiere simplificar el sistema, unificar tarifas de IVA y eliminar regímenes especiales. Para personas naturales, plantea costos presuntos con mayores exigencias de soporte. Propone reducir gradualmente la tarifa de renta de sociedades para estimular la inversión, evaluando su costo fiscal. Finalmente, destaca el fortalecimiento de instrumentos contra la evasión, elusión y contrabando como vía para mejorar el recaudo sin subir tarifas.",
+      "tags": [
+        "finanzas públicas",
+        "reforma tributaria",
+        "déficit fiscal",
+        "deuda pública",
+        "gasto público",
+        "evasión fiscal"
+      ]
     },
     {
       "title": "Fiscalía archiva investigación contra la primera dama Ana Lucía Pineda",
@@ -2459,7 +2811,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/images-2026-12-06T142929.992.jpg",
-      "slug": "fiscalia-archiva-investigacion-contra-la-primera-dama-ana-lucia-pineda-64915a"
+      "slug": "fiscalia-archiva-investigacion-contra-la-primera-dama-ana-lucia-pineda-64915a",
+      "resumenVersion": 2,
+      "resumen": "La Fiscalía General de la Nación archivó la investigación contra la primera dama Ana Lucía Pineda por presunto manejo irregular de donaciones privadas destinadas a la reconstrucción tras el terremoto del 10 de agosto de 2026. La indagación, adelantada por la Unidad de Intervención Temprana de Barranquilla, surgió de una denuncia vinculada a la Fundación Colombia Luz y Sonrisas. El ente investigador no logró ubicar al denunciante, Luis Alfonso Castillo Días, para ampliar la información y descartó delitos de tráfico de influencias, usurpación de funciones públicas y simulación de investidura. La decisión se conoció horas después de que un juzgado de Barranquilla fallara una acción de tutela a favor de Pineda contra el caricaturista Matador, ordenándole eliminar publicaciones y retractarse públicamente. El archivo corresponde exclusivamente a esta investigación, mientras el fallo de tutela busca proteger los derechos al buen nombre, la honra y la presunción de inocencia de la primera dama.",
+      "tags": [
+        "fiscalía",
+        "ana lucía pineda",
+        "investigación archivada",
+        "terremoto",
+        "fundación",
+        "tutela"
+      ]
     },
     {
       "title": "Tras ataques de “bodegas”, Uribe iría en contra de quitar subsidio del Acpm",
@@ -2479,7 +2841,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/Titulo-largo-Plantilla-Post-2026-12-06T141602.974-819x1024.png",
-      "slug": "pagaran-por-este-crimen-de-la-espriella-anuncia-ofensiva-contra-el-eln-tras-muer-cce9ea"
+      "slug": "pagaran-por-este-crimen-de-la-espriella-anuncia-ofensiva-contra-el-eln-tras-muer-cce9ea",
+      "resumenVersion": 2,
+      "resumen": "El presidente Abelardo de la Espriella condenó enérgicamente el ataque perpetrado por el ELN en zona rural de Hato Corozal, Casanare, donde murieron dos soldados profesionales del Ejército Nacional: Over Alonso Galvis Hernández y Pablo Enrique Valderrama Sicacha. A través de su cuenta en X, el mandatario anunció que la Fuerza Pública mantendrá la ofensiva militar contra el grupo armado y aseguró que los responsables serán perseguidos hasta que respondan ante la justicia. «¡A los narcoterroristas del ELN los vamos a perseguir hasta que respondan!», escribió, y añadió: «¡Pagarán por este crimen!». De la Espriella expresó su solidaridad con los familiares, compañeros y seres queridos de los militares caídos, y reiteró su compromiso de combatir a los grupos armados ilegales con determinación y toda la contundencia del Estado.",
+      "tags": [
+        "eln",
+        "fuerza publica",
+        "soldados asesinados",
+        "caso casanare",
+        "presidente espriella",
+        "conflicto armado"
+      ]
     },
     {
       "title": "Centro Democrático advierte ataques de &quot;bodegas&quot; y pone líneas rojas en tributaria",
@@ -2489,7 +2861,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/11/Bancada-Centro-Democratico.jpg?quality=60&#038;w=1024",
-      "slug": "centro-democratico-advierte-ataques-de-quot-bodegas-quot-y-pone-lineas-rojas-en--6415b7"
+      "slug": "centro-democratico-advierte-ataques-de-quot-bodegas-quot-y-pone-lineas-rojas-en--6415b7",
+      "resumenVersion": 2,
+      "resumen": "La bancada del Centro Democrático denunció una campaña de desprestigio orquestada desde \"bodegas\" digitales mientras avanza la reforma tributaria, bautizada como \"rescate fiscal\", que superó su primer debate legislativo. El director del partido, Gabriel Vallejo, y el expresidente Álvaro Uribe advirtieron que los ataques se intensifican cuando hay percepción favorable hacia su colectividad. Uribe ordenó a sus congresistas votar en contra del desmonte del subsidio al ACPM, responsabilizando al gobierno de la medida. La ministra de Transporte, Elsa Noguera, precisó que la propuesta de elevar el precio del diésel provino del Congreso y no del Ejecutivo. Senadores uribistas como Hernán Cadavid y Juan Espinal rechazaron los señalamientos y defendieron su labor legislativa. El texto aprobado incluye una sobretasa del 5 % al impuesto de renta para empresas con ganancias superiores a 2.000 millones de pesos, IVA en determinados bienes y servicios —con exclusiones para canasta familiar, agroinsumos y medicina prepagada—, ajustes en cotizaciones a salud y facultades extraordinarias al presidente para un recorte burocrático de 24 billones de pesos. La oposición cuestionó la entrega de esas facultades al Ejecutivo.",
+      "tags": [
+        "centro democrático",
+        "reforma tributaria",
+        "álvaro uribe",
+        "rescate fiscal",
+        "acpm",
+        "congreso colombia"
+      ]
     },
     {
       "title": "Apple could build an App Store for AI agents",
@@ -2509,7 +2891,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": "https://www.chicanoticias.com/wp-content/uploads/2026/12/WEB-2026-12-05T090900.380-1500x1000-1-1024x683.png",
-      "slug": "accidentes-de-transito-dejan-12-muertos-en-cordoba-en-solo-seis-dias-de-diciembr-a762d7"
+      "slug": "accidentes-de-transito-dejan-12-muertos-en-cordoba-en-solo-seis-dias-de-diciembr-a762d7",
+      "resumenVersion": 2,
+      "resumen": "En el departamento de Córdoba, Colombia, se registraron 12 fallecidos por accidentes de tránsito durante los primeros seis días de diciembre. Solo el domingo 6 de diciembre ocurrieron cinco muertes: dos en el kilómetro 15 de la vía Montería–Tierralta y tres en la carretera entre Tuchín y San Andrés de Sotavento, una de las víctimas falleció posteriormente en un hospital de Sincelejo. Las autoridades expresan preocupación por el inicio de la temporada decembrina, cuando aumenta el flujo vehicular, y urgen a fortalecer operativos de control de velocidad y campañas de prevención en los corredores viales de mayor riesgo. También hacen un llamado a los conductores para que respeten las normas, eviten el exceso de velocidad y actúen con responsabilidad con el fin de evitar nuevas tragedias que afecten a las familias cordobesas.",
+      "tags": [
+        "accidentes",
+        "córdoba",
+        "tránsito",
+        "diciembre",
+        "prevención",
+        "víctimas"
+      ]
     },
     {
       "title": "El Tribunal Supremo de Brasil allana el camino para reducir la condena de Jair Bolsonaro",
@@ -2519,7 +2911,17 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "el-tribunal-supremo-de-brasil-allana-el-camino-para-reducir-la-condena-de-jair-b-e4c7b0"
+      "slug": "el-tribunal-supremo-de-brasil-allana-el-camino-para-reducir-la-condena-de-jair-b-e4c7b0",
+      "resumenVersion": 2,
+      "resumen": "El Tribunal Supremo de Brasil aprobó, con seis votos a favor, mantener la legislación que permite reducir penas por delitos contra el orden democrático, allanando el camino para rebajar la condena de 27 años impuesta a Jair Bolsonaro por planear un golpe de Estado tras su derrota electoral de 2022. La ley, aprobada por el Congreso pese al veto de Lula da Silva, estaba paralizada por recursos judiciales; la votación virtual continúa hasta el 15 de diciembre. La medida podría beneficiar a cientos de condenados, incluido Bolsonaro, cuya pena estimada bajaría a unos 19 años. El expresidente, bajo arresto domiciliario desde marzo por problemas de salud, fue declarado culpable el año pasado. La decisión genera tensiones: la derecha la ve como paso hacia la reconciliación, mientras el Partido de los Trabajadores la califica de retroceso en la rendición de cuentas. El magistrado Alexandre de Moraes, instructor de la causa, es blanco de críticas del clan Bolsonaro. Lula enfrenta presión para reformar el Supremo ante denuncias de politización y corrupción.",
+      "tags": [
+        "Brasil",
+        "Tribunal Supremo",
+        "Jair Bolsonaro",
+        "golpe de Estado",
+        "reducción de penas",
+        "política brasileña"
+      ]
     },
     {
       "title": "Los científicos coinciden: “El ayuno intermitente tiene beneficios similares a las dietas tradicionales de restricción calórica”",
@@ -2529,7 +2931,17 @@
       "category": "tecnologia",
       "sourceName": "Genbeta",
       "thumbnail": "https://i.blogs.es/5b95dd/ayuno-intermitente/1024_2000.jpeg",
-      "slug": "los-cientificos-coinciden-el-ayuno-intermitente-tiene-beneficios-similares-a-las-b81a79"
+      "slug": "los-cientificos-coinciden-el-ayuno-intermitente-tiene-beneficios-similares-a-las-b81a79",
+      "resumenVersion": 2,
+      "resumen": "Un metaanálisis publicado en The BMJ el 18 de junio de 2025, liderado por Zhila Semnani-Azad, evaluó 99 ensayos clínicos con 6.582 adultos para comparar el ayuno intermitente con la restricción calórica continua. Se examinaron tres modalidades: alimentación en ventana horaria (como el formato 16:8), ayuno en días alternos y regímenes de ingesta muy reducida intercalada. Solo el ayuno en días alternos mostró una pérdida de peso media superior de 1,29 kilogramos, aunque los autores habían fijado dos kilos como umbral de relevancia clínica. Al analizar únicamente los ensayos de 24 semanas o más, ninguna modalidad de ayuno resultó superior a las dietas tradicionales en reducción de peso. Tampoco se hallaron diferencias significativas en marcadores como glucosa y colesterol. Los investigadores concluyen que los beneficios son generalmente similares y solicitan estudios de mayor duración para determinar si alguna estrategia ofrece ventajas relevantes a largo plazo.",
+      "tags": [
+        "ayuno intermitente",
+        "restricción calórica",
+        "metaanálisis",
+        "the bmj",
+        "pérdida de peso",
+        "ensayos clínicos"
+      ]
     },
     {
       "title": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
@@ -2549,7 +2961,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/04/6b1341ad02475.jpeg",
-      "slug": "drim-duit-proyecta-inversiones-por-3-billones-con-su-nuevo-parque-industrial-en--1ea280"
+      "slug": "drim-duit-proyecta-inversiones-por-3-billones-con-su-nuevo-parque-industrial-en--1ea280",
+      "resumenVersion": 2,
+      "resumen": "La firma Drim Duit desarrolla Molinos 7, un parque industrial de 1,8 millones de metros cuadrados en la recta Cali-Palmira, Valle del Cauca, con una proyección de inversión total de 3 billones de pesos en 15-20 años. El proyecto se ejecutará en tres etapas de unos 600.000 m² cada una; la primera ya tiene 70.000 m² vendidos y obras de infraestructura en marcha. La compañía invertirá 100.000 millones por fase en vías y servicios, mientras que las empresas compradoras aportarían cerca de 1 billón por etapa. Se prevé que las primeras bodegas operen en el último trimestre de 2027 y la comercialización de la fase inicial se extienda hasta 2030-2031. La ubicación, a ocho kilómetros de Cali y Palmira y tres minutos del aeropuerto Alfonso Bonilla Aragón, refuerza su atractivo logístico. El antecedente Guajira 7, de 640.000 m² en Palmira, ya alberga 28 empresas, entre ellas Dollarcity, y genera empleo significativo: se estiman 5.000-10.000 puestos directos y hasta 100.000 indirectos por cada 600.000 m².",
+      "tags": [
+        "parque industrial",
+        "valle del cauca",
+        "inversión",
+        "drim duit",
+        "logística",
+        "empleo"
+      ]
     },
     {
       "title": "En Navidad, San Victorino le da la pelea al &#039;tsunami asiático&#039; con envíos internacionales y marketing por redes",
@@ -2559,7 +2981,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/04/6b132d4638a9b.jpeg",
-      "slug": "en-navidad-san-victorino-le-da-la-pelea-al-039-tsunami-asiatico-039-con-envios-i-03711d"
+      "slug": "en-navidad-san-victorino-le-da-la-pelea-al-039-tsunami-asiatico-039-con-envios-i-03711d",
+      "resumenVersion": 2,
+      "resumen": "En el centro de Bogotá, el sector de San Victorino se alista para la temporada navideña con una afluencia diaria que supera las 400.000 personas distribuidas en 17 manzanas, 58 centros comerciales y cinco grandes complejos. Los comerciantes enfrentan la competencia de las plataformas asiáticas de venta en línea y del comercio informal, además de recuperar las pérdidas por un incendio previo. Para contrarrestar ello, han adoptado transmisiones en vivo en redes sociales, catálogos interactivos y una nueva plataforma de comercio electrónico que permite contactar marcas y ver productos desde el exterior. Jorge Enrique Pérez, del centro comercial Visto, destaca que ya atienden pedidos internacionales, como uno desde Estados Unidos. La logística también se ha fortalecido con alianzas para envíos intermunicipales, nacionales e internacionales, de modo que los clientes no necesiten desplazarse físicamente. Estas estrategias buscan ampliar el mercado más allá de la capital y sostener la actividad comercial durante jornadas que pueden extenderse hasta 36 horas.",
+      "tags": [
+        "san victorino",
+        "navidad",
+        "comercio electrónico",
+        "logística",
+        "redes sociales",
+        "bogotá"
+      ]
     },
     {
       "title": "Inflación de noviembre: expertos anticipan un nuevo incremento del costo de vida antes del dato del Dane",
@@ -2569,7 +3001,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/10/14/6acfb917d3e96.r_d.836-470-0.png",
-      "slug": "inflacion-de-noviembre-expertos-anticipan-un-nuevo-incremento-del-costo-de-vida--a9caeb"
+      "slug": "inflacion-de-noviembre-expertos-anticipan-un-nuevo-incremento-del-costo-de-vida--a9caeb",
+      "resumenVersion": 2,
+      "resumen": "Analistas prevén que la inflación anual de Colombia en noviembre de 2026 se sitúe cerca del 6,6 %, muy por encima del rango meta del Banco de la República (2 %‑4 %). La Encuesta de Opinión Financiera de Fedesarrollo estima 6,53 % (rango 6,49 %‑6,59 %), mientras Banco de Bogotá y Bancolombia proyectan 0,33 % mensual y 6,57 % anual. Para diciembre se espera 6,78 % y las proyecciones a 12 meses (noviembre 2027) bajan a 5,43 %. BBVA Research anticipa un cierre de 2026 en 7 % y un pico de 7,35 % en abril de 2027, descendiendo luego a 5,4 % a fin de ese año. Los alimentos siguen presionando: los perecederos habrían subido 0,42 % mensual y 22,8 % anual, frente a 0,15 % y 4,08 % de los procesados. Entre los factores que mantendrían la inflación alta en 2027 figuran el fenómeno de El Niño, la indexación salarial, el ajuste del salario mínimo y la incertidumbre fiscal.",
+      "tags": [
+        "inflación",
+        "colombia",
+        "noviembre 2026",
+        "banco de la república",
+        "alimentos",
+        "pronóstico"
+      ]
     },
     {
       "title": "El Decreto 1851 convierte la consulta previa en una consulta tardía",
@@ -2579,7 +3021,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/11/Damaris_Paola_Rozo_portada_nueva.webp?fit=1024%2C768&amp;quality=80&amp;strip=all&amp;ssl=1",
-      "slug": "el-decreto-1851-convierte-la-consulta-previa-en-una-consulta-tardia-0b65f8"
+      "slug": "el-decreto-1851-convierte-la-consulta-previa-en-una-consulta-tardia-0b65f8",
+      "resumenVersion": 2,
+      "resumen": "El Decreto 1851 de 2026 modifica el orden entre la evaluación técnica de licencias ambientales y la consulta previa a pueblos étnicos. Ahora la autoridad ambiental puede avanzar con visitas, solicitudes de información y conceptos técnicos mientras la consulta apenas inicia, debiendo esperarla solo para la decisión final. Críticos advierten que esto contradice la jurisprudencia de la Corte Constitucional, que exige la consulta desde la etapa de factibilidad para garantizar incidencia real. El ministro de Ambiente, Fabio Arjona, sostuvo que la medida reduce la \"transaccionalidad\" del proceso, pero organizaciones étnicas y la senadora Sandra Chindoy demandaron la norma por no haber consultado a los pueblos afectados, como exige el Convenio 169 de la OIT. Además, los acuerdos culturales o territoriales quedarían fuera de la licencia ambiental, limitando su exigibilidad.",
+      "tags": [
+        "decreto 1851",
+        "consulta previa",
+        "licencia ambiental",
+        "corte constitucional",
+        "pueblos étnicos",
+        "colombia"
+      ]
     },
     {
       "title": "Venezolana Pdvsa reinicia unidad destilación refinería Amuay suspendida tras incendio",
@@ -2589,7 +3041,17 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "venezolana-pdvsa-reinicia-unidad-destilacion-refineria-amuay-suspendida-tras-inc-55db05"
+      "slug": "venezolana-pdvsa-reinicia-unidad-destilacion-refineria-amuay-suspendida-tras-inc-55db05",
+      "resumenVersion": 2,
+      "resumen": "La petrolera estatal venezolana Pdvsa reinició el sábado una unidad de destilación en la refinería Amuay, que estaba detenida desde un incendio a finales de noviembre en una trinchera de residuos. El siniestro, originado en una línea de nafta que se derramó y ardió, obligó a evacuar personal y paralizar el procesamiento, aunque la unidad de craqueo catalítico siguió operando. Según fuentes internas y documentos a los que accedió Reuters, la unidad reactivada alcanzó el domingo un procesamiento de unos 67.000 barriles diarios, nivel similar al previo al incidente. Pdvsa afirmó en un comunicado que el fuego fue controlado y que el suministro de combustible al mercado local no se vio afectado. La refinería Amuay, con capacidad de 645.000 bpd, opera habitualmente muy por debajo de su tope debido a fallos eléctricos e incendios recurrentes en la infraestructura deteriorada.",
+      "tags": [
+        "pdvsa",
+        "refineria amuay",
+        "incendio",
+        "destilacion",
+        "petroleo",
+        "venezuela"
+      ]
     },
     {
       "title": "Colombia entra por primera vez al top 30 mundial de congresos y ya es el segundo mercado de Latinoamérica",
@@ -2599,7 +3061,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12f7b54106a.r_d.688-384-0.jpeg",
-      "slug": "colombia-entra-por-primera-vez-al-top-30-mundial-de-congresos-y-ya-es-el-segundo-d44460"
+      "slug": "colombia-entra-por-primera-vez-al-top-30-mundial-de-congresos-y-ya-es-el-segundo-d44460",
+      "resumenVersion": 2,
+      "resumen": "Bogotá cerró 2025 con 73 congresos asociativos internacionales, un 34 % más que en 2024, y escaló al puesto 36 mundial y cuarto en Latinoamérica según el informe de Invest in Bogotá y el IDT. La capital pasó de 47 a 63 eventos registrados por la ICCA, superando a ciudades como Toronto y Chicago. En la región solo la anteceden Buenos Aires, Lima y São Paulo. El promedio de asistentes por reunión subió de 339 a 554, cifra histórica que la sitúa segunda en Latinoamérica tras Río de Janeiro. Grandes citas como la Asamblea de Clacso (9.000), el Congreso Panamericano de Oftalmología (5.000) y la Conferencia de Planificación Familiar (3.600) impulsaron ese salto, aunque el informe advierte que no es una tendencia consolidada. Educación, ciencias médicas y sociales lideraron la oferta temática; estas últimas crecieron del 5 % al 12 % de los eventos. En asistencia, las médicas concentraron el 34 % y las sociales el 31 %. Además, los eventos de rotación mundial aumentaron al 37 % y la duración media fue de 3,53 días. La industria generó unos 17.700 empleos en 2025.",
+      "tags": [
+        "congresos",
+        "bogotá",
+        "turismo de reuniones",
+        "icca",
+        "economía",
+        "empleo"
+      ]
     },
     {
       "title": "The uncredited father of the CD has died",
@@ -2609,7 +3081,17 @@
       "category": "tecnologia",
       "sourceName": "The Verge",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "slug": "the-uncredited-father-of-the-cd-has-died-356d99"
+      "slug": "the-uncredited-father-of-the-cd-has-died-356d99",
+      "resumenVersion": 2,
+      "resumen": "James T. Russell, considerado el padre no reconocido del disco compacto, falleció recientemente. En 1964 concibió la sustitución de la aguja del fonógrafo por un haz de luz para almacenar música digitalmente y desarrolló un sistema de corrección de errores que eliminaba ruidos. Patentó su tecnología en 1970, pero nunca logró comercializarla. Empresas como Sony y Philips visitaron a Russell, pero rechazaron licenciar sus patentes y, en 1982, lanzaron conjuntamente el estándar CD sin acreditarle. Las patentes pasaron a la canadiense Optical Recording Corporation, que contrató a Russell como consultor y amenazó con demandar a Sony y Philips. Las partes llegaron a un acuerdo extrajudicial, pero como Russell ya no poseía los derechos, no recibió beneficio económico alguno.",
+      "tags": [
+        "cd",
+        "invención",
+        "james t. russell",
+        "sony",
+        "philips",
+        "patentes"
+      ]
     },
     {
       "title": "Así se tasó el polémico lote del Metro de Bogotá: una simulación de 11.266 apartamentos y ventas por $1,82 billones",
@@ -2619,7 +3101,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/04/6b13218b85e65.r_d.600-300-0.png",
-      "slug": "asi-se-taso-el-polemico-lote-del-metro-de-bogota-una-simulacion-de-11-266-aparta-e81fa9"
+      "slug": "asi-se-taso-el-polemico-lote-del-metro-de-bogota-una-simulacion-de-11-266-aparta-e81fa9",
+      "resumenVersion": 2,
+      "resumen": "La Empresa Metro de Bogotá avanza en la compra de un lote de 205.514 metros cuadrados en Fontanar del Río, Suba, destinado al patio taller de la Línea 2. El representante Daniel Briceño denunció que el avalúo catastral pasó de $5.900 millones en 2018 a $361.776 millones en 2025, un incremento de 60 veces que configuraría un presunto daño patrimonial superior a $355.000 millones. Según documentos de Catastro Distrital y la Secretaría de Planeación, el salto no obedece a obras ni cambios de destino —el predio sigue clasificado como ‘urbanizable no urbanizado’ con cero metros construidos—, sino a una simulación de un proyecto masivo de vivienda de interés social. En 2023 se solicitó licencia para una torre de 20 pisos, pese a que la reserva para el Metro ya había sido adoptada. La Curaduría 5 otorgó el permiso y Planeación confirmó la decisión, mientras lotes vecinos con iguales restricciones ambientales vieron reducido su valor entre 88% y 93%. La denuncia sostiene que el 100% del alza se cargó al valor del suelo bruto.",
+      "tags": [
+        "metro bogotá",
+        "avalúo catastral",
+        "denuncia",
+        "patio taller",
+        "fontanar del río",
+        "daño patrimonial"
+      ]
     },
     {
       "title": "Reforma tributaria: recaudo esperado bajaría de $76 a $55 billones tras los cambios del primer debate",
@@ -2629,7 +3121,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/04/6b12c96cc8041.jpeg",
-      "slug": "reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-97ca4e"
+      "slug": "reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-97ca4e",
+      "resumenVersion": 2,
+      "resumen": "El proyecto de Ley de Rescate Económico aprobó su primer debate en las comisiones económicas del Congreso tras una maratónica sesión de 19 horas que concluyó la madrugada del 4 de diciembre. Según cálculos preliminares del economista Diego Montañez, el potencial de recaudo para 2028 se redujo de 76 a 55 billones de pesos, una caída de 21 billones respecto a la iniciativa original. Durante la discusión se aprobaron 148 de 152 artículos, con 20 modificaciones, cuatro eliminaciones y 15 adiciones. Las comisiones rechazaron medidas clave como el impuesto del 3 % a las remesas, el alza del gravamen al consumo de licores y el tributo a la componente inflacionaria de los CDT, que juntos aportaban cerca de 1,2 billones. Se mantienen, en cambio, la sobretasa de cinco puntos para grandes empresas, los aportes patronales a salud, cambios en beneficios de IVA, impuestos a cerveza, tabaco, bebidas azucaradas, juegos en línea, compras de bajo valor, software, vehículos híbridos y eléctricos, extensión de la sobretasa financiera, nueva tributación de dividendos y el impuesto al carbono. El menor alcance fiscal obligará a replantear el ajuste previsto por el Gobierno.",
+      "tags": [
+        "reforma tributaria",
+        "congreso",
+        "recaudo",
+        "impuestos",
+        "ley rescate economico",
+        "colombia"
+      ]
     },
     {
       "title": "Ucrania consigue acuerdo de US$1.600 millones con el FMI mientras aumenta el gasto bélico",
@@ -2639,7 +3141,17 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "ucrania-consigue-acuerdo-de-us-1-600-millones-con-el-fmi-mientras-aumenta-el-gas-f72ff5"
+      "slug": "ucrania-consigue-acuerdo-de-us-1-600-millones-con-el-fmi-mientras-aumenta-el-gas-f72ff5",
+      "resumenVersion": 2,
+      "resumen": "Ucrania y el FMI alcanzaron un acuerdo a nivel técnico para un nuevo desembolso de US$1.600 millones, parte de un programa cuatrienal superior a US$8.000 millones aprobado a finales de 2025. La operación está sujeta a la aprobación del Directorio Ejecutivo del Fondo y a garantías de financiación adecuada por parte de los donantes. El FMI es el segundo mayor donante de Ucrania tras la Unión Europea, que evalúa una ayuda adicional de 45.000 millones de euros (US$49.000 millones) para 2027, sumándose a los 90.000 millones de euros (US$97.432 millones) ya comprometidos para 2024-2027. El presidente Zelenski solicitó 70.000 millones de euros más para el próximo año. Este es el segundo programa sin precedentes del FMI a un país en guerra, tras el de US$15.600 millones de 2023. Para acceder a los fondos, el parlamento ucraniano aprobó leyes fiscales impopulares que aumentaron la carga tributaria interna. El Fondo advierte que los ataques rusos contra empresas, energía e infraestructura logística tienen graves consecuencias para la economía y la población.",
+      "tags": [
+        "ucrania",
+        "fmi",
+        "préstamo",
+        "guerra",
+        "ayuda financiera",
+        "unión europea"
+      ]
     },
     {
       "title": "Dormir con luz deja el corazón en «modo de estrés» durante toda la noche: así cambia su estructura física con los años",
@@ -2649,7 +3161,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/3f2d36/dormir-luz/1024_2000.jpeg",
-      "slug": "dormir-con-luz-deja-el-corazon-en-modo-de-estres-durante-toda-la-noche-asi-cambi-0651f4"
+      "slug": "dormir-con-luz-deja-el-corazon-en-modo-de-estres-durante-toda-la-noche-asi-cambi-0651f4",
+      "resumenVersion": 2,
+      "resumen": "Un estudio publicado en European Heart Journal, basado en datos del UK Biobank, revela que la exposición a luz artificial durante el sueño altera la estructura y función del corazón. Más de 11.000 adultos llevaron sensores de luz en la muñeca durante una semana entre 2013 y 2015; tres años después se les realizó resonancia magnética cardíaca. Quienes dormían con mayor intensidad lumínica nocturna —equivalente a la luz de una farola o la del pasillo filtrada por la puerta— presentaban un 2,4 % más de masa en el ventrículo izquierdo, paredes un 1,5 % más gruesas y una fracción de contracción miocárdica un 1,9 % menor, con un músculo más deformado. Los cambios eran proporcionales a la luz recibida. La duración del sueño solo explicaba entre el 24 % y el 49 % de la asociación, indicando que la luz actúa directamente. El mecanismo: la radiación atraviesa los párpados, inhibe la melatonina y activa el sistema nervioso simpático, elevando la frecuencia cardíaca nocturna y reduciendo su variabilidad, lo que mantiene al organismo en un modo de estrés leve durante el descanso.",
+      "tags": [
+        "salud cardiovascular",
+        "contaminación lumínica",
+        "estudio epidemiológico",
+        "ritmo circadiano",
+        "melatonina",
+        "sistema nervioso"
+      ]
     },
     {
       "title": "Alerta por atentados contra hidroeléctricas: gremio pide intervención urgente del Gobierno",
@@ -2659,7 +3181,17 @@
       "category": "finanzas",
       "sourceName": "Portafolio",
       "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/06/6b159ec91e1ea.png",
-      "slug": "alerta-por-atentados-contra-hidroelectricas-gremio-pide-intervencion-urgente-del-82ba54"
+      "slug": "alerta-por-atentados-contra-hidroelectricas-gremio-pide-intervencion-urgente-del-82ba54",
+      "resumenVersion": 2,
+      "resumen": "El gremio energético Ceera alertó sobre una escalada de atentados contra pequeñas centrales hidroeléctricas en el Valle del Cauca, tras los ataques con explosivos a las plantas Alto Tuluá (3 de diciembre) y Amaime (10 de noviembre). La directora ejecutiva, Catalina Rueda Callejas, advirtió que estos hechos ponen en riesgo la continuidad del suministro, la confiabilidad del sistema eléctrico y la seguridad energética nacional, ya que esas instalaciones aportan cerca del 10 % de la generación del país. Ceera solicitó al Gobierno la instalación urgente de una mesa de seguridad con los ministerios de Defensa y Minas, gobernaciones y empresas del sector para evaluar riesgos, coordinar acciones y establecer medidas concretas de protección. El gremio respalda las operaciones de la Fuerza Pública contra grupos armados ilegales y teme que los ataques sean represalias por operativos militares. Rueda insistió en actuar antes de que se produzcan afectaciones mayores.",
+      "tags": [
+        "hidroeléctricas",
+        "atentados",
+        "seguridad energética",
+        "ceera",
+        "gobierno",
+        "valle del cauca"
+      ]
     },
     {
       "title": "Dos soldados asesinados por el ELN en Casanare",
@@ -2669,7 +3201,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/12/soldados-asesinados.jpg?fit=1024%2C768&amp;quality=80&amp;strip=all&amp;ssl=1",
-      "slug": "dos-soldados-asesinados-por-el-eln-en-casanare-e82f0c"
+      "slug": "dos-soldados-asesinados-por-el-eln-en-casanare-e82f0c",
+      "resumenVersion": 2,
+      "resumen": "Dos soldados profesionales, Over Alonso Galvis Hernández y Pablo Enrique Valderrama Sicacha, fueron asesinados en una emboscada perpetrada por el ELN en zona rural de Hato Corozal, Casanare. El ataque ocurrió mientras las tropas adelantaban operaciones militares y se activó un área de explosivos. El presidente Abelardo de la Espriella rechazó el hecho con profundo dolor, expresó solidaridad con las familias y compañeros de las víctimas, y advirtió que perseguirán a los responsables hasta que respondan. El mandatario calificó a los autores como narcoterroristas y compartió su mensaje a través de su cuenta oficial en la red social X. El hecho resalta la persistencia de la violencia en la región y la amenaza que representa el grupo armado para la fuerza pública.",
+      "tags": [
+        "eln",
+        "casanare",
+        "soldados asesinados",
+        "atentado",
+        "fuerza pública",
+        "colombia"
+      ]
     },
     {
       "title": "De la Espriella avanza la tributaria en Congreso y refuerza seguridad | La Mesa Redonda",
@@ -2679,7 +3221,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/55686859433_72950f9d36_o.jpg?quality=60&#038;w=1024",
-      "slug": "de-la-espriella-avanza-la-tributaria-en-congreso-y-refuerza-seguridad-la-mesa-re-52e8e7"
+      "slug": "de-la-espriella-avanza-la-tributaria-en-congreso-y-refuerza-seguridad-la-mesa-re-52e8e7",
+      "resumenVersion": 2,
+      "resumen": "El gobierno de Abelardo de la Espriella logró aprobar en primer debate su proyecto de reforma tributaria, denominado «rescate fiscal», tras una maratónica sesión en el Congreso. La iniciativa, respaldada por las bancadas oficialistas, otorga al Ejecutivo facultades para recortar gasto por cerca de 24 billones de pesos, establece una sobretasa de renta del 5 % a las empresas más rentables, amplía el IVA a nuevos bienes y servicios y modifica la estructura de precios de gasolina y diésel. El Ejecutivo espera recaudar unos 95 billones de pesos, aunque el monto final aún no está definido. Paralelamente, en materia de seguridad, el presidente se reunió con mandatarios locales en Medellín y avaló un convenio entre Indumil y Fedemunicipios para facilitar el acceso a armas de fuego a alcaldes de municipios de segunda a sexta categoría, como parte de una estrategia de seguridad regionalizada. La tramitación de la tributaria obligó al gobierno a modificar su relación con el Legislativo, generando tensiones internas en la coalición.",
+      "tags": [
+        "reforma tributaria",
+        "abelardo de la espriella",
+        "congreso",
+        "seguridad",
+        "indumil",
+        "rescate fiscal"
+      ]
     },
     {
       "title": "Los Pirineos esconden mucha más agua de la que aparece en los mapas: acabamos de descubrir cuántos lagos y charcas hay",
@@ -2689,7 +3241,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/c069c5/inigo-telleria-perez-6c27ek5vtto-unsplash/1024_2000.jpeg",
-      "slug": "los-pirineos-esconden-mucha-mas-agua-de-la-que-aparece-en-los-mapas-acabamos-de--fe3d4e"
+      "slug": "los-pirineos-esconden-mucha-mas-agua-de-la-que-aparece-en-los-mapas-acabamos-de--fe3d4e",
+      "resumenVersion": 2,
+      "resumen": "Un nuevo catálogo científico, denominado LacusPyr, ha revelado que la cordillera pirenaica alberga 6.361 lagos y charcas, una cifra muy superior a las 2.512 masas de agua estimadas anteriormente. El inventario asigna un código único a cada cuerpo de agua, integrando nombres oficiales, variantes históricas y denominaciones en diferentes idiomas para evitar confusiones, como ocurre con el lago Redondo, Redó o Redon. Este registro incluye también charcas temporales, ecosistemas poco estudiados pero relevantes, cuyos huevos de organismos resisten en los sedimentos durante la sequía estival. La disponibilidad de este catálogo permite monitorizar el estado, la evolución y la protección de estos hábitats, algo crucial ante el acelerado calentamiento de los Pirineos, donde la temperatura media ha subido 1,9 °C desde 1959 y hasta 2,7 °C en verano. Los glaciares están condenados a desaparecer, los lagos de alta montaña se calientan y permanecen menos tiempo helados, alterando sus ecosistemas. Las proyecciones apuntan a veranos 5 °C más cálidos a finales de siglo. El catálogo se basa en un listado previo de lagos mayores de 0,5 hectáreas, ampliado a masas menores en una franja de 100 kilómetros a cada lado de la divisoria, aunque datos como la profundidad máxima solo están disponibles para 442 unidades.",
+      "tags": [
+        "pirineos",
+        "lagos",
+        "catalogo lacuspyr",
+        "cambio climático",
+        "inventario científico",
+        "charcas temporales"
+      ]
     },
     {
       "title": "Schumer se retirará en 2028 tras imponerse en la contienda por el liderazgo",
@@ -2699,7 +3261,17 @@
       "category": "finanzas",
       "sourceName": "La República",
       "thumbnail": null,
-      "slug": "schumer-se-retirara-en-2028-tras-imponerse-en-la-contienda-por-el-liderazgo-46b0d4"
+      "slug": "schumer-se-retirara-en-2028-tras-imponerse-en-la-contienda-por-el-liderazgo-46b0d4",
+      "resumenVersion": 2,
+      "resumen": "El líder de la minoría demócrata en el Senado, Chuck Schumer, anunció que no buscará la reelección en 2028, poniendo fin a casi cinco décadas en el Congreso. El senador de 76 años hizo el anuncio entre lágrimas días después de ser reelegido como jefe de su bancada, tras superar un inusual desafío interno que expuso divisiones ideológicas. Schumer, criticado por su conciliación con la Casa Blanca, prometió una postura combativa contra Donald Trump en sus dos últimos años, con el objetivo de \"expulsar definitivamente a Maga\" y sentar bases para una presidencia demócrata y una supermayoría de 60 senadores. Los demócratas cuentan ahora con 56 escaños en el Senado y 260 en la Cámara tras las elecciones de mitad de mandato. Su retiro desencadena una contienda por el codiciado escaño de Nueva York y por la sucesión en el liderazgo del partido, sin que Schumer haya designado heredero. Deberá gestionar un caucus diverso que coincide en revertir aranceles y recortes sociales, pero discrepa en ampliar Medicare o subir impuestos.",
+      "tags": [
+        "chuck schumer",
+        "senado ee.uu.",
+        "partido demócrata",
+        "retirada política",
+        "liderazgo",
+        "elecciones 2028"
+      ]
     },
     {
       "title": "De La Espriella pide cárcel para Juliana Guerrero tras su aparición en los premios &#039;Café y Política&#039;",
@@ -2729,7 +3301,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/6693d0/htjiqfoxaaa7tjf/1024_2000.jpeg",
-      "slug": "se-suponia-que-la-vivienda-protegida-debia-democratizar-el-mercado-en-almeria-ya-4a1561"
+      "slug": "se-suponia-que-la-vivienda-protegida-debia-democratizar-el-mercado-en-almeria-ya-4a1561",
+      "resumenVersion": 2,
+      "resumen": "En Almería, una promoción municipal de 74 viviendas de protección oficial (VPO) en Vega de Acá ha generado renuncias masivas por sus precios elevados. Cada piso de menos de 80 m² cuesta 238.000 euros (2.327 €/m²), por encima del precio medio de mercado en la ciudad (1.797 €/m²) aunque ligeramente por debajo del de la zona (2.695 €/m²). De los 2.328 inscritos en el sorteo, solo tres adjudicatarios iniciales y 17 en segunda ronda aceptaron; el 73 % restante se asignó a personas sin posición preferente o que se registraron después. Los demandantes denuncian que los requisitos no se ajustan al poder adquisitivo típico de quienes buscan VPO. Además, exigen un 10 % de entrada en cinco días. La alcaldesa destacó la rapidez de venta, pero la periodista Eva Saiz revela que la mayoría de beneficiarios no son los previstos inicialmente.",
+      "tags": [
+        "vivienda protegida",
+        "almería",
+        "precios",
+        "renuncias",
+        "mercado inmobiliario",
+        "vpo"
+      ]
     },
     {
       "title": "El día que Apple predijo Siri y el iPad más de veinte años antes de que existieran",
@@ -2739,7 +3321,17 @@
       "category": "tecnologia",
       "sourceName": "Applesfera",
       "thumbnail": "https://i.blogs.es/e7e016/knowledge-navigator/1024_2000.jpeg",
-      "slug": "el-dia-que-apple-predijo-siri-y-el-ipad-mas-de-veinte-anos-antes-de-que-existier-7108fa"
+      "slug": "el-dia-que-apple-predijo-siri-y-el-ipad-mas-de-veinte-anos-antes-de-que-existier-7108fa",
+      "resumenVersion": 2,
+      "resumen": "En 1987 Apple presentó en el congreso Educom el vídeo Knowledge Navigator, un concepto que anticipaba una tableta táctil con un asistente personal llamado Phil. El entonces CEO John Sculley mostró cómo un profesor universitario usaba el dispositivo para gestionar su agenda, buscar artículos en bibliotecas, generar gráficos y realizar videollamadas mediante órdenes de voz. Sorprendentemente, el calendario del vídeo marcaba el 16 de septiembre de 2011 y el asistente recuperaba un artículo «escrito hace cinco años» fechado en 2006, coincidiendo casi exactamente con el lanzamiento real de Siri el 4 de octubre de 2011 junto al iPhone 4S. El iPad llegaría un año antes, en 2010. Aunque el diseño y la interfaz del concepto no se materializaron tal cual, la esencia de un asistente de voz integrado en una pantalla portátil se cumplió más de dos décadas después. El vídeo sigue siendo recordado como una visión profética de la computación personal móvil.",
+      "tags": [
+        "apple",
+        "siri",
+        "ipad",
+        "knowledge navigator",
+        "1987",
+        "predicción"
+      ]
     },
     {
       "title": "Todo lo que debes recordar antes de ver el final de la saga ‘Dune’",
@@ -2749,7 +3341,17 @@
       "category": "tecnologia",
       "sourceName": "Hipertextual",
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/03/Dune-3-primeras-imagenes.jpg?fit=1024%2C614&amp;quality=70&amp;strip=all&amp;ssl=1",
-      "slug": "todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune-b9471c"
+      "slug": "todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune-b9471c",
+      "resumenVersion": 2,
+      "resumen": "El artículo repasa los eventos clave de las dos primeras películas de Dune para preparar el estreno de la tercera parte. En la primera entrega, Paul Atreides y su madre Jessica escapan a Arrakis tras la traición imperial que mata a su padre, y Paul es acogido por los fremen bajo el nombre de Muad’Dib, cumpliendo una profecía manipulada por las Bene Gesserit. En la segunda, Paul bebe el agua de la vida, obtiene presciencia total y, pese a su resistencia inicial, acepta su rol mesiánico tras vencer a Feyd-Rautha y derrocar al emperador Shaddam IV. Al negarse las Grandes Casas a reconocerlo, ordena una cruzada galáctica que iniciará una guerra santa de miles de millones de muertos. Otro eje central es la tensa relación entre Paul y Chani, quien no comparte el fanatismo de los fremen y se aleja emocionalmente del protagonista. Estos elementos configuran el escenario para el desenlace de la trilogía de Villeneuve.",
+      "tags": [
+        "dune",
+        "ciencia ficcion",
+        "denis villeneuve",
+        "paul atreides",
+        "guerra santa",
+        "fremen"
+      ]
     },
     {
       "title": "Interés oculto: Rappi está cocinando nuevos anuncios y Jeff Bezos rompe el silencio",
@@ -2779,7 +3381,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/12/Foto_galeria_8.png?fit=1024%2C768&amp;quality=80&amp;strip=all&amp;ssl=1",
-      "slug": "uribe-insiste-en-preocupaciones-por-la-sobretasa-a-grandes-empresas-e7224e"
+      "slug": "uribe-insiste-en-preocupaciones-por-la-sobretasa-a-grandes-empresas-e7224e",
+      "resumenVersion": 2,
+      "resumen": "El expresidente Álvaro Uribe ha reiterado su preocupación por la sobretasa del 5 % al impuesto de renta que afectaría a las empresas con ganancias superiores a 2.000 millones de pesos, aprobada en primer debate dentro de la Ley de Rescate Fiscal. A través de un trino, Uribe advirtió que inversionistas temen que este gravamen se vuelva permanente y propuso alternativas como anticipar su derogatoria o convertir el pago en bonos negociables equivalentes a anticipos de impuestos. La medida, que elevaría la tarifa al 40 % hasta 2030, representa un recaudo de 9,1 billones de pesos, el mayor del proyecto que busca 61 billones. Aunque congresistas del Centro Democrático respaldaron el artículo en comisión, varios anunciaron que votarán por eliminarlo en segundo debate. La discusión en plenarias comenzaría el 14 de diciembre y la postura de esa bancada, la mayor de la coalición de gobierno, resultará decisiva. Uribe también señaló que en los próximos días consultará a empleadores y trabajadores sobre los parafiscales, otro componente clave que aportaría 7,1 billones.",
+      "tags": [
+        "álvaro uribe",
+        "sobretasa",
+        "ley de rescate fiscal",
+        "centro democrático",
+        "impuesto de renta",
+        "parafiscales"
+      ]
     },
     {
       "title": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
@@ -2789,7 +3401,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/25e2a0/jesse-de-meulenaere--iatiyqrtl8-unsplash/1024_2000.jpeg",
-      "slug": "los-parques-eolicos-marinos-son-gigantescos-estan-en-mitad-del-oceano-y-mantener-b1a2ba"
+      "slug": "los-parques-eolicos-marinos-son-gigantescos-estan-en-mitad-del-oceano-y-mantener-b1a2ba",
+      "resumenVersion": 2,
+      "resumen": "La energía eólica marina crece rápidamente en Europa, con una proyección de pasar de 39 GW a 73 GW en tres años. Sin embargo, el mantenimiento de los aerogeneradores en alta mar es extremadamente difícil, costoso y peligroso, pudiendo consumir hasta un tercio del gasto total del proyecto. Como solución, el proyecto AEROSUB, financiado por Horizonte Europa, desarrolla un ecosistema robótico integrado: vehículos aéreos, de superficie y submarinos no tripulados que colaboran de forma autónoma coordinados por un Gemelo Digital basado en computación espacial, conectividad en la nube e inteligencia artificial. Esta tecnología permite inspeccionar, detectar corrosión, suciedad y bioincrustaciones, y realizar reparaciones de forma remota desde centros de control en tierra. Se prevé que AEROSUB mejore la eficiencia operativa en un 40% y reduzca el tiempo de inactividad de los parques eólicos.",
+      "tags": [
+        "energía eólica marina",
+        "mantenimiento",
+        "robótica",
+        "aerosub",
+        "gemelo digital",
+        "horizonte europa"
+      ]
     },
     {
       "title": "YouTube is demonetizing AI music",
@@ -2799,7 +3421,17 @@
       "category": "tecnologia",
       "sourceName": "The Verge",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "slug": "youtube-is-demonetizing-ai-music-59c6f2"
+      "slug": "youtube-is-demonetizing-ai-music-59c6f2",
+      "resumenVersion": 2,
+      "resumen": "YouTube ha anunciado que desmonetizará la música generada íntegramente por inteligencia artificial en sus plataformas, excluyéndola de los pagos por suscripción. La medida sigue pasos similares de servicios como Tidal y Deezer, que han retirado o prohibido ese tipo de contenido de sus fondos de regalías. Además, Google lanza una herramienta de detección de semejanza para voces cantadas, que permitirá a los artistas que se adhieran identificar y solicitar la eliminación de imitaciones engañosas creadas con IA. Michael Nash, director digital de Universal Music Group, calificó la decisión como un paso significativo para proteger a los creadores. La reacción de la industria, los artistas y los oyentes contra la música generada por IA sigue creciendo, y Tidal pasó de desmonetizar a prohibir directamente ese contenido en pocos meses.",
+      "tags": [
+        "youtube",
+        "inteligencia artificial",
+        "música",
+        "desmonetización",
+        "detección de voz",
+        "industria musical"
+      ]
     },
     {
       "title": "Visión educativa pertinente en tiempos de incertidumbre",
@@ -2809,7 +3441,17 @@
       "category": "local",
       "sourceName": "Chicanoticias",
       "thumbnail": null,
-      "slug": "vision-educativa-pertinente-en-tiempos-de-incertidumbre-3a1ffe"
+      "slug": "vision-educativa-pertinente-en-tiempos-de-incertidumbre-3a1ffe",
+      "resumenVersion": 2,
+      "resumen": "En un contexto de transformaciones vertiginosas y crisis múltiples, el texto reflexiona sobre la necesidad de una educación centrada en la persona y capaz de reconstruir horizontes de sentido. Se destaca el Pacto Educativo Global impulsado por el papa Francisco, que propone siete caminos: poner a la persona en el centro, escuchar a las nuevas generaciones, promover a la mujer, responsabilizar a la familia, abrir la educación a la acogida, renovar la economía y la política, y cuidar la casa común. Las encíclicas Fratelli Tutti y Laudato Si’ advierten sobre la cultura del descarte, la rapidez tecnológica que desintegra la identidad y la urgencia de formar sujetos conscientes, solidarios y fraternos. La propuesta busca integrar a todos los actores sociales para enfrentar la incertidumbre mediante un acuerdo educativo amplio, inclusivo y dialógico que priorice la dignidad humana y la justicia.",
+      "tags": [
+        "educación",
+        "pacto educativo global",
+        "papa francisco",
+        "incertidumbre",
+        "transformación cultural",
+        "fraternidad"
+      ]
     },
     {
       "title": "“Más luz, más río, más Montería”: alcalde invita al encendido del alumbrado navideño",
@@ -2829,7 +3471,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/elcazacontratos.png?quality=60&#038;w=900",
-      "slug": "el-cazacontratos-asi-funciona-la-herramienta-para-rastrear-contratos-estatales-5d7e8a"
+      "slug": "el-cazacontratos-asi-funciona-la-herramienta-para-rastrear-contratos-estatales-5d7e8a",
+      "resumenVersion": 2,
+      "resumen": "El Espectador lanzó El Cazacontratos, una plataforma que permite a la ciudadanía consultar la contratación pública colombiana desde 2016. La herramienta integra datos del SECOP I y II, evitando duplicados, y ofrece búsquedas por cédula, NIT, entidad, contratista o número de contrato, con operadores para frases exactas o exclusiones. Incluye filtros de valor mínimo, gráficas de evolución temporal y tableros comparativos por periodos gubernamentales (Santos II, Duque, Petro y De la Espriella). Los datos provienen de datos.gov.co y se actualizan con ligeras variaciones diarias por correcciones de las entidades. Se descartan montos inferiores a un millón de pesos y superiores a 4,2 billones, considerados erróneos. La interfaz facilita el análisis de qué entidades más contratan y cómo ha cambiado el ritmo de adjudicación.",
+      "tags": [
+        "contratación pública",
+        "colombia",
+        "herramienta digital",
+        "transparencia",
+        "secop",
+        "datos abiertos"
+      ]
     },
     {
       "title": "Quién es Greg Joswiak, el hombre que \"vende\" Apple al mundo desde hace 40 años",
@@ -2839,7 +3491,17 @@
       "category": "tecnologia",
       "sourceName": "Applesfera",
       "thumbnail": "https://i.blogs.es/7159d2/greg-joswiak/1024_2000.jpeg",
-      "slug": "quien-es-greg-joswiak-el-hombre-que-vende-apple-al-mundo-desde-hace-40-anos-cbd96d"
+      "slug": "quien-es-greg-joswiak-el-hombre-que-vende-apple-al-mundo-desde-hace-40-anos-cbd96d",
+      "resumenVersion": 2,
+      "resumen": "Greg Joswiak, conocido como 'Joz', lleva cuatro décadas en Apple y desde 2020 ocupa la vicepresidencia senior de Marketing Mundial, uno de los cargos más influyentes de la compañía. Ingeniero informático de formación, ingresó en 1986 dando soporte a desarrolladores de Mac y escaló hasta liderar el marketing de los PowerBook bajo la tutela de Phil Schiller. Su equipo fue clave en el lanzamiento del iPod (2001) y del iPhone (2007), definiendo mensajes icónicos como «1.000 canciones en tu bolsillo». Al suceder a Schiller, asumió la dirección global de campañas, estudios de mercado y estrategias comerciales. Más allá de la publicidad, Joswiak actúa como puente entre ingeniería y directivos para decidir qué características destacar y cómo posicionar los productos frente a la competencia. Su estilo cercano y profundo conocimiento de la evolución de Apple lo convierten en rostro habitual de las keynotes, donde presenta novedades de forma amena y comprensible.",
+      "tags": [
+        "apple",
+        "marketing",
+        "greg joswiak",
+        "iphone",
+        "ipod",
+        "tecnologia"
+      ]
     },
     {
       "title": "China cambia las normas: los científicos españoles que vayan a investigar en el país no podrán exceder su viaje más de 30 días",
@@ -2849,7 +3511,17 @@
       "category": "tecnologia",
       "sourceName": "Genbeta",
       "thumbnail": "https://i.blogs.es/cf924e/china-cientificos-espanoles/1024_2000.jpeg",
-      "slug": "china-cambia-las-normas-los-cientificos-espanoles-que-vayan-a-investigar-en-el-p-98d3cb"
+      "slug": "china-cambia-las-normas-los-cientificos-espanoles-que-vayan-a-investigar-en-el-p-98d3cb",
+      "resumenVersion": 2,
+      "resumen": "China amplió de 15 a 30 días la estancia sin visado para ciudadanos españoles a partir del 30 de noviembre de 2024, vigente hasta el 31 de diciembre de 2026. La medida beneficia a quienes viajan por intercambios académicos, pero no a quienes trabajan o cursan estudios reglados. Los 30 días comienzan a contar desde el día siguiente a la entrada. Los científicos que no se alojen en hoteles deben registrar su residencia ante la policía en 24 horas y repetir el trámite cada vez que cambien de ciudad para continuar su investigación; los hoteles comunican los datos automáticamente. El Consulado de China en Barcelona puede conceder permisos de estancia por causas justificadas, aunque sin garantía de aprobación. El Ministerio de Asuntos Exteriores español advierte que el incumplimiento de estos requisitos puede acarrear sanciones económicas. La norma busca facilitar la colaboración académica de corta duración, aunque imprevistos como retrasos en reactivos o repetición de análisis pueden exceder el plazo permitido.",
+      "tags": [
+        "china",
+        "visado",
+        "científicos españoles",
+        "investigación",
+        "registro policial",
+        "estancia temporal"
+      ]
     },
     {
       "title": "En 1950, le pusieron cuatro termómetros a un perro y crearon el gran un mito sobre los huskies. Lamentablemente, su gran secreto contra el frío no es el pelo",
@@ -2859,7 +3531,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/d569a0/jackson-simmer-qzetqik1hzc-unsplash/1024_2000.jpeg",
-      "slug": "en-1950-le-pusieron-cuatro-termometros-a-un-perro-y-crearon-el-gran-un-mito-sobr-b89517"
+      "slug": "en-1950-le-pusieron-cuatro-termometros-a-un-perro-y-crearon-el-gran-un-mito-sobr-b89517",
+      "resumenVersion": 2,
+      "resumen": "Un experimento de 1950 con un husky llamado E, equipado con cuatro termómetros a 19 grados bajo cero, mostró un gradiente térmico de 59 grados entre su interior (40 °C) y el aire exterior, con 40 grados de diferencia retenidos en el pelaje. Esto popularizó el mito de que el pelo es la clave de su resistencia al frío, pero investigaciones posteriores revelan que el mecanismo fundamental está en la nariz. Los cornetes nasales, láminas óseas cubiertas de mucosa, calientan y humedecen el aire inspirado y recuperan calor y agua del aire espirado, funcionando como un intercambiador de calor eficiente que se activa en reposo y temperaturas bajo 26 °C. Al jadear (modo verano), el aire sale por la boca y se pierde ese recupero. El pelaje, aunque aísla, no se adapta dinámicamente, lo que en un mundo que se calienta convierte a los huskies en una raza con dificultad para disipar calor, según la Real Sociedad Canina de España.",
+      "tags": [
+        "huskies",
+        "fisiología",
+        "termorregulación",
+        "nariz",
+        "pelaje",
+        "cambio climático"
+      ]
     },
     {
       "title": "Rescatan a siete menores que serían víctimas de explotación sexual en Bogotá",
@@ -2889,7 +3571,17 @@
       "category": "tecnologia",
       "sourceName": "Xataka",
       "thumbnail": "https://i.blogs.es/3687ce/automejora-recursiva-buena/1024_2000.jpeg",
-      "slug": "richard-socher-ceo-de-recursive-y-experto-automejora-recursiva-no-hay-un-camino--3eb66d"
+      "slug": "richard-socher-ceo-de-recursive-y-experto-automejora-recursiva-no-hay-un-camino--3eb66d",
+      "resumenVersion": 2,
+      "resumen": "Richard Socher, CEO de Recursive y cofundador de You.com, abordó en la Web Summit de Lisboa el concepto de automejora recursiva en inteligencia artificial. Su startup, integrada por exinvestigadores de DeepMind, OpenAI y Meta, busca que los modelos puedan reprogramarse autónomamente y aprender dinámicamente, algo que los sistemas actuales no logran porque sus pesos quedan congelados tras el entrenamiento. Socher aclaró que un reciente paper del MIT, donde GPT-6 Astra modificó los parámetros de Qwen3.5-0.8B elevando su puntuación en MATH-500 del 7,9% al 48,1%, no constituye automejora recursiva genuina: un modelo mejoró a otro distinto bajo objetivos humanos y desbloqueó una capacidad latente, no creó nuevas. El ejecutivo distingue esto de la \"investigación autónoma\" (usar IA para programar o entrenar modelos menores) y define la automejora completa como un sistema con acceso a todo su ciclo de vida —datos, tokenizador, pre-training, post-training, refuerzo— capaz de generar una versión propia basada en recompensas humanas. Para lograrlo, Recursive prioriza ciclos rápidos de ideación, implementación y validación.",
+      "tags": [
+        "inteligencia artificial",
+        "automejora recursiva",
+        "richard socher",
+        "recursive",
+        "mit",
+        "modelos de lenguaje"
+      ]
     },
     {
       "title": "Córdoba no necesita más aspirantes al poder, necesita verdaderos líderes",
@@ -2949,7 +3641,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/elespectador/HS5VRFAJFJBVRNLW62XBFHAH4Y.JPG?quality=60&#038;w=1024",
-      "slug": "choque-entre-mintransporte-noguera-y-congreso-por-aumento-del-precio-de-diesel-e-5f760a"
+      "slug": "choque-entre-mintransporte-noguera-y-congreso-por-aumento-del-precio-de-diesel-e-5f760a",
+      "resumenVersion": 2,
+      "resumen": "La ministra de Transporte, Elsa Noguera, rechazó que el gobierno haya impulsado el alza del diésel en la reforma tributaria aprobada en primer debate. Afirmó que el proyecto original conservaba la exclusión del ingreso al productor de ACPM, pero el Congreso la eliminó y estableció un desmonte gradual del subsidio al FEPC. Legisladores del Centro Democrático, como Juan Caicedo y Andrés Forero, respondieron que el cambio se concertó con el Ejecutivo en reuniones previas y criticaron que la ministra intente deslindar responsabilidad. El ponente Jorge Rodrigo Tovar exigió respeto al Congreso y advirtió que no aceptará compensaciones que afecten a clases medias y bajas. Desde la oposición, Marco Hincapié cuestionó la relación entre ramas. Entretanto, la Asociación Colombiana de Camioneros pidió diálogo para revisar la fórmula de precios; Noguera confirmó una reunión con el sector. La tributaria también contempla una sobretasa de renta del 5 % a empresas con mayores utilidades y IVA a determinados bienes y servicios.",
+      "tags": [
+        "transporte",
+        "tributaria",
+        "diésel",
+        "congreso",
+        "camioneros",
+        "subsidio"
+      ]
     },
     {
       "title": "Mintransporte se lava las manos por aumento del diésel y congresistas la cuestionan",
@@ -2959,7 +3661,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-1.18.37-PM.jpeg?resize=150%2C150&quality=80&strip=all&ssl=1",
-      "slug": "mintransporte-se-lava-las-manos-por-aumento-del-diesel-y-congresistas-la-cuestio-5cd06b"
+      "slug": "mintransporte-se-lava-las-manos-por-aumento-del-diesel-y-congresistas-la-cuestio-5cd06b",
+      "resumenVersion": 2,
+      "resumen": "La ministra de Transporte, Elsa Noguera, negó que el gobierno haya propuesto el aumento del precio del diésel incluido en la ponencia de la Ley de Rescate Fiscal, atribuyendo la iniciativa al Congreso. Sin embargo, una revisión del pliego de modificaciones revela que el Ejecutivo sí planteó una transición para cerrar la brecha entre el precio local e internacional del ACPM. El proyecto prevé un alza gradual de 456 pesos mensuales durante 18 meses, llevando el galón de 11.320 a 19.690 pesos. El gremio de camioneros (APP) rechazó la medida y exigió una reunión con el presidente. Congresistas de la coalición de gobierno criticaron a Noguera por «lavarse las manos», recordando que en materia tributaria el Congreso no actúa sin aval del gobierno. El representante Jorge Tovar le pidió claridad sobre la compensación fiscal. La ponencia fue aprobada en comisiones económicas para recaudar 61,5 billones y pasará a plenarias a partir del 14 de diciembre.",
+      "tags": [
+        "mintransporte",
+        "diesel",
+        "ley de rescate",
+        "congreso",
+        "aumento precio",
+        "camioneros"
+      ]
     },
     {
       "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
@@ -3049,7 +3761,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/mheo-web.jpg?quality=60&#038;w=984",
-      "slug": "alto-turmeque-de-silencios-destinos-e-historias-906702"
+      "slug": "alto-turmeque-de-silencios-destinos-e-historias-906702",
+      "resumenVersion": 2,
+      "resumen": "La columna aborda varios temas de actualidad política y diplomática. Se detalla el distanciamiento entre el presidente Abelardo de la Espriella y el gobierno español de Pedro Sánchez, que ha retrasado el beneplácito para el embajador Carlos Felipe Mejía; situación similar ocurre con Brasil y México respecto a otros nombramientos. La embajadora de Israel, Vivian Aisen, visitó congresistas para tratar temas comerciales, militares y culturales, y se planea una visita oficial de legisladores a Israel. En el ámbito interno, el Pacto Histórico enfrenta una crisis por irregularidades en títulos académicos: la representante Luz Verónica Estrada fue expulsada de los chats del partido y suspendida provisionalmente, mientras otros congresistas deben dar explicaciones. Finalmente, en un consejo de seguridad en Villavicencio tras un atentado con carro bomba, la inteligencia militar advirtió sobre más intentos de grupos ilegales para generar caos en la capital del Meta, recordando antecedentes históricos de violencia.",
+      "tags": [
+        "diplomacia",
+        "embajadores",
+        "pacto histórico",
+        "títulos académicos",
+        "seguridad",
+        "villavicencio"
+      ]
     },
     {
       "title": "Colombia crea una academia para llevar su investigación administrativa al mundo",
@@ -3059,7 +3781,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2025/07/Luis_Antonio_Orozco_portada.jpg?fit=1024%2C768&amp;quality=80&amp;strip=all&amp;ssl=1",
-      "slug": "colombia-crea-una-academia-para-llevar-su-investigacion-administrativa-al-mundo-cfe065"
+      "slug": "colombia-crea-una-academia-para-llevar-su-investigacion-administrativa-al-mundo-cfe065",
+      "resumenVersion": 2,
+      "resumen": "Colombia ha constituido la Colombian Academy of Management (ColAOM), una asociación nacional que busca dar representación colectiva y organizada a los investigadores colombianos en administración ante la Academy of Management (AOM), la principal entidad global de la disciplina. La iniciativa, liderada por Luis Antonio Orozco, profesor de la Universidad del Rosario, surgió tras su experiencia personal en la AOM y la necesidad de democratizar el acceso y la participación de la comunidad académica del país. Con el apoyo de académicos como Julio Zuluaga, Jana Schmutzler, Cristian Yepes y el decano Mauricio Sanabria, se realizó la asamblea de fundadores en octubre de 2026 y el registro legal se obtuvo el 23 de noviembre de 2026 ante la Cámara de Comercio de Bogotá. La ColAOM pretende impactar positivamente la investigación, la docencia y la extensión, fomentando una ciencia administrativa propia en lugar de importar modelos externos.",
+      "tags": [
+        "colombia",
+        "academia",
+        "investigación",
+        "administración",
+        "colAOM",
+        "AOM"
+      ]
     },
     {
       "title": "Otro año igual: me ha tocado organizar el amigo invisible. Aunque este año tengo ayuda: mi agente de IA",
@@ -3252,6 +3984,36 @@
       "slug": "nuevos-lg-days-de-mediamarkt-tras-el-black-friday-con-ofertas-top-en-teles-monit-d02ce1"
     },
     {
+      "title": "Unos brasileños encontraron en YouTube una oferta de trabajo de 100.000 dólares. Han acabado sin dinero en las trincheras de Ucrania",
+      "link": "https://www.xataka.com/magnet/unos-brasilenos-encontraron-youtube-oferta-trabajo-100-000-dolares-han-acabado-dinero-trincheras-ucrania",
+      "pubDate": "Sun, 06 Dec 2026 10:30:23 +0100",
+      "contentSnippet": "Alistarse en un ejército extranjero a más de 11.000 kilómetros de casa en busca de dinero fácil suena a locura, pero si encima te estafan... Eso fue lo que pasó...",
+      "category": "tecnologia",
+      "sourceName": "Xataka",
+      "thumbnail": "https://i.blogs.es/55a775/unos-brasilenos-encontraron-en-youtube-una-oferta-de-trabajo-de-100.000-dolares.-han-acabado-sin-dinero-en-las-trincheras-de-ucrania/1024_2000.jpeg",
+      "slug": "unos-brasilenos-encontraron-en-youtube-una-oferta-de-trabajo-de-100-000-dolares--598025"
+    },
+    {
+      "title": "Alfonso Muñoz, funcionario de la Seguridad Social: \"Con el adelanto electoral, la ley ha decaído\". La despenalización de las jubilaciones anticipadas podría retrasarse hasta dos años",
+      "link": "https://www.genbeta.com/actualidad/alfonso-munoz-funcionario-seguridad-social-adelanto-electoral-ley-ha-decaido-despenalizacion-jubilaciones-anticipadas-podria-retrasarse-dos-anos",
+      "pubDate": "Sun, 06 Dec 2026 10:00:26 +0100",
+      "contentSnippet": "Si llevas 40 años o más cotizando y E planteas jubilarte antes de tu edad ordinaria, la Seguridad Social te seguirá recortando la pensión de por vida, y la ley ...",
+      "category": "tecnologia",
+      "sourceName": "Genbeta",
+      "thumbnail": "https://i.blogs.es/214728/alfonso-munoz/1024_2000.jpeg",
+      "slug": "alfonso-munoz-funcionario-de-la-seguridad-social-con-el-adelanto-electoral-la-le-320d1e"
+    },
+    {
+      "title": "Europa vista por sus árboles: el mapa que revela que España tiene mucho monte, pero pocos árboles",
+      "link": "https://www.xataka.com/ecologia-y-naturaleza/europa-vista-sus-arboles-mapa-que-revela-que-espana-tiene-mucho-monte-pocos-arboles",
+      "pubDate": "Sun, 06 Dec 2026 10:00:24 +0100",
+      "contentSnippet": "Cuando pensamos en bosques, irremediablemente se nos viene a la cabeza el Amazonas, pero también alguna imagen bucólica de bosque del centro de Europa. Y bueno,...",
+      "category": "tecnologia",
+      "sourceName": "Xataka",
+      "thumbnail": "https://i.blogs.es/2a08d9/mapa/1024_2000.jpeg",
+      "slug": "europa-vista-por-sus-arboles-el-mapa-que-revela-que-espana-tiene-mucho-monte-per-f896b7"
+    },
+    {
       "title": "La agenda presidencial de Abelardo: disciplina, seguridad y Caribe",
       "link": "https://www.lasillavacia.com/silla-nacional/la-agenda-presidencial-de-abelardo-disciplina-seguridad-y-caribe/",
       "pubDate": "Sun, 06 Dec 2026 05:14:00 +0000",
@@ -3259,7 +4021,17 @@
       "category": "politica",
       "sourceName": "La Silla Vacía",
       "thumbnail": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/12/Adle_Agenda-1.jpg?fit=1024%2C768&amp;quality=80&amp;strip=all&amp;ssl=1",
-      "slug": "la-agenda-presidencial-de-abelardo-disciplina-seguridad-y-caribe-21c183"
+      "slug": "la-agenda-presidencial-de-abelardo-disciplina-seguridad-y-caribe-21c183",
+      "resumenVersion": 2,
+      "resumen": "El análisis de La Silla Vacía sobre la agenda pública del presidente Abelardo De la Espriella revela un mandatario extremadamente disciplinado que, en sus primeros cuatro meses de gobierno, ha cancelado apenas un evento programado, contrastando con los 19 incumplimientos de su predecesor Gustavo Petro en el mismo período. El estudio identificó 305 actividades, de las cuales 272 fueron eventos públicos y 33 bloques de agenda privada. El jefe de Estado dedica cerca del 20 % de su tiempo visible a temas de seguridad, mientras que áreas sociales como salud y vivienda reciben mucha menos atención. Sus jornadas son intensas: el 24 de agosto encabezó actos en Quibdó y Buenaventura, y el 24 de noviembre atendió un consejo de seguridad en Villavicencio, viajó al Guaviare y cerró en Cartagena dirigiendo el rescate de rehenes. Además, la agenda privada se concentra frecuentemente en Barranquilla, donde se ha acondicionado una sede alterna de la Presidencia, reflejando su promesa de gobernar desde las regiones.",
+      "tags": [
+        "presidencia",
+        "agenda",
+        "seguridad",
+        "disciplina",
+        "barranquilla",
+        "colombia"
+      ]
     },
     {
       "title": "Nápoles y Milán lideran el listado de las ciudades con mejor gastronomía",
@@ -3359,7 +4131,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-8.04.29-PM.jpeg?quality=60&#038;w=1024",
-      "slug": "tributaria-marco-el-cambio-de-estrategia-del-gobierno-de-la-espriella-ante-el-co-2b05e5"
+      "slug": "tributaria-marco-el-cambio-de-estrategia-del-gobierno-de-la-espriella-ante-el-co-2b05e5",
+      "resumenVersion": 2,
+      "resumen": "El gobierno del presidente Abelardo de la Espriella debió cambiar su estrategia legislativa tras el estancamiento de una reforma tributaria que busca recaudar COP 90 billones en cuatro años. El proyecto permaneció frenado más de tres semanas antes de obtener aval en primer debate tras 18 horas de discusión en comisiones económicas conjuntas. Inicialmente el Ejecutivo buscó marcar distancia del Congreso, pero el fracaso del vicepresidente José Manuel Restrepo para destrabar las negociaciones obligó al mandatario a convocar a más de 30 congresistas de diversas bancadas —excepto el Pacto Histórico— en Barranquilla. Allí instó a actuar con responsabilidad por encima de diferencias políticas. Surgieron tensiones cuando, según el senador Gustavo Moreno (ASI), se pidió al Legislativo firmar compromisos asumiendo responsabilidades por futuros problemas económicos si no aprobaba la reforma tal como se presentó, lo que generó malestar. La iniciativa incluye alza del IVA a la canasta básica, ampliación de la base de renta y nuevos rubros para salud, con intereses electorales de 2027 complicando su trámite en plenarias.",
+      "tags": [
+        "colombia",
+        "reforma tributaria",
+        "congreso",
+        "abelardo de la espriella",
+        "negociación política",
+        "impuestos"
+      ]
     },
     {
       "title": "Crimen trasnacional es el principal motivo para decisión sobre Altos del Golán: Cancillería",
@@ -3369,7 +4151,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-05.29.56.jpeg?quality=60&#038;w=1024",
-      "slug": "crimen-trasnacional-es-el-principal-motivo-para-decision-sobre-altos-del-golan-c-ffbdf7"
+      "slug": "crimen-trasnacional-es-el-principal-motivo-para-decision-sobre-altos-del-golan-c-ffbdf7",
+      "resumenVersion": 2,
+      "resumen": "El canciller Omar Bula compareció ante la Comisión Segunda del Senado para explicar la decisión del gobierno de Abelardo de la Espriella de reconocer la soberanía israelí sobre los Altos del Golán, territorio considerado por la ONU como ocupado sirio. Bula argumentó que el motivo principal fue el crimen trasnacional, citando la presencia de la Guardia Revolucionaria iraní, Hezbolá e ISIS en la zona, así como su vinculación con financiamiento al terrorismo y narcotráfico. También mencionó una \"relación renovada con Israel\" y un análisis jurídico que consideró la zona un peligro para la seguridad israelí. La decisión, tomada en agosto al inicio del mandato, generó críticas del \"Centro Político\" y de la Liga Árabe, que pidieron retractación. Bula aseguró que mantiene diálogo con el secretario general de la Liga Árabe, Nabil Fahmy, y que la postura no impide una solución negociada entre Siria e Israel, destacando una agenda vigorosa con países de Oriente Medio.",
+      "tags": [
+        "cancillería",
+        "altos del golán",
+        "israel",
+        "siria",
+        "crimen transnacional",
+        "diplomacia"
+      ]
     },
     {
       "title": "De la Espriella confirmó captura de alias “Comando 90”, jefe de Autodefensas de la Sierra",
@@ -3379,7 +4171,17 @@
       "category": "politica",
       "sourceName": "El Espectador Política",
       "thumbnail": "https://www.elespectador.com/wp-content/uploads/elespectador/C7TSMCDERNBSJHFRVVENHM3RCQ.jpg?quality=60&#038;w=1024",
-      "slug": "de-la-espriella-confirmo-captura-de-alias-comando-90-jefe-de-autodefensas-de-la--81f4d5"
+      "slug": "de-la-espriella-confirmo-captura-de-alias-comando-90-jefe-de-autodefensas-de-la--81f4d5",
+      "resumenVersion": 2,
+      "resumen": "El presidente Abelardo de la Espriella confirmó la captura de alias \"Comando 90\", nuevo cabecilla de las Autodefensas Conquistadoras de la Sierra Nevada (ACSN), en zona rural de Albania, La Guajira. El operativo conjunto de Policía y Ejército se saldó con la detención de seis personas más y la aprehensión de dos menores. Las autoridades incautaron seis fusiles, dos rifles de precisión, cuatro pistolas, nueve granadas de mortero, once cargas explosivas, un dron, más de 3.200 cartuchos, cuatro vehículos y material de intendencia. La estructura criminal intentaba reorganizarse tras la muerte de su anterior líder, alias \"Bendito Menor\" (4 de septiembre), y la captura de su primer sucesor, alias \"Kevin Masacre\". El ministro de Defensa destacó la cooperación de Estados Unidos y advirtió que la Fuerza Pública continuará desarticulando a la organización, que tiene incidencia en Santa Marta y está vinculada al narcotráfico y a disputas territoriales.",
+      "tags": [
+        "autodefensas conquistadoras de la sierra",
+        "captura",
+        "comando 90",
+        "la guajira",
+        "fuerza pública",
+        "narcotráfico"
+      ]
     },
     {
       "title": "Banco Central de Uruguay apoya que ciudadanos compren acciones de empresas públicas",
@@ -3462,6 +4264,36 @@
       "slug": "gobierno-defiende-contrato-con-rtvc-96b3ff"
     },
     {
+      "title": "¿Plata para los eventos y no para la niñez? Ponen en la lupa $82.000 millones en contrataciones de Bogotá",
+      "link": "https://www.portafolio.co/economia/finanzas/plata-para-los-eventos-y-no-para-la-ninez-mira-pone-en-la-lupa-82-000-millones-en-contrataciones-de-bogota-507808",
+      "pubDate": "2026-12-05T16:33:42-05:00",
+      "contentSnippet": "Recursos destinados a contratos de logística, publicidad y papelería mientras persisten necesidades en sectores.",
+      "category": "finanzas",
+      "sourceName": "Portafolio",
+      "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/06/20/6a36998336427.r_d.882-331-0.png",
+      "slug": "plata-para-los-eventos-y-no-para-la-ninez-ponen-en-la-lupa-82-000-millones-en-co-932976"
+    },
+    {
+      "title": "Industria de espectáculos alerta por caída en venta de boletas por nuevo IVA",
+      "link": "https://www.larepublica.co/economia/industria-de-espectaculos-alerta-por-caida-de-hasta-30-en-venta-de-boletas-por-nuevo-iva-4541781",
+      "pubDate": "Sat, 05 Dec 2026 21:09:22 +0000",
+      "contentSnippet": "Los principales jugadores del sector estiman que, al subir el IVA al sector a 19%, se afectará una de cada dos entradas de conciertos y festivales",
+      "category": "finanzas",
+      "sourceName": "La República",
+      "thumbnail": null,
+      "slug": "industria-de-espectaculos-alerta-por-caida-en-venta-de-boletas-por-nuevo-iva-520d29"
+    },
+    {
+      "title": "Pico y placa en Bogotá durante diciembre: esto es lo que deben tener en cuenta los conductores",
+      "link": "https://www.portafolio.co/negocios/vehiculo/pico-y-placa-en-bogota-durante-diciembre-esto-es-lo-que-deben-tener-en-cuenta-los-conductores-507807",
+      "pubDate": "2026-12-05T14:44:04-05:00",
+      "contentSnippet": "La decisión responde al aumento de desplazamientos que se registra en la temporada de fin de año.",
+      "category": "finanzas",
+      "sourceName": "Portafolio",
+      "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/12/05/69333220668a4.jpeg",
+      "slug": "pico-y-placa-en-bogota-durante-diciembre-esto-es-lo-que-deben-tener-en-cuenta-lo-f9eba4"
+    },
+    {
       "title": "Gobierno responde críticas por contrato entre Dapre y RTVC: “es un deber constitucional”",
       "link": "https://www.elespectador.com/politica/gobierno-responde-criticas-por-contrato-entre-dapre-y-rtvc-es-un-deber-constitucional/",
       "pubDate": "Sat, 05 Dec 2026 18:21:47 +0000",
@@ -3480,6 +4312,26 @@
       "sourceName": "GS Noticias",
       "thumbnail": null,
       "slug": "gobernador-pide-ayuda-para-fortalecer-el-hato-ganadero-de-cordoba-4f26ff"
+    },
+    {
+      "title": "Gabriel Gilinski reconoce el legado del GEA, grupo que dejó algo que hoy es uno de los grandes valores de Nutresa",
+      "link": "https://www.semana.com/economia/empresas/articulo/gabriel-gilinski-reconoce-el-legado-del-gea-grupo-que-dejo-algo-que-hoy-es-uno-de-los-grandes-valores-de-nutresa/202643/",
+      "pubDate": "Sat, 05 Dec 2026 16:54:43 +0000",
+      "contentSnippet": "En un espacio en el que se abordaron los temas que están en el debate público en Colombia, como la recuperación del crédito, la competencia digital en el sector...",
+      "category": "finanzas",
+      "sourceName": "Semana Economía y Empresas",
+      "thumbnail": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MMIG5A7XMBBKRHLW43NBCDU2IY.JPG?auth=20fce601937615d003b8a09203906fa30840ccb8237b9b9c1e73a3efe2b261f2&smart=true&width=8192&height=4727",
+      "slug": "gabriel-gilinski-reconoce-el-legado-del-gea-grupo-que-dejo-algo-que-hoy-es-uno-d-9805a0"
+    },
+    {
+      "title": "Noche de Velitas enciende la Navidad: comercio espera hasta cinco veces más ventas de velas para esa fecha",
+      "link": "https://www.portafolio.co/negocios/comercio/noche-de-velitas-comercio-espera-hasta-cinco-veces-mas-ventas-de-velas-507799",
+      "pubDate": "2026-12-05T11:53:43-05:00",
+      "contentSnippet": "La celebración del 7 de diciembre representa el mayor pico de consumo de estos productos en el año, según Fenalco.",
+      "category": "finanzas",
+      "sourceName": "Portafolio",
+      "thumbnail": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2025/12/01/692e15e2d8621.r_d.551-34-0.png",
+      "slug": "noche-de-velitas-enciende-la-navidad-comercio-espera-hasta-cinco-veces-mas-venta-8c8b39"
     },
     {
       "title": "Con Biocircular, Veolia prueba tecnología para transformar lodos de aguas residuales en materiales aprovechables",
