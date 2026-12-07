@@ -4,8 +4,8 @@ export const prerender = true;
 import Layout from "../../layouts/Layout.astro";
 import Badge from "../../components/ui/Badge.astro";
 import ImageContainer from "../../components/ui/ImageContainer.astro";
-import Button from "../../components/ui/Button.astro";
 import NewCard from "../../components/new/NewCard.astro";
+import { CATEGORIES } from "../../config/newsConfig";
 import {
   getAllNews,
   getNewsBySlug,
@@ -22,7 +22,7 @@ export async function getStaticPaths() {
 const { noticia } = Astro.props;
 
 const fecha = new Date(noticia.pubDate).toLocaleDateString("es-CO", {
-  day: "2-digit",
+  day: "numeric",
   month: "long",
   year: "numeric",
 });
@@ -35,11 +35,11 @@ const jsonLd = {
   headline: noticia.title,
   description: noticia.resumen || noticia.contentSnippet,
   datePublished: noticia.pubDate,
-  articleSection: noticia.category,
-  author: { "@type": "Organization", name: "BrayNews" },
+  articleSection: CATEGORIES[noticia.category].label,
+  author: { "@type": "Organization", name: "IndeXario" },
   publisher: {
     "@type": "Organization",
-    name: "BrayNews",
+    name: "IndeXario",
     url: "https://news.braydev.xyz",
   },
   mainEntityOfPage: `https://news.braydev.xyz/noticia/${noticia.slug}`,
@@ -47,120 +47,68 @@ const jsonLd = {
 ---
 
 <Layout
-  title={`${noticia.title} | BrayNews`}
-  description={noticia.resumen || noticia.contentSnippet}
+  title={`${noticia.title} | IndeXario`}
+  description={noticia.resumen}
   ogType="article"
   jsonLd={jsonLd}
 >
-  <main class="max-w-4xl mx-auto px-4 py-10">
+  <main class="max-w-3xl mx-auto px-4 py-10">
     <article>
-      <header class="mb-10">
-        <nav
-          class="text-[10px] font-black text-blue-600 dark:text-blue-400 uppercase tracking-[0.2em] mb-4"
-        >
-          <a
-            href="/"
-            class="hover:text-slate-900 dark:hover:text-white transition"
-            >Inicio</a
-          >
-          <span class="mx-2 text-slate-500 dark:text-slate-400">/</span>
-          <a
-            href={`/categoria/${noticia.category}`}
-            class="hover:text-slate-900 dark:hover:text-white transition"
-            >{noticia.category}</a
-          >
-        </nav>
-
-        <div class="flex items-center gap-3 mb-4">
-          <Badge variant={noticia.category}>{noticia.category}</Badge>
-          <span
-            class="text-[10px] font-black uppercase tracking-[0.15em] text-slate-600 dark:text-slate-400"
-          >
-            vía {noticia.sourceName}
-          </span>
-        </div>
-
-        <h1
-          class="text-3xl md:text-5xl font-black text-slate-900 dark:text-white uppercase tracking-tighter leading-tight"
-        >
+      <header class="mb-6">
+        <a href={`/categoria/${noticia.category}`} class="hover:underline">
+          <Badge category={noticia.category} />
+        </a>
+        <h1 class="mt-2 text-3xl md:text-4xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white">
           {noticia.title}
         </h1>
-
-        <time
-          class="block mt-5 text-sm font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest italic"
-        >
-          {fecha}
-        </time>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400">
+          <time datetime={noticia.pubDate}>{fecha}</time>
+          <span aria-hidden="true"> · </span>
+          <a
+            href={noticia.link}
+            target="_blank"
+            rel="noopener nofollow"
+            class="underline underline-offset-2 hover:text-blue-600 dark:hover:text-blue-400"
+          >Fuente: {noticia.sourceName} ↗</a>
+        </p>
       </header>
 
-      <div class="mb-10">
-        <ImageContainer
-          src={noticia.thumbnail}
-          alt={noticia.title}
-          class="aspect-video"
-        />
-      </div>
+      <ImageContainer
+        src={noticia.thumbnail}
+        alt={noticia.title}
+        priority
+        class="aspect-video rounded-xl"
+      />
 
-      <div
-        class="space-y-6 text-slate-600 dark:text-slate-400 leading-relaxed text-base md:text-lg"
-      >
-        {noticia.resumen ? (
-          <>
-            <p class="first-letter:text-6xl first-letter:font-black first-letter:text-blue-600 dark:first-letter:text-blue-400 first-letter:float-left first-letter:mr-3 first-letter:leading-[0.9]">
-              {noticia.resumen}
-            </p>
-            {noticia.porQueImporta && (
-              <section
-                class="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-600 p-5 md:p-6 rounded-r-2xl"
-              >
-                <h2
-                  class="text-xs font-black uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400 mb-2"
-                >
-                  Por qué importa
-                </h2>
-                <p class="text-slate-700 dark:text-slate-200 font-medium">
-                  {noticia.porQueImporta}
-                </p>
-              </section>
-            )}
-            {noticia.tags?.length > 0 && (
-              <div class="flex flex-wrap gap-2 pt-2">
-                {noticia.tags.map((tag) => (
-                  <span
-                    class="text-[10px] font-black uppercase tracking-wider text-slate-700 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-2.5 py-1 rounded-full"
-                  >
-                    #{tag}
-                  </span>
-                ))}
-              </div>
-            )}
-            <p class="text-xs text-slate-600 dark:text-slate-400 italic">
-              Resumen editorial elaborado por BrayNews a partir de la nota
-              original.
-            </p>
-          </>
-        ) : (
-          <p>{noticia.contentSnippet}</p>
-        )}
-      </div>
+      <p class="mt-8 text-lg leading-8 text-slate-700 dark:text-slate-300">
+        {noticia.resumen}
+      </p>
+
+      {noticia.tags?.length ? (
+        <ul class="mt-6 flex flex-wrap gap-2">
+          {noticia.tags.map((tag) => (
+            <li class="rounded-md bg-slate-100 px-2 py-1 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+              {tag}
+            </li>
+          ))}
+        </ul>
+      ) : null}
+
+      <p class="mt-8 border-t border-slate-200 pt-4 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
+        Resumen generado con inteligencia artificial a partir de la
+        <a href={noticia.link} target="_blank" rel="noopener nofollow" class="underline">
+          nota original de {noticia.sourceName}</a
+        >. Puede contener errores.
+        <a href="/quienes-somos" class="underline">Cómo trabajamos</a>.
+      </p>
     </article>
 
-    <Button href="/" variant="outline" class="mt-12">
-      ← Volver al inicio
-    </Button>
-
     {relacionadas.length > 0 && (
-      <section class="mt-16">
-        <div class="flex items-center gap-4 mb-8">
-          <h2
-            class="text-2xl font-black text-slate-900 dark:text-white uppercase tracking-tighter"
-          >
-            Noticias relacionadas
-          </h2>
-          <div class="h-px bg-slate-200 dark:bg-slate-800 grow"></div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <section class="mt-14">
+        <h2 class="mb-5 text-xl font-bold text-slate-900 dark:text-white">
+          Noticias relacionadas
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           {relacionadas.map((n) => (
             <NewCard noticia={n} />
           ))}

@@ -1,7 +1,10 @@
 import snapshot from "../data/news-snapshot.json";
 import type { NewsItem, Category } from "../config/newsConfig";
 
-const items: NewsItem[] = (snapshot as { items?: NewsItem[] }).items ?? [];
+// Solo se publican las noticias con resumen propio.
+const items: NewsItem[] = (
+  (snapshot as { items?: NewsItem[] }).items ?? []
+).filter((item) => item.resumen);
 
 const sortByDate = (list: NewsItem[]): NewsItem[] =>
   [...list].sort(

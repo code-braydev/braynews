@@ -16,9 +16,72 @@ export interface NewsItem {
   thumbnail?: string;
   slug: string;
   resumen?: string;
-  porQueImporta?: string;
   tags?: string[];
+  resumenVersion?: number;
+  intentos?: number;
 }
+
+type CategoryInfo = {
+  label: string;
+  short: string;
+  description: string;
+  intro: string;
+  color: string;
+};
+
+// Única fuente de los nombres de categoría. El orden es el de los menús.
+export const CATEGORIES: Record<Category, CategoryInfo> = {
+  general: {
+    label: "General",
+    short: "General",
+    description: "La actualidad de Colombia y el mundo.",
+    intro:
+      "Recopilamos historias de medios reconocidos y te ofrecemos un resumen claro de cada una, con enlace a la fuente original.",
+    color: "text-slate-600 dark:text-slate-400",
+  },
+  local: {
+    label: "Montería y Córdoba",
+    short: "Regional",
+    description: "Lo que pasa en Montería y en todo Córdoba.",
+    intro:
+      "Obras, eventos, seguridad, cultura y las historias de nuestra gente, desde nuestra región.",
+    color: "text-emerald-700 dark:text-emerald-400",
+  },
+  politica: {
+    label: "Política",
+    short: "Política",
+    description: "El panorama político nacional y regional.",
+    intro:
+      "Decisiones del Gobierno, el Congreso y los temas que marcan la agenda, con enlace a cada fuente.",
+    color: "text-red-700 dark:text-red-400",
+  },
+  finanzas: {
+    label: "Economía",
+    short: "Economía",
+    description: "Economía, mercados y negocios.",
+    intro:
+      "El dólar, la inflación, las tasas de interés y los negocios que mueven la economía colombiana.",
+    color: "text-amber-700 dark:text-amber-400",
+  },
+  deportes: {
+    label: "Deportes",
+    short: "Deportes",
+    description: "El deporte colombiano y mundial.",
+    intro:
+      "Resultados, fichajes e historias del deporte nacional e internacional en resúmenes breves.",
+    color: "text-orange-700 dark:text-orange-400",
+  },
+  tecnologia: {
+    label: "Tecnología",
+    short: "Tecnología",
+    description: "Inteligencia artificial, dispositivos y cultura digital.",
+    intro:
+      "Lanzamientos, software y las tendencias que están cambiando cómo vivimos y trabajamos.",
+    color: "text-blue-700 dark:text-blue-400",
+  },
+};
+
+export const CATEGORY_KEYS = Object.keys(CATEGORIES) as Category[];
 
 interface Source {
   name: string;
@@ -33,14 +96,6 @@ export const SOURCES: Record<Category, Source[]> = {
     },
     { name: "El Tiempo", url: "https://www.eltiempo.com/rss/colombia.xml" },
     { name: "BBC Mundo", url: "https://feeds.bbci.co.uk/mundo/rss.xml" },
-    {
-      name: "CNN en Español",
-      url: "https://translate.google.com/website?sl=en&tl=es&hl=es&client=srp&u=http://rss.cnn.com/rss/cnn_topstories.rss",
-    },
-    {
-      name: "CNN en Español",
-      url: "https://translate.google.com/website?sl=en&tl=es&hl=es&client=srp&u=http://rss.cnn.com/rss/cnn_world.rss",
-    },
     {
       name: "El País (América)",
       url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",

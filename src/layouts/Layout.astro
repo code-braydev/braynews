@@ -2,7 +2,6 @@
 import "../styles/global.css";
 import Header from "../components/shared/Header.astro";
 import Footer from "../components/shared/Footer.astro";
-import CookieConsent from "../components/CookieConsent.astro";
 
 interface Props {
   title: string;
@@ -16,13 +15,18 @@ interface Props {
 
 const {
   title,
-  description = "BrayNews: Tu portal de noticias inteligente con la actualidad de Montería, Córdoba y el mundo. Las mejores noticias de BrayDev.",
+  description = "IndeXario: las noticias de Montería, Colombia y el mundo en un solo índice. Noticias resumidas con enlace a su fuente.",
   author = "BrayDev",
-  keywords = "BrayNews, braydev noticias, noticias Montería, noticias Córdoba, noticias Colombia, actualidad monteria, noticias de BrayDev, noticias en tiempo real, portal de noticias",
+  keywords = "IndeXario, noticias Montería, noticias Córdoba, noticias Colombia, actualidad monteria, noticias en tiempo real, portal de noticias",
   ogType = "website",
   ogImage = "/og-image.png",
   jsonLd,
 } = Astro.props;
+
+// El código de anuncios necesita el prefijo "ca-" (ads.txt lo lleva sin él).
+const adsenseClient = (
+  import.meta.env.PUBLIC_ADSENSE_CLIENT || "ca-pub-8640842574866935"
+).replace(/^pub-/, "ca-pub-");
 
 const canonicalURL = new URL(
   Astro.url.pathname,
@@ -37,6 +41,14 @@ const canonicalURL = new URL(
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href="/logo.svg" />
     <title>{title}</title>
+
+    <meta name="google-adsense-account" content={adsenseClient} />
+    <script
+      is:inline
+      async
+      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+      crossorigin="anonymous"
+    ></script>
 
     <meta name="description" content={description} />
     <meta name="keywords" content={keywords} />
@@ -61,7 +73,7 @@ const canonicalURL = new URL(
     <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
     <meta property="og:image:alt" content={title} />
     <meta property="og:image:type" content="image/png" />
-    <meta property="og:site_name" content="BrayNews" />
+    <meta property="og:site_name" content="IndeXario" />
     <meta property="og:locale" content="es_CO" />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -94,15 +106,15 @@ const canonicalURL = new URL(
       {
         "@context": "https://schema.org",
         "@type": ["NewsMediaOrganization", "Organization"],
-        "name": "BrayNews",
-        "alternateName": "Bray News",
+        "name": "IndeXario",
+        "alternateName": "Indexario",
         "description": "Portal de noticias inteligente con actualidad de Montería, Córdoba y el mundo.",
         "url": "https://news.braydev.xyz",
         "logo": {
           "@type": "ImageObject",
           "url": "https://news.braydev.xyz/logo.svg",
-          "width": 153,
-          "height": 179
+          "width": 512,
+          "height": 512
         },
         "image": "https://news.braydev.xyz/og-image.png",
         "sameAs": ["https://twitter.com/braydev", "https://github.com/braydev"],
@@ -133,25 +145,21 @@ const canonicalURL = new URL(
       }
     </script>
 
-    {
-      jsonLd && (
-        <script
-          type="application/ld+json"
-          is:inline
-          set:html={JSON.stringify(jsonLd)}
-        />
-      )
-    }
+    {jsonLd && (
+      <script
+        type="application/ld+json"
+        is:inline
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    )}
   </head>
-  <body
-    class="bg-slate-50 dark:bg-[#0B0F17] text-slate-900 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col antialiased"
-  >
+  <body class="bg-slate-50 dark:bg-[#0B0F17] text-slate-900 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col antialiased">
     <Header />
 
-    <main class="grow relative">
+    <!-- Cada página define su propio <main> -->
+    <div class="grow relative">
       <slot />
-      <CookieConsent />
-    </main>
+    </div>
     <Footer />
   </body>
 </html>

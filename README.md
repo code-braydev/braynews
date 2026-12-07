@@ -1,4 +1,4 @@
-﻿# 📰 BrayNews v1.5.4
+﻿# 📰 IndeXario v1.5.4
 
 **Portal de noticias inteligente y personalizado.**
 
@@ -6,7 +6,7 @@
 
 ### 🚀 Sobre el Proyecto
 
-**BrayNews** es un portal de noticias de alto rendimiento diseñado para conectar a los usuarios con la actualidad de **Montería, Córdoba y el mundo**. Desarrollado por **BrayDev**, este proyecto utiliza el poder de **Astro** y el orquestador **Venus** para ofrecer una experiencia informativa rápida, estética y altamente relevante.
+**IndeXario** es un portal de noticias de alto rendimiento diseñado para conectar a los usuarios con la actualidad de **Montería, Córdoba y el mundo**. Desarrollado por **BrayDev**, este proyecto utiliza el poder de **Astro** y el orquestador **Venus** para ofrecer una experiencia informativa rápida, estética y altamente relevante.
 
 ---
 

@@ -2,148 +2,83 @@
 import he from "he";
 import Badge from "../ui/Badge.astro";
 import ImageContainer from "../ui/ImageContainer.astro";
-import Button from "../ui/Button.astro";
+import type { NewsItem } from "../../config/newsConfig";
 
 interface Props {
-  id?: string;
-  noticia: any;
+  noticia: NewsItem;
   variant?: "default" | "featured";
-  dark?: boolean;
   headingLevel?: "h2" | "h3";
 }
 
-const {
-  id,
-  noticia,
-  variant = "default",
-  dark = false,
-  headingLevel = "h3",
-} = Astro.props;
+const { noticia, variant = "default", headingLevel = "h3" } = Astro.props;
 
 const tituloLimpio = he.decode(noticia.title || "");
-const snippetLimpio = he.decode(noticia.resumen || noticia.contentSnippet || "");
+const resumen = he.decode(noticia.resumen || "");
 const fecha = new Date(noticia.pubDate).toLocaleDateString("es-CO", {
-  day: "2-digit",
+  day: "numeric",
   month: "short",
   year: "numeric",
 });
 
 const isFeatured = variant === "featured";
-const href = `/noticia/${noticia.slug}`;
-const HeadingTag = headingLevel as string;
+const HeadingTag = headingLevel;
 ---
 
 <article
-  id={id}
   class:list={[
-    "news-card group flex flex-col h-full rounded-2xl transition-all duration-500 border overflow-hidden",
-    isFeatured
-      ? "lg:grid lg:grid-cols-2 lg:gap-8 bg-white dark:bg-[#131B2E]/60 border-slate-200 dark:border-slate-800/80 p-4 md:p-6"
-      : dark
-        ? "bg-slate-800 border-slate-700 text-white"
-        : "bg-white dark:bg-[#131B2E] border-slate-200 dark:border-slate-800/80 hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1 hover:border-blue-400 dark:hover:border-blue-500",
+    "news-card group relative h-full overflow-hidden rounded-xl border bg-white transition-colors",
+    "border-slate-200 hover:border-slate-400 dark:border-slate-800 dark:bg-[#131B2E] dark:hover:border-slate-600",
+    isFeatured ? "grid lg:grid-cols-2" : "flex flex-col",
   ]}
   data-category={noticia.category}
 >
+  <ImageContainer
+    src={noticia.thumbnail}
+    alt={tituloLimpio}
+    priority={isFeatured}
+    class={isFeatured ? "aspect-video lg:aspect-auto lg:min-h-96 lg:[&>img]:absolute lg:[&>img]:inset-0" : "aspect-video"}
+  />
+
   <div
     class:list={[
-      "overflow-hidden",
-      isFeatured ? "rounded-xl h-full" : "w-full",
+      "flex grow flex-col gap-3",
+      isFeatured ? "justify-center p-6 md:p-8" : "p-5",
     ]}
   >
-    <ImageContainer
-      src={noticia.thumbnail}
-      alt={tituloLimpio}
-      priority={isFeatured}
+    <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <Badge category={noticia.category} />
+      <span aria-hidden="true">·</span>
+      <span class="truncate">{noticia.sourceName}</span>
+    </div>
+
+    <HeadingTag
       class:list={[
-        "transition-transform duration-700 group-hover:scale-110",
-        isFeatured
-          ? "h-64 lg:h-10/12 min-h-62.5 lg:min-h-100"
-          : "aspect-video md:aspect-16/10",
+        "font-bold leading-snug text-slate-900 group-hover:text-blue-700 dark:text-white dark:group-hover:text-blue-400",
+        isFeatured ? "text-2xl md:text-3xl" : "text-lg line-clamp-3",
       ]}
-    />
-  </div>
-
-  <div class="flex flex-col grow p-4 md:p-5 space-y-4">
-    <div class="flex justify-between items-center gap-2">
-      <Badge variant={noticia.category}>{noticia.category}</Badge>
-      <span
-        class="text-[9px] md:text-[10px] font-black uppercase tracking-[0.15em] text-slate-600 dark:text-slate-400 truncate"
-      >
-        {noticia.sourceName}
-      </span>
-    </div>
-
-    <div class="space-y-3 grow">
-      <HeadingTag
-        class:list={[
-          "font-black leading-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300",
-          isFeatured
-            ? "text-2xl md:text-3xl lg:text-4xl"
-            : "text-lg md:text-xl line-clamp-2 md:line-clamp-3",
-          dark ? "text-white" : "text-slate-900 dark:text-white",
-        ]}
-      >
-        <a href={href}>{tituloLimpio}</a>
-      </HeadingTag>
-
-      <p
-        class:list={[
-          "text-sm leading-relaxed line-clamp-3",
-          dark ? "text-slate-300" : "text-slate-600 dark:text-slate-400",
-        ]}
-      >
-        {snippetLimpio}
-      </p>
-
-      {
-        isFeatured && (
-          <div class="pt-4">
-            <Button href={href} class="w-full md:w-auto">
-              Leer noticia
-            </Button>
-          </div>
-        )
-      }
-    </div>
-
-    <footer
-      class="pt-4 border-t border-slate-100 dark:border-slate-800/50 flex justify-between items-center"
     >
-      <time
-        class="text-[10px] font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest italic"
-      >
-        {fecha}
-      </time>
+      <a href={`/noticia/${noticia.slug}`} class="after:absolute after:inset-0 after:z-20">
+        {tituloLimpio}
+      </a>
+    </HeadingTag>
 
-      {
-        !isFeatured && (
-          <Button
-            href={href}
-            variant="ghost"
-            class="px-0! min-h-0! py-0! text-blue-600 dark:text-blue-400 hover:bg-transparent"
-          >
-            LEER MÁS →
-          </Button>
-        )
-      }
-    </footer>
+    <p class="text-sm leading-relaxed text-slate-600 line-clamp-3 dark:text-slate-400">
+      {resumen}
+    </p>
+
+    <time datetime={noticia.pubDate} class="mt-auto pt-1 text-xs text-slate-500">
+      {fecha}
+    </time>
   </div>
 </article>
 <script>
-  const cards = document.querySelectorAll(".news-card");
-
-  cards.forEach((card) => {
+  document.querySelectorAll(".news-card").forEach((card) => {
     card.addEventListener("click", () => {
       const category = card.getAttribute("data-category");
       if (!category) return;
 
-      let interests = JSON.parse(
-        localStorage.getItem("user_interests") || "{}",
-      );
-
+      const interests = JSON.parse(localStorage.getItem("user_interests") || "{}");
       interests[category] = (interests[category] || 0) + 1;
-
       localStorage.setItem("user_interests", JSON.stringify(interests));
 
       document.cookie = `pref_category=${category}; path=/; max-age=2592000; SameSite=Lax`;
