@@ -2,14 +2,13 @@
 // resumir: nunca se guarda en el snapshot ni se publica.
 import { Readability } from "@mozilla/readability";
 import { parseHTML } from "linkedom";
+import { USER_AGENT } from "../../src/config/newsConfig";
 
 const TIMEOUT_MS = 10_000;
 const MAX_CHARS = 4_000;
 const MAX_HTML_CHARS = 3_000_000;
 export const MIN_BODY_CHARS = 600;
 
-export const USER_AGENT =
-  "Mozilla/5.0 (compatible; IndeXarioBot/1.0; +https://news.braydev.xyz)";
 
 const decodeBody = async (res: Response): Promise<string> => {
   const buffer = await res.arrayBuffer();

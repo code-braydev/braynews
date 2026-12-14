@@ -1,0 +1,156 @@
+---
+export const prerender = true;
+import type { GetStaticPaths } from "astro";
+
+import Layout from "../layouts/Layout.astro";
+import NewsCard from "../components/new/NewCard.astro";
+import { getAllNews, getRegionalNews } from "../lib/newsService";
+import { CATEGORIES, CATEGORY_KEYS } from "../config/newsConfig";
+
+const categoryLabels = Object.fromEntries(
+  CATEGORY_KEYS.map((key) => [key, CATEGORIES[key].label]),
+);
+
+export const getStaticPaths = (({ paginate }) =>
+  paginate(getAllNews(), { pageSize: 25 })) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const isFirstPage = page.currentPage === 1;
+// Solo la primera página destaca una noticia; las demás son una cuadrícula.
+const noticiaPrincipal = isFirstPage ? page.data[0] : undefined;
+const base = isFirstPage ? page.data.slice(1) : page.data;
+// En la primera página siempre van las locales recientes: el script del lector decide
+// cuántas subir según su cercanía. Sin JavaScript quedan al final de la cuadrícula.
+const shown = new Set(page.data.map((n) => n.slug));
+const otrasNoticias = isFirstPage
+  ? [...base, ...getRegionalNews(12).filter((n) => !shown.has(n.slug))]
+  : base;
+const suffix = isFirstPage ? "" : ` (página ${page.currentPage})`;
+---
+
+<Layout
+  title={`IndeXario | Noticias de Córdoba, Montería y Colombia hoy${suffix}`}
+  description="Noticias de hoy en Montería, Córdoba y Colombia: política, economía, deportes y tecnología resumidas en IndeXario, un proyecto de BrayDev."
+  keywords="IndeXario, noticias Montería, noticias Córdoba, noticias Colombia, portal de noticias, actualidad en tiempo real, tecnología, deportes, política, finanzas"
+>
+  <main class="max-w-7xl mx-auto px-4 py-8">
+    <header class="mb-8">
+      <h1
+        id="home-heading"
+        class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 dark:text-white"
+      >
+        Últimas noticias de Córdoba y Colombia
+      </h1>
+      <p id="home-sub" class="mt-1 text-slate-600 dark:text-slate-400">
+        Las noticias de Montería, Colombia y el mundo, en un solo índice.
+      </p>
+    </header>
+
+    {
+      noticiaPrincipal && (
+        <section class="mb-12">
+          <NewsCard noticia={noticiaPrincipal} variant="featured" headingLevel="h2" />
+        </section>
+      )
+    }
+    <section>
+      <div class="flex items-center gap-4 mb-8">
+        <h2
+          class="text-xl font-bold text-slate-900 dark:text-white"
+        >
+          Más para leer
+        </h2>
+        <div class="h-px bg-slate-200 dark:bg-slate-800 grow"></div>
+      </div>
+
+      <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {otrasNoticias.map((n) => <NewsCard noticia={n} />)}
+      </div>
+    </section>
+
+    {page.lastPage > 1 && (
+      <nav aria-label="Paginación" class="mt-10 flex items-center justify-between text-sm">
+        {page.url.prev ? <a href={page.url.prev || "/"} class="underline">← Más recientes</a> : <span />}
+        <span class="text-slate-500">Página {page.currentPage} de {page.lastPage}</span>
+        {page.url.next ? <a href={page.url.next} class="underline">Anteriores →</a> : <span />}
+      </nav>
+    )}
+  </main>
+</Layout>
+
+<script is:inline define:vars={{ categoryLabels }}>
+  const grid = document.getElementById("news-grid");
+
+  // Cuántas noticias locales subir según la cercanía a Montería (nivel 0-3).
+  const LOCAL_SLOTS = [0, 3, 5, 8];
+
+  const readInterests = () => {
+    let interests = {};
+    try {
+      interests = JSON.parse(localStorage.getItem("user_interests") || "{}");
+    } catch {
+      interests = {};
+    }
+    const cookiePref = document.cookie
+      .split("; ")
+      .find((row) => row.startsWith("pref_category="))
+      ?.split("=")[1];
+    if (cookiePref && !interests[cookiePref]) interests[cookiePref] = 1;
+    return interests;
+  };
+
+  // La ubicación aproximada se pide una vez por sesión y no se guarda más tiempo.
+  const readTier = async () => {
+    const cached = sessionStorage.getItem("geo_tier");
+    if (cached !== null) return Number(cached);
+    try {
+      const res = await fetch("/api/geo", { cache: "no-store" });
+      const { tier } = await res.json();
+      sessionStorage.setItem("geo_tier", String(tier));
+      return tier;
+    } catch {
+      return 0;
+    }
+  };
+
+  const personalize = async () => {
+    if (!grid || grid.children.length === 0) return;
+
+    const interests = readInterests();
+    const tier = await readTier();
+    const hasHistory = Object.keys(interests).length > 0;
+    const cards = Array.from(grid.children);
+    const ts = (card) => Number(card.getAttribute("data-ts")) || 0;
+    const pref = (card) => interests[card.getAttribute("data-category")] || 0;
+
+    // 1) Las preferencias mandan; la fecha desempata.
+    cards.sort((a, b) => pref(b) - pref(a) || ts(b) - ts(a));
+
+    // 2) La cercanía sube noticias locales sin desplazar lo que el lector prefiere.
+    const slots = LOCAL_SLOTS[tier] || 0;
+    if (slots > 0) {
+      const local = cards
+        .filter((c) => c.getAttribute("data-regional") === "true")
+        .sort((a, b) => ts(b) - ts(a))
+        .slice(0, slots);
+      const rest = cards.filter((c) => !local.includes(c));
+      const at = hasHistory ? Math.min(6, rest.length) : 0;
+      cards.splice(0, cards.length, ...rest.slice(0, at), ...local, ...rest.slice(at));
+    }
+
+    cards.forEach((card) => grid.appendChild(card));
+
+    const heading = document.getElementById("home-heading");
+    const sub = document.getElementById("home-sub");
+    if (hasHistory) {
+      const top = Object.keys(interests).sort((a, b) => interests[b] - interests[a])[0];
+      const label = categoryLabels[top] || top;
+      if (heading) heading.textContent = `Noticias para ti: ${label}`;
+      if (sub) sub.textContent = `Basado en tu interés por ${label}, hemos actualizado tu portada.`;
+    } else if (slots > 0 && sub) {
+      sub.textContent = "Cerca de ti: lo último de Montería y Córdoba, y del resto del mundo.";
+    }
+  };
+
+  personalize();
+</script>

@@ -11,6 +11,7 @@ interface Props {
   ogType?: string;
   ogImage?: string;
   jsonLd?: Record<string, unknown>;
+  noindex?: boolean;
 }
 
 const {
@@ -21,6 +22,7 @@ const {
   ogType = "website",
   ogImage = "/og-image.png",
   jsonLd,
+  noindex = false,
 } = Astro.props;
 
 // El código de anuncios necesita el prefijo "ca-" (ads.txt lo lleva sin él).
@@ -56,7 +58,7 @@ const canonicalURL = new URL(
     <meta name="copyright" content={`© 2026 ${author}`} />
     <meta
       name="robots"
-      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}
     />
     <meta name="language" content="es-CO" />
     <meta name="geo.placename" content="Montería, Córdoba, Colombia" />
@@ -67,12 +69,11 @@ const canonicalURL = new URL(
     <link rel="alternate" hreflang="es-CO" href={canonicalURL} />
 
     <meta property="og:type" content={ogType} />
-    <meta property="og:url" content={Astro.url} />
+    <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
     <meta property="og:image:alt" content={title} />
-    <meta property="og:image:type" content="image/png" />
     <meta property="og:site_name" content="IndeXario" />
     <meta property="og:locale" content="es_CO" />
 
@@ -107,17 +108,17 @@ const canonicalURL = new URL(
         "@context": "https://schema.org",
         "@type": ["NewsMediaOrganization", "Organization"],
         "name": "IndeXario",
-        "alternateName": "Indexario",
-        "description": "Portal de noticias inteligente con actualidad de Montería, Córdoba y el mundo.",
+        "alternateName": ["Indexario", "BrayDev Noticias", "BrayNews"],
+        "description": "Noticias de Montería, Córdoba, Colombia y el mundo, resumidas y con enlace a su fuente.",
         "url": "https://news.braydev.xyz",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://news.braydev.xyz/logo.svg",
+          "url": "https://news.braydev.xyz/logo.png",
           "width": 512,
           "height": 512
         },
         "image": "https://news.braydev.xyz/og-image.png",
-        "sameAs": ["https://twitter.com/braydev", "https://github.com/braydev"],
+        "sameAs": ["https://twitter.com/braydev", "https://github.com/braydev", "https://braydev.xyz"],
         "founder": {
           "@type": "Person",
           "name": "BrayDev"
@@ -142,6 +143,17 @@ const canonicalURL = new URL(
           "Montería",
           "Córdoba"
         ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "IndeXario",
+        "alternateName": ["Indexario", "BrayDev Noticias"],
+        "url": "https://news.braydev.xyz/",
+        "inLanguage": "es-CO"
       }
     </script>
 

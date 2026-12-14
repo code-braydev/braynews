@@ -2,14 +2,25 @@ import snapshot from "../data/news-snapshot.json";
 import type { NewsItem, Category } from "../config/newsConfig";
 
 // Solo se publican las noticias con resumen propio.
+// Un snapshot antiguo puede traer la categoría "local", que ya no existe.
+const normalize = (item: NewsItem): NewsItem =>
+  (item.category as string) === "local"
+    ? { ...item, category: "general", regional: true }
+    : item;
+
 const items: NewsItem[] = (
   (snapshot as { items?: NewsItem[] }).items ?? []
-).filter((item) => item.resumen);
+)
+  .map(normalize)
+  .filter((item) => item.resumen);
 
 const sortByDate = (list: NewsItem[]): NewsItem[] =>
   [...list].sort(
     (a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime(),
   );
+
+export const getRegionalNews = (limit = 12): NewsItem[] =>
+  sortByDate(items.filter((item) => item.regional)).slice(0, limit);
 
 export const getAllNews = (): NewsItem[] => sortByDate(items);
 

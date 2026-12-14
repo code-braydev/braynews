@@ -1,11 +1,10 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { venusConfig } from "@braydev/venus";
 import { fetchAllNews, type FetchedItem } from "../src/lib/rss";
 import { SOURCES, type NewsItem } from "../src/config/newsConfig";
 import { createPool, type ArticleInput } from "./lib/providers";
-import { extractArticle, MIN_BODY_CHARS, USER_AGENT } from "./lib/extract";
+import { extractArticle, MIN_BODY_CHARS } from "./lib/extract";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
@@ -14,9 +13,16 @@ const SNAPSHOT_PATH = join(ROOT, "src", "data", "news-snapshot.json");
 // Subir este número obliga a regenerar los resúmenes hechos con un método anterior.
 const SUMMARY_VERSION = 2;
 const BATCH_SIZE = 3;
+// Máximo de noticias pendientes; las resumidas se conservan hasta MAX_SUMMARIZED.
 const MAX_ITEMS = 300;
+const MAX_SUMMARIZED = 3000;
 const MAX_ATTEMPTS = 2;
-const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
+// Las publicadas duran 30 días; las pendientes, 7.
+const RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
+const PENDING_MS = 7 * 24 * 60 * 60 * 1000;
+
+// Con la cuota limitada se resume primero lo que más falta en el sitio.
+const CATEGORY_PRIORITY = ["regional", "politica", "deportes", "general", "finanzas", "tecnologia"];
 
 const loadEnv = () => {
   const envPath = join(ROOT, ".env");
@@ -46,21 +52,28 @@ const byDate = (a: NewsItem, b: NewsItem) =>
 const interleaveByCategory = (items: NewsItem[]) => {
   const groups = new Map<string, NewsItem[]>();
   for (const item of [...items].sort(byDate)) {
-    groups.set(item.category, [...(groups.get(item.category) ?? []), item]);
+    const key = item.regional ? "regional" : item.category;
+    groups.set(key, [...(groups.get(key) ?? []), item]);
   }
-  const queues = [...groups.values()];
+  const queues = CATEGORY_PRIORITY.map((category) => groups.get(category)).filter(
+    (queue): queue is NewsItem[] => Boolean(queue),
+  );
   const longest = Math.max(0, ...queues.map((q) => q.length));
   return Array.from({ length: longest }, (_, i) =>
     queues.flatMap((q) => (q[i] ? [q[i]] : [])),
   ).flat();
 };
 
-// Al recortar se conservan primero las noticias que ya tienen resumen (son las publicadas).
+// Solo se recortan las pendientes: borrar una resumida rompería su página publicada.
 const persist = (items: NewsItem[]) => {
-  const summarized = items.filter((item) => item.resumen);
-  const capped = [...summarized, ...interleaveByCategory(items.filter((item) => !item.resumen))]
-    .slice(0, MAX_ITEMS)
-    .sort(byDate);
+  const summarized = items
+    .filter((item) => item.resumen)
+    .sort(byDate)
+    .slice(0, MAX_SUMMARIZED)
+    // El extracto del feed ya no se muestra: no hace falta guardarlo.
+    .map((item) => ({ ...item, contentSnippet: "" }));
+  const pending = interleaveByCategory(items.filter((item) => !item.resumen));
+  const capped = [...summarized, ...pending.slice(0, MAX_ITEMS)].sort(byDate);
   writeFileSync(
     SNAPSHOT_PATH,
     JSON.stringify({ generatedAt: new Date().toISOString(), items: capped }, null, 2),
@@ -91,11 +104,15 @@ const mergeItems = (fresh: FetchedItem[], previous: NewsItem[]) => {
     Object.values(SOURCES).flatMap((list) => list.map((s) => s.name)),
   );
   const now = Date.now();
-  for (const item of previous) {
+  for (const old of previous) {
+    // Snapshots antiguos: la categoría "local" pasó a ser una marca de fuente.
+    const item: NewsItem =
+      (old.category as string) === "local" ? { ...old, category: "general", regional: true } : old;
     if (
       merged.has(item.link) ||
       !activeSources.has(item.sourceName) ||
-      now - new Date(item.pubDate).getTime() > MAX_AGE_MS
+      now - new Date(item.pubDate).getTime() >
+        (item.resumen ? RETENTION_MS : PENDING_MS)
     ) {
       continue;
     }
@@ -111,7 +128,6 @@ const mergeItems = (fresh: FetchedItem[], previous: NewsItem[]) => {
 
 const run = async () => {
   loadEnv();
-  venusConfig.setGlobalHeaders({ "User-Agent": USER_AGENT });
 
   const pool = createPool();
   if (pool.size === 0) {

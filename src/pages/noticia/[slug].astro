@@ -29,11 +29,23 @@ const fecha = new Date(noticia.pubDate).toLocaleDateString("es-CO", {
 
 const relacionadas = getRelatedNews(noticia);
 
+const pageUrl = new URL(`/noticia/${noticia.slug}/`, Astro.site).href;
+const resumen = noticia.resumen ?? "";
+// Los buscadores muestran unos 155 caracteres de descripción.
+const metaDescription =
+  resumen.length > 155 ? `${resumen.slice(0, 155).replace(/\s+\S*$/, "")}…` : resumen;
+const image = noticia.thumbnail || new URL("/og-image.png", Astro.site).href;
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   headline: noticia.title,
-  description: noticia.resumen || noticia.contentSnippet,
+  description: metaDescription,
+  image: [image],
+  inLanguage: "es-CO",
+  isBasedOn: noticia.link,
+  keywords: noticia.tags?.join(", "),
+  dateModified: noticia.pubDate,
   datePublished: noticia.pubDate,
   articleSection: CATEGORIES[noticia.category].label,
   author: { "@type": "Organization", name: "IndeXario" },
@@ -41,21 +53,27 @@ const jsonLd = {
     "@type": "Organization",
     name: "IndeXario",
     url: "https://news.braydev.xyz",
+    logo: { "@type": "ImageObject", url: "https://news.braydev.xyz/logo.png" },
   },
-  mainEntityOfPage: `https://news.braydev.xyz/noticia/${noticia.slug}`,
+  mainEntityOfPage: pageUrl,
 };
 ---
 
 <Layout
   title={`${noticia.title} | IndeXario`}
-  description={noticia.resumen}
+  description={metaDescription}
+  keywords={noticia.tags?.join(", ")}
+  ogImage={image}
   ogType="article"
   jsonLd={jsonLd}
 >
   <main class="max-w-3xl mx-auto px-4 py-10">
     <article>
       <header class="mb-6">
-        <a href={`/categoria/${noticia.category}`} class="hover:underline">
+        <a
+          href={noticia.category === "general" ? "/" : `/categoria/${noticia.category}`}
+          class="hover:underline"
+        >
           <Badge category={noticia.category} />
         </a>
         <h1 class="mt-2 text-3xl md:text-4xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white">

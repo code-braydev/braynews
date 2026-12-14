@@ -16,7 +16,7 @@
 - **Diseño Adaptativo (Grid 3 Columnas):** Interfaz optimizada con una rejilla de 3 columnas para escritorio y una vista simplificada para dispositivos móviles.
 - **SEO de Alto Nivel:** Configuración avanzada de **JSON-LD (Schema.org NewsArticle)**, metatags de Open Graph y optimización local para la región de Córdoba.
 - **Estética Neon Dark:** Interfaz diseñada bajo la identidad visual "Neon Dark" de BrayDev, con soporte para modo oscuro persistente y detección de preferencias del sistema.
-- **Orquestador Venus:** Integración de la librería propia `@braydev/venus` para la extracción y gestión eficiente de flujos de datos RSS.
+- **Lectura de feeds (Venus RSS):** Integración de la librería propia `@braydev/venus-rss` para la extracción y gestión eficiente de flujos de datos RSS.
 
 ---
 
@@ -24,7 +24,7 @@
 
 - **Framework:** Astro v7.2.0 (Zero JS por defecto).
 - **Estilos:** Tailwind CSS v4.3.3 (Configuración Neon).
-- **Lógica:** TypeScript + @braydev/venus.
+- **Lógica:** TypeScript + @braydev/venus-rss.
 - **SEO:** @astrojs/sitemap + Schema.org.
 
 ---

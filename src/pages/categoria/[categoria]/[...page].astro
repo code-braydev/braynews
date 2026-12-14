@@ -1,0 +1,64 @@
+---
+export const prerender = true;
+import type { GetStaticPaths } from "astro";
+import Layout from "../../../layouts/Layout.astro";
+import { getNews } from "../../../lib/newsService";
+import { CATEGORIES, CATEGORY_PAGES, type Category } from "../../../config/newsConfig";
+import NewCard from "../../../components/new/NewCard.astro";
+import Button from "../../../components/ui/Button.astro";
+
+export const getStaticPaths = (({ paginate }) =>
+  CATEGORY_PAGES.flatMap((categoria) =>
+    paginate(getNews(categoria), { params: { categoria }, pageSize: 24 }),
+  )) satisfies GetStaticPaths;
+
+const categoria = Astro.params.categoria as Category;
+const info = CATEGORIES[categoria];
+const { page } = Astro.props;
+const news = page.data;
+const suffix = page.currentPage > 1 ? ` (página ${page.currentPage})` : "";
+---
+
+<Layout
+  title={`${info.seoTitle}${suffix} | IndeXario`}
+  description={`${info.seoTitle}${suffix}: ${info.intro}`}
+>
+  <main class="max-w-7xl mx-auto px-4 py-8">
+    <header class="mb-8 border-b border-slate-200 pb-6 dark:border-slate-800">
+      <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">
+        {info.label}
+      </h1>
+      <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-400">
+        {info.description} {info.intro}
+      </p>
+    </header>
+
+    {
+      news.length > 0 ? (
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {news.map((noticia) => (
+            <NewCard noticia={noticia} headingLevel="h2" />
+          ))}
+        </section>
+      ) : (
+        <section class="py-24 text-center">
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">
+            Sin noticias en esta sección
+          </h2>
+          <p class="mt-2 mb-8 text-slate-500">
+            Estamos actualizando las fuentes.
+          </p>
+          <Button href="/">Volver al inicio</Button>
+        </section>
+      )
+    }
+
+    {page.lastPage > 1 && (
+      <nav aria-label="Paginación" class="mt-10 flex items-center justify-between text-sm">
+        {page.url.prev ? <a href={page.url.prev} class="underline">← Más recientes</a> : <span />}
+        <span class="text-slate-500">Página {page.currentPage} de {page.lastPage}</span>
+        {page.url.next ? <a href={page.url.next} class="underline">Anteriores →</a> : <span />}
+      </nav>
+    )}
+  </main>
+</Layout>

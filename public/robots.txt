@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /api/
 Disallow: /api/private/
 Disallow: /dist/
 Disallow: /*.json$

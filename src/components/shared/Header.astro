@@ -1,17 +1,20 @@
 ---
-import { CATEGORIES, CATEGORY_KEYS } from "../../config/newsConfig";
+import { CATEGORIES, CATEGORY_PAGES } from "../../config/newsConfig";
 
 const { pathname } = Astro.url;
 
 const navItems = [
-  ...CATEGORY_KEYS.map((key) => ({
+  { name: "Inicio", href: "/" },
+  ...CATEGORY_PAGES.map((key) => ({
     name: CATEGORIES[key].short,
     href: `/categoria/${key}`,
   })),
   { name: "Nosotros", href: "/quienes-somos" },
 ];
 
-const isCurrentPage = (href: string) => pathname.startsWith(href);
+// La portada también abarca sus páginas numeradas (/2, /3...).
+const isCurrentPage = (href: string) =>
+  href === "/" ? /^\/(\d+\/?)?$/.test(pathname) : pathname.startsWith(href);
 ---
 
 <header
@@ -115,12 +118,12 @@ const isCurrentPage = (href: string) => pathname.startsWith(href);
     class="hidden lg:hidden border-t border-slate-200/80 dark:border-slate-800/80 bg-slate-50 dark:bg-[#0B0F17] p-4 space-y-2 animate-fade-in"
   >
     {
-      [{ name: "Inicio", href: "/" }, ...navItems].map((item) => (
+      navItems.map((item) => (
         <a
           href={item.href}
           class:list={[
             "block px-4 py-3 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 transition-colors",
-            pathname === item.href
+            isCurrentPage(item.href)
               ? "bg-blue-600 text-white"
               : "hover:bg-white dark:hover:bg-[#131B2E]",
           ]}

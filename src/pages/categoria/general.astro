@@ -1,0 +1,19 @@
+---
+// "General" es la portada. Esta página solo existe para los enlaces antiguos.
+export const prerender = true;
+const home = new URL("/", Astro.site).href;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>IndeXario</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={home} />
+    <meta http-equiv="refresh" content="0; url=/" />
+  </head>
+  <body>
+    <a href="/">Ir a las últimas noticias</a>
+  </body>
+</html>

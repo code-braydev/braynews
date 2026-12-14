@@ -1,0 +1,15 @@
+---
+export const prerender = true;
+import Layout from "../layouts/Layout.astro";
+import Button from "../components/ui/Button.astro";
+---
+
+<Layout title="Página no encontrada | IndeXario" noindex>
+  <main class="max-w-xl mx-auto px-4 py-24 text-center">
+    <h1 class="text-3xl font-bold text-slate-900 dark:text-white">Página no encontrada</h1>
+    <p class="mt-3 mb-8 text-slate-600 dark:text-slate-400">
+      Las noticias se conservan durante 30 días. Mira lo más reciente.
+    </p>
+    <Button href="/">Ir a las últimas noticias</Button>
+  </main>
+</Layout>
