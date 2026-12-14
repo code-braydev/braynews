@@ -16,7 +16,6 @@ política, economía, deportes y tecnología.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
-[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-2563EB)](LICENSE)
 
 <br />
 
@@ -63,44 +62,6 @@ Las notas se leen con [venus-rss](https://www.npmjs.com/package/@braydev/venus-r
 
 Los intereses se guardan en el navegador del lector. Para la cercanía, [`/api/geo`](src/pages/api/geo.ts) responde únicamente un nivel de 0 a 3: ni la IP ni las coordenadas salen del servidor. El sitio usa además Vercel Web Analytics y Google AdSense, descritos en la [política de privacidad](https://news.braydev.xyz/privacidad).
 
-## Empezar
-
-Requiere **Node.js 22.12 o superior**.
-
-```bash
-git clone https://github.com/code-braydev/braynews.git
-cd braynews
-npm install
-npm run dev
-```
-
-El sitio abre en `http://localhost:4321` con las noticias ya incluidas en el repositorio. No hacen falta claves para verlo.
-
-### Generar resúmenes
-
-```bash
-cp .env.example .env   # pega al menos una clave
-npm run summarize
-```
-
-| Variable | Uso |
-| --- | --- |
-| `OPENROUTER_API_KEY` | Proveedor principal |
-| `GEMINI_API_KEY` | Respaldo |
-| `GROQ_API_KEY` | Opcional |
-| `PUBLIC_ADSENSE_CLIENT` | Opcional, ID de AdSense |
-
-Para automatizarlo en un fork, agrega las claves en **Settings → Secrets and variables → Actions**.
-
-### Comandos
-
-| Comando | Qué hace |
-| --- | --- |
-| `npm run dev` | Servidor de desarrollo |
-| `npm run build` | Compila para producción |
-| `npm run summarize` | Recoge y resume noticias |
-| `npm run clean` | Borra la caché y reinstala dependencias |
-
 ## Estructura
 
 ```text
@@ -121,6 +82,4 @@ Para añadir o quitar un medio, edita `SOURCES` en [`src/config/newsConfig.ts`](
 
 Hecho en Montería por **[BrayDev](https://braydev.xyz)**, estudiante de Licenciatura en Informática y Medios Audiovisuales de la Universidad de Córdoba.
 
-## Licencia
-
-El código se distribuye bajo la [licencia MIT](LICENSE). Las noticias, imágenes y marcas de terceros pertenecen a sus respectivos medios y no están cubiertas por esta licencia.
+© 2026 BrayDev. Todos los derechos reservados. Las noticias, imágenes y marcas de terceros pertenecen a sus respectivos medios.
