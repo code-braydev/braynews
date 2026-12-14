@@ -50,14 +50,10 @@ política, economía, deportes y tecnología.
 
 ```mermaid
 flowchart LR
-    A[Feeds RSS<br />venus-rss] --> B[Extracción de la nota<br />Readability]
-    B --> C[Resumen<br />OpenRouter · Gemini · Groq]
-    C --> D[news-snapshot.json]
-    D --> E[Sitio estático<br />Astro en Vercel]
-    E --> F[Portada personalizada<br />en el navegador]
+    A[Feeds RSS] --> B[Resumen] --> C[Sitio en Astro] --> D[Tu portada]
 ```
 
-Un flujo de [GitHub Actions](.github/workflows/summarize.yml) se ejecuta cada 6 horas, resume lo nuevo y guarda el resultado en el repositorio.
+Las notas se leen con [venus-rss](https://www.npmjs.com/package/@braydev/venus-rss) y Readability, y se resumen con OpenRouter, Gemini o Groq. Un flujo de [GitHub Actions](.github/workflows/summarize.yml) se ejecuta cada 6 horas, resume lo nuevo y guarda el resultado en el repositorio.
 
 - **Sin inventar.** Si no se consigue texto suficiente de la nota, no se resume. Los resúmenes no se revisan uno a uno, así que pueden contener errores.
 - **Con respaldo.** Si un proveedor agota su cuota o falla, se pasa al siguiente.
