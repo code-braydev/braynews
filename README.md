@@ -11,7 +11,8 @@ política, economía, deportes y tecnología.
 
 [**news.braydev.xyz**](https://news.braydev.xyz)
 
-[![Resúmenes](https://github.com/code-braydev/braynews/actions/workflows/summarize.yml/badge.svg)](https://github.com/code-braydev/braynews/actions/workflows/summarize.yml)
+[![CI](https://github.com/code-braydev/Indexario/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/code-braydev/Indexario/actions/workflows/ci.yml)
+[![Resúmenes](https://github.com/code-braydev/Indexario/actions/workflows/summarize.yml/badge.svg)](https://github.com/code-braydev/Indexario/actions/workflows/summarize.yml)
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -78,6 +79,12 @@ Los intereses se guardan en el navegador del lector. Para la cercanía, [`/api/g
 ```
 
 Para añadir o quitar un medio, edita `SOURCES` en [`src/config/newsConfig.ts`](src/config/newsConfig.ts).
+
+## Flujo de trabajo
+
+- Los cambios se hacen en `dev` y llegan a `main` con un pull request.
+- Cloudflare Workers publica el sitio con cada cambio en `main`.
+- El bot de resúmenes escribe directo en `main`.
 
 ## Autor
 
