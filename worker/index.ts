@@ -14,11 +14,12 @@ const distanceKm = (lat: number, lon: number) => {
   return 6371 * 2 * Math.asin(Math.sqrt(a));
 };
 
-// Pages Function: responde en /api/geo.
+// Worker: atiende /api/geo; lo demás son los archivos estáticos de dist/.
+type Env = { ASSETS: { fetch: (request: Request) => Promise<Response> } };
 type GeoRequest = Request & { cf?: { latitude?: string; longitude?: string } };
 
 // Devuelve solo un nivel de cercanía. Ni la IP ni las coordenadas salen de aquí.
-export const onRequestGet = ({ request }: { request: GeoRequest }) => {
+const geo = (request: GeoRequest) => {
   const h = request.headers;
   const lat = Number(request.cf?.latitude ?? h.get("cf-iplatitude") ?? "");
   const lon = Number(request.cf?.longitude ?? h.get("cf-iplongitude") ?? "");
@@ -29,4 +30,10 @@ export const onRequestGet = ({ request }: { request: GeoRequest }) => {
   return new Response(JSON.stringify({ tier }), {
     headers: { "Content-Type": "application/json", "Cache-Control": "private, no-store" },
   });
+};
+
+export default {
+  fetch(request: GeoRequest, env: Env) {
+    return new URL(request.url).pathname === "/api/geo" ? geo(request) : env.ASSETS.fetch(request);
+  },
 };

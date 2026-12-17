@@ -15,7 +15,7 @@ política, economía, deportes y tecnología.
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?logo=cloudflarepages&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflareworkers&logoColor=white)
 
 <br />
 
@@ -60,11 +60,12 @@ Las notas se leen con [venus-rss](https://www.npmjs.com/package/@braydev/venus-r
 
 ### Privacidad
 
-Los intereses se guardan en el navegador del lector. Para la cercanía, [`/api/geo`](functions/api/geo.ts) responde únicamente un nivel de 0 a 3: ni la IP ni las coordenadas salen del servidor. El sitio usa además Cloudflare Web Analytics y Google AdSense, descritos en la [política de privacidad](https://news.braydev.xyz/privacidad).
+Los intereses se guardan en el navegador del lector. Para la cercanía, [`/api/geo`](worker/index.ts) responde únicamente un nivel de 0 a 3: ni la IP ni las coordenadas salen del servidor. El sitio usa además Cloudflare Web Analytics y Google AdSense, descritos en la [política de privacidad](https://news.braydev.xyz/privacidad).
 
 ## Estructura
 
 ```text
+├── worker/           Worker de Cloudflare para /api/geo
 ├── scripts/          Recolección y resumen de noticias
 ├── src/
 │   ├── components/   Tarjetas, cabecera, pie y UI
@@ -73,7 +74,6 @@ Los intereses se guardan en el navegador del lector. Para la cercanía, [`/api/g
 │   ├── layouts/      Plantilla y metadatos SEO
 │   ├── lib/          Lectura de feeds y consultas
 │   └── pages/        Rutas del sitio
-├── functions/        Pages Function de /api/geo
 └── public/           Logo e imágenes
 ```
 
