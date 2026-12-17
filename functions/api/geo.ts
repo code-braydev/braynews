@@ -1,7 +1,3 @@
-import type { APIRoute } from "astro";
-
-export const prerender = false;
-
 const MONTERIA = { lat: 8.7479, lon: -75.8814 };
 // Distancia máxima (km) de cada nivel de cercanía.
 const TIERS = [
@@ -18,14 +14,14 @@ const distanceKm = (lat: number, lon: number) => {
   return 6371 * 2 * Math.asin(Math.sqrt(a));
 };
 
-// Devuelve solo un nivel de cercanía. Ni la IP ni las coordenadas salen de aquí.
-export const GET: APIRoute = ({ request }) => {
-  const h = request.headers;
-  // Detrás del proxy de Cloudflare, los encabezados de Vercel describen a Cloudflare, no al lector.
-  const behindCloudflare = h.has("cf-ray");
-  const lat = Number(h.get("cf-iplatitude") ?? (behindCloudflare ? "" : h.get("x-vercel-ip-latitude")) ?? "");
-  const lon = Number(h.get("cf-iplongitude") ?? (behindCloudflare ? "" : h.get("x-vercel-ip-longitude")) ?? "");
+// Pages Function: responde en /api/geo.
+type GeoRequest = Request & { cf?: { latitude?: string; longitude?: string } };
 
+// Devuelve solo un nivel de cercanía. Ni la IP ni las coordenadas salen de aquí.
+export const onRequestGet = ({ request }: { request: GeoRequest }) => {
+  const h = request.headers;
+  const lat = Number(request.cf?.latitude ?? h.get("cf-iplatitude") ?? "");
+  const lon = Number(request.cf?.longitude ?? h.get("cf-iplongitude") ?? "");
   const known = Number.isFinite(lat) && Number.isFinite(lon) && (lat !== 0 || lon !== 0);
   const km = known ? distanceKm(lat, lon) : Infinity;
   const tier = TIERS.find((t) => km <= t.km)?.tier ?? 0;

@@ -1,5 +1,4 @@
 import { defineConfig } from 'astro/config';
-import vercel from '@astrojs/vercel';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { readFileSync } from 'node:fs';
@@ -8,10 +7,7 @@ const { items } = JSON.parse(readFileSync('./src/data/news-snapshot.json', 'utf8
 const published = new Map(items.map((item) => [item.slug, item.pubDate]));
 
 export default defineConfig({
-  output: 'server',
-  adapter: vercel({
-    webAnalytics: { enabled: true },
-  }),
+  output: 'static',
   site: 'https://news.braydev.xyz',
   integrations: [
     sitemap({
