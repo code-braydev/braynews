@@ -1,7 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  // Debe coincidir con el nombre del Worker en el panel de Cloudflare.
-  "name": "braynews",
+  "name": "indexario",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-17",
   "assets": {
